@@ -2,11 +2,11 @@
 
 **陈冯鹏宇 (Univeroc)** · Research notes dated 25–30 December 2026 · First posted 31 December 2026
 
-[中文导读](README.zh-CN.md) · [Four reductions](reductions/README.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
+[中文导读](README.zh-CN.md) · [Four reductions](reductions/README.md) · [Three candidates](candidates/README.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
 
 The list edge-colouring conjecture asks whether every finite loopless multigraph with an ordinary proper $k$-edge-colouring can be properly edge-coloured from arbitrary fixed lists of at least $k$ colours per edge. Parallel edges retain their identities.
 
-**The general conjecture and its unrestricted cubic case remain open in this work.** This release includes four structural reductions with hand proofs in Chinese, an English guide, and ten Lean files with axiom reports for 74 separate local declarations.
+**The general conjecture and its unrestricted cubic case remain open in this work.** This release includes four structural reductions, three separately listed candidates, Chinese manuscripts and an English guide. Two independent build directories cover different parts of the work.
 
 <a id="reductions"></a>
 ## Four structural reductions
@@ -19,6 +19,17 @@ The project assigns these results its internal grade **A / V2** for removing int
 4. **[Prescribed distant positions and expansion of every colour support](reductions/README.md#supports)**. After deletion of any subset of a designated matching, the graph and each colour support retain a uniform positive expansion bound. The reduction transfers exact sets of uncoloured edges in each copy of the input.
 
 The hypotheses differ across the four results. In particular, the graph used for the last recolouring statement need not have the bipartite structure required in the third result.
+
+<a id="candidates"></a>
+## Three candidate reductions
+
+The [candidate directory](candidates/README.md) lists three results awaiting a project contribution grade. The four reductions above retain their existing grade.
+
+1. **[Local palettes](candidates/LECC_LOCAL_STAR.md#theorem)**. For $k\ge3$, bounding the union of incident lists by $\lfloor k^2/2\rfloor$ at each vertex suffices.
+2. **[Splitting the palette](candidates/LECC_PALETTE_BLOCKS.md#remaining)**. Under the local bound it suffices to consider instances in which no colour set meets every list in a fixed number $a$ of entries with $0<a<k$.
+3. **[Moving across a list change](candidates/LECC_CROSSING_TRANSFER.md)**. If a counterexample exists, one can select a graph and starting edge so that every colouring after its deletion admits a sequence of at most $8(4k+1)$ moves to an edge with a different list. One edge remains uncoloured.
+
+The first two equivalences share a [Lean 4.35.0 proof chain](candidates/lean/) with [12 axiom reports](candidates/verification/build.txt). The third is a hand proof with [finite checks](candidates/scripts/check_transfer.py). The local results below use Lean 4.14.0 and have [74 separate reports](verification/build.txt).
 
 ## A local result with Lean lemmas
 
@@ -42,7 +53,7 @@ The short-list model at a deficient root and the full-list model have different 
 
 ## Reproduce the checks
 
-Use [Elan](https://github.com/leanprover/elan), Git and Python 3.10 or later. The package pins Lean and Mathlib to 4.14.0. From the repository root run
+Use [Elan](https://github.com/leanprover/elan), Git and Python 3.10 or later. The root package pins Lean and Mathlib to 4.14.0. For the candidate proofs use the [separate 4.35.0 instructions](candidates/README.md). From the repository root run
 
 ```sh
 lake update

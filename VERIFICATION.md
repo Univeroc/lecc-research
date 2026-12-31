@@ -18,7 +18,20 @@ The four [structural reductions](reductions/README.md) in v0.2.0 are hand proofs
 
 The [three-layer argument](reductions/LECC_SIX_PORT_LIFT.md) is a technical input. The [cut](reductions/LECC_DISTANT_JUNCTIONS_cut_check.md) and [incidence](reductions/LECC_DISTANT_JUNCTIONS_incidence_check.md) notes examine specific steps given the stated construction. None of the four reductions are counted in the 74 axiom reports below.
 
-## What was checked in Lean
+<a id="candidates"></a>
+## Candidate reductions · 候选归约
+
+The [candidate package](candidates/README.md) in v0.3.0 uses Lean 4.35.0 (eb6cafb7290e) and Mathlib v4.35.0 (56a005855ea1). The [script](candidates/scripts/check.py) rebuilt all three files in a fresh directory against a prebuilt Mathlib tree, treating warnings as errors. The [12 reports](candidates/verification/build.txt) list only the three standard axioms used in the root project. An internal V4 label refers to the precise formalized statements.
+
+| 文件 | 声明报告 | 检查内容 |
+| --- | ---: | --- |
+| [GeneralListEdgeColoringSpec](candidates/lean/GeneralListEdgeColoringSpec.lean) | 1 | 使用普通色数最优值的题面和给定普通染色见证的题面等价。 |
+| [LocalStar](candidates/lean/LocalStar.lean) | 2 | 局部色数上界的全称等价与三列表特化。 |
+| [PaletteBlocks](candidates/lean/PaletteBlocks.lean) | 9 | 剩余命题与一般目标等价，以及分组、基例和有条件的单边请求。 |
+
+The [crossing manuscript](candidates/LECC_CROSSING_TRANSFER.md#check) is V1, a hand proof with author checks. The [finite program](candidates/scripts/check_transfer.py) in the public package matched both enumerations and verified all six paths. See the [recorded output](candidates/verification/transfer.txt). No claim about arbitrary graph sizes follows from that computation alone. The proof for general parameters is in the manuscript.
+
+## What was checked in the Lean 4.14.0 project
 
 Each row counts distinct declarations named by `#print axioms`. The count measures the scope of this audit. Some declarations are intermediate lemmas. Their precise hypotheses are in the source.
 

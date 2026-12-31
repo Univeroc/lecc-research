@@ -5,10 +5,10 @@ type: software
 authors:
   - family-names: "陈"
     given-names: "冯鹏宇"
-version: "0.2.0"
+version: "0.3.0"
 date-released: "2026-12-31"
 repository-code: "https://github.com/Univeroc/lecc-research"
-abstract: "Four hand-proved structural reductions for the static list edge-colouring conjecture, with separate local Lean formalizations. Topics include odd cuts, cubic graphs, recolouring the bipartite part and expansion of colour supports. The general conjecture remains unresolved here."
+abstract: "Four structural reductions for the static list edge-colouring conjecture and three further candidate reductions. The project includes Lean formalizations of the local palette and palette splitting equivalences, local obstruction lemmas and finite gadget checks. The general conjecture remains unresolved here."
 keywords:
   - list edge-colouring
   - graph theory

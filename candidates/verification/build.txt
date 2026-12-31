@@ -1,0 +1,21 @@
+Lean 4.35.0 | Mathlib v4.35.0 | -DwarningAsError=true
+
+GeneralListEdgeColoringSpec.lean   sha256 (LF) c9f9cd686204d5ef7bc96aa4092ed07c9566ff81cf21caeda8fd417a23c113bc
+'LECC.General.target_iff_targetWithWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalStar.lean   sha256 (LF) 5aa78d2170772d7d80445648894002ff6a7423442f0ebbb38c858cfa9b24a793
+'LECC.LocalStar.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.LocalStar.target_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PaletteBlocks.lean   sha256 (LF) 62be307715b1cd6281377582daf200ea6cdccee9e82a4343c4e2a38a090640a2
+'LECC.PaletteBlocks.avoidThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.colorBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.smallDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.useSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.target_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS: 3 modules, 12 distinct declarations.

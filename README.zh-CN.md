@@ -2,7 +2,7 @@
 
 **陈冯鹏宇（Univeroc）** · 2026 年 12 月 25–30 日研究记录 · 2026 年 12 月 31 日首次公开
 
-[English](README.md) · [四项归约](reductions/README.md) · [核验说明](VERIFICATION.md) · [Lean 源码](lean/) · [编译记录](verification/build.txt)
+[English](README.md) · [四项归约](reductions/README.md) · [三项候选](candidates/README.md) · [核验说明](VERIFICATION.md) · [Lean 源码](lean/) · [编译记录](verification/build.txt)
 
 设有限无自环多重图有一份普通正常 $k$ 边染色。给每条实边分别指定至少 $k$ 个可用色，能否总从各表中取一个颜色，使共端的不同实边异色？下文研究的是事先给齐全部列表的静态问题。平行边保留各自身份。
 
@@ -21,6 +21,17 @@
 [导读、依赖与适用边界](reductions/README.md) · [手证与 Lean 的核验范围](VERIFICATION.md#reductions)
 
 四项的输入条件不同。第三项的三色六端重染不能直接用于第四项。即便能读出每颗星的端色，仍须让所有原边两端在同一份解中一致。
+
+<a id="candidates"></a>
+## 三项候选 A 级成果
+
+[候选稿与复核方法](candidates/README.md)单独列出三项，正式 A 级仍为四项。前两项共用一条 Lean 证明链。
+
+| 候选归约 | 结论 | 核验范围 |
+| --- | --- | --- |
+| [局部色数上界](candidates/LECC_LOCAL_STAR.md#theorem) | 对 $k\ge3$，只需处理每点关联表的并集至多 $\lfloor k^2/2\rfloor$ 色的实例。三列表时每点至多四色。 | V4，[等价归约](candidates/lean/LocalStar.lean) |
+| [等量分组](candidates/LECC_PALETTE_BLOCKS.md#remaining) | 在局部上界内，可进一步只处理无法把真色分组、使每张表在第一组恰有相同正数 $a<k$ 项的实例。 | V4，[剩余命题与原目标等价](candidates/lean/PaletteBlocks.lean) |
+| [指定空边跨表](candidates/LECC_CROSSING_TRANSFER.md) | 若有反例，可先选坏图与起点，再从该边任一删边解出发，至多 $8(4k+1)$ 步即可把空位移到不同列表。此时仍有一条空边。 | V1，手证与[有限构件核对](candidates/verification/transfer.txt) |
 
 ## 一条有局部形式化的路径定理
 
@@ -45,6 +56,6 @@
 
 ## 核验和署名
 
-10 个 Lean 文件打印了 74 个不同声明的公理依赖。图论手稿中仍有未形式化的步骤。[核验范围与更正](VERIFICATION.md)给出了对应关系。复核命令见[英文说明](README.md#reproduce-the-checks)。
+原有局部结果的 10 个 Lean 文件打印了 74 个声明的公理依赖。[候选目录](candidates/verification/build.txt)另有 3 个模块、12 份报告。两个项目分别使用 Lean 4.14.0 和 4.35.0。图论手稿中仍有未形式化的步骤。[核验范围与更正](VERIFICATION.md)给出了对应关系。复核命令见[英文说明](README.md#reproduce-the-checks)。
 
 本仓库登记陈冯鹏宇主导的原创研究工作。OpenAI Codex 深度参与数学探索、证明草拟、Lean 形式化与检查。已有文献和外部定理按正文注明。手稿尚未经过独立同行评议。
