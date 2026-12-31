@@ -1,0 +1,97 @@
+Lean 4.14.0 | Mathlib v4.14.0 | -DwarningAsError=true
+
+LECC_STAR_SCREEN.lean   sha256 (LF) d57bd8151c198a897ebf5dda866f45fc393a33fbee2507e23f8b80e886e8359f
+'LECC.StarScreen.reserve_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.simultaneous_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.screen_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.forcedFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.oneHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.almostFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.prevent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.jointDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.tightSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.localFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.strongHall' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_STAR_SCREEN_LIMIT.lean   sha256 (LF) 320d665e5014cf8f0b3a82390c8669209203285324a6f88aff203ffdd408e173
+'LECC.StarScreenLimit.firstPanel' depends on axioms: [propext, Quot.sound]
+'LECC.StarScreenLimit.regularPanel' depends on axioms: [propext, Quot.sound]
+'LECC.StarScreenLimit.changedPanel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreenLimit.oddDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreenLimit.remotePort' does not depend on any axioms
+'LECC.StarScreenLimit.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreenLimit.panel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_STAR_SCREEN_PANEL.lean   sha256 (LF) 4722796fefe2e1c61804ae9ae1bbda905cbfc7d32cb588ffe8878be8a1ad1fae
+'LECC.StarPanel.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.splitRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.profile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.readBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_ALL_ROOT_ASSIGNMENTS.lean   sha256 (LF) b921bc7df69a87591a18f6b84f875f00ec2eb83558e7839775ac44ea3f396c64
+'LECC.AllRoots.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.AllRoots.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.AllRoots.mix_iff' depends on axioms: [propext, Quot.sound]
+'LECC.AllRoots.closedHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.AllRoots.endBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.AllRoots.noNew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.AllRoots.twoArmPin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.AllRoots.feasible' does not depend on any axioms
+'LECC.AllRoots.forced' does not depend on any axioms
+'LECC.AllRoots.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_ROOT_AGREEMENT.lean   sha256 (LF) de865e0d5bcd32fd75edeff1e06b2c61cce1b5c16598ae1c23fd4b1e441fe025
+'LECC.Agreement.splice' depends on axioms: [propext, Quot.sound]
+'LECC.Agreement.oneIsEnough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Agreement.agreeOnReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Agreement.delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Agreement.twoCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Agreement.twoLost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_ROOT_TRIANGLE.lean   sha256 (LF) 3f13882cecb7eb6cd27cf08d21a454a946acf0f99e5aac5298def3291d4b93b1
+'LECC.RootTriangle.properFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.RootTriangle.fullFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.RootTriangle.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_ROOT_EVEN_PATH.lean   sha256 (LF) fc3af8d0c8c17963004ce9a94aa1cf17897bad48bf5d67d54089b59e76413276
+'LECC.EvenPath.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.EvenPath.obstructs' depends on axioms: [propext, Quot.sound]
+'LECC.EvenPath.alternating' depends on axioms: [propext, Quot.sound]
+'LECC.EvenPath.evenBlocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.EvenPath.oneWorks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_ROOT_BRANCHES.lean   sha256 (LF) 64ada1292597fb180313ae388b85e85663d135abf5bed514ae6be2779d2eaf0e
+'LECC.Branches.linked_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Branches.strict_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Branches.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Branches.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Branches.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Branches.partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Branches.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Branches.no_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_ROOT_UNIQUE.lean   sha256 (LF) bd650a71a59e679caeaa357bfc1064fc8a720f22a024534d7ef4562a72010dd4
+'LECC.Single.sameImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Single.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Single.sameSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Single.samePosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Single.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Single.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Single.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Single.Shape.sealedAt' depends on axioms: [propext, Quot.sound]
+'LECC.Single.Shape.uniqueSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_ROOT_CYCLES.lean   sha256 (LF) 63bfa78ba238c9cca02ace1f1eb118d6ff373921284d44ad4f2a4b994305ebcd
+'LECC.CycleSegment.safe_plus' depends on axioms: [propext, Quot.sound]
+'LECC.CycleSegment.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.CycleSegment.forward' depends on axioms: [propext, Quot.sound]
+'LECC.CycleSegment.uniqueChange' depends on axioms: [propext, Quot.sound]
+'LECC.CycleSegment.readSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.CycleSegment.cap2' depends on axioms: [propext, Quot.sound]
+'LECC.CycleSegment.capMany' depends on axioms: [propext, Quot.sound]
+'LECC.CycleSegment.twoRounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS: 10 modules, 74 distinct declarations.

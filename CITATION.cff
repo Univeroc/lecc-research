@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the dated research notes and the version or commit you used."
+title: "Local obstructions in list edge-colouring"
+type: software
+authors:
+  - family-names: "陈"
+    given-names: "冯鹏宇"
+version: "0.1.0"
+date-released: "2026-12-31"
+repository-code: "https://github.com/Univeroc/lecc-research"
+abstract: "Research notes and Lean formalizations of local conditions for the static list edge-colouring conjecture. The project includes Hall constraints, endpoint avoidance and comparisons of exterior colourings. The general conjecture remains unresolved here."
+keywords:
+  - list edge-colouring
+  - graph theory
+  - Lean 4
