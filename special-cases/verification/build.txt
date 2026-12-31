@@ -1,0 +1,174 @@
+Lean 4.35.0 | Mathlib v4.35.0 | -DwarningAsError=true
+
+GeneralListEdgeColoringSpec.lean   sha256 (LF) c9f9cd686204d5ef7bc96aa4092ed07c9566ff81cf21caeda8fd417a23c113bc
+'LECC.General.target_iff_targetWithWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalStar.lean   sha256 (LF) 5aa78d2170772d7d80445648894002ff6a7423442f0ebbb38c858cfa9b24a793
+'LECC.LocalStar.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.LocalStar.target_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PaletteBlocks.lean   sha256 (LF) 62be307715b1cd6281377582daf200ea6cdccee9e82a4343c4e2a38a090640a2
+'LECC.PaletteBlocks.avoidThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.colorBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.smallDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.useSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.target_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.PaletteBlocks.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_PART.lean   sha256 (LF) db8ea5f64b008355c4ab1d8271757d32b7c40b2cb248891cd425f6420d3c6852
+'LECC.OmitRows.partAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Linked.tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.TreeBound.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_ORDER.lean   sha256 (LF) dcccd8563381c156061dad209942b8ab65a3886ede354fe388eaedc9ab3737ea
+'LECC.OmitRows.TreeBound.out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.TreeBound.leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Part.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_RUN.lean   sha256 (LF) 3fa709eb21ce5b7a9cd37138b73ac5bb58e55c9d5807b581e2b197e8629c2df9
+'LECC.OmitRows.Starts.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_TASKS.lean   sha256 (LF) c5951529a071e77732ca266292fa5ca7ec8f2d5f38c47666da74eca7a7867379
+'LECC.OmitRows.Safe.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tasks.oneEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tasks.preset' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_STAGE.lean   sha256 (LF) 5758a0e7ae05f5d66faa3389b38846ff73a345677f46e4618af6422605e5f4eb
+'LECC.OmitRows.Stage.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_PAINT.lean   sha256 (LF) 672e3eeaf50acbb15e891981c0c77a72d67dacd203f93c99c73199c3b5dfdb20
+'LECC.OmitRows.Matching.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tasks.paint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_GATE.lean   sha256 (LF) 6573f9361567e525feaef23971bb1fed4257a8f6214b76a4eaa64174bc35da78
+'LECC.OmitRows.Solo.leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Run.noParallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.JointEnd.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_SEPARATE.lean   sha256 (LF) ee4f3d8aeeb76944ddcfe858e1c0ff2c50114a7492cb0d9d675895d734e90d07
+'LECC.OmitRows.Separate.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.atMostTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_RESTORE.lean   sha256 (LF) 84be3a375abcf5b0cff55e3a81dace340f6c57db02f44e4e6a70bc91a379bf2e
+'LECC.OmitRows.Rows.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Rows.easy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Rows.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_SWITCH.lean   sha256 (LF) d1212a49026422b5ff11bc28d1b74feca09c0bec8c913d3eb9ce5017e3b5d6aa
+'LECC.OmitRows.Rows.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_SAME.lean   sha256 (LF) f3feb459196b694a400bff0f7904acf30824135b8b86cc15fafd3923dff89c61
+'LECC.OmitRows.Pin.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Narrow.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Narrow.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_PIN.lean   sha256 (LF) 1bc214e2dc39caa1f71e0d734e8e3d5f9b2c60a610f239f1ad3e6efd3e028a21
+'LECC.OmitRows.Spread.pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Spread.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_SEGMENT.lean   sha256 (LF) c509af786423c2dc75ad61b3ddc1a60e6c514fb79ff3205f9db6b8c8e9a6907c
+'LECC.OmitRows.Full.blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.takeSegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Segment.rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_SPREAD.lean   sha256 (LF) 99b7af7fae50a4e0684dcab82535d82a4b3e5971711d5b05babc6f1c7c4d02ff
+'LECC.OmitRows.Segment.firstReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Segment.secondReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Segment.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_MATCHING_OMISSIONS.lean   sha256 (LF) fe3f14d6b336811b84f4dc643f3d13bdb06f92d47bd89a64313ccf671864624b
+'LECC.OmitRows.Full.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Full.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.thinOmissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.fourOmissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_TAKE.lean   sha256 (LF) 99dcbb1f2e92eb366d918d02796431b5fb012a0128d317eddb470ffe28f3b4ab
+'LECC.OmitRows.Matching.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Matching.receivers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_AREA.lean   sha256 (LF) b1991bc2715bf232523b09a63098375b04e502953545b9bb3dea850d90bb4cdb
+'LECC.OmitRows.areaSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.areaTree' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_FOOT.lean   sha256 (LF) cb306a0c3d0c3d0caf1a6d910bac271a3f79231d79be019901c61c6ed8725dd7
+'LECC.OmitRows.Tait.amount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tait.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_TWO.lean   sha256 (LF) 8e03d3dde45c95f38e0303c70a200e8250c74bd186e30ba20f290c6ba80dd839
+'LECC.OmitRows.Tait.twoFeet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tait.twoTips' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_MARKED.lean   sha256 (LF) d9b5e1d6e955b635e969284ca64a679155477537aad943960c18808893e75b01
+'LECC.OmitRows.Marked.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tait.smallRoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_ARRANGE.lean   sha256 (LF) 9e58cdac36b2faa24addffd0e7d77b2b7d57f89e674eb421733a3ae2aec59542
+'LECC.OmitRows.Tait.arrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_STRIP.lean   sha256 (LF) b1ac678e15cce551abd5cd57855581e06752643843bc73630308a1004697407f
+'LECC.OmitRows.Plan.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_TAG.lean   sha256 (LF) 7ed20938557d3fca689418a0f3c76b196554ece2195a62bbc4d8d6022c852731
+'LECC.OmitRows.needTwice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tagged.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_ROOM.lean   sha256 (LF) f1529efd33f1a7ee9a8f494a118199192a80af42af0db2064ff818a45170eb85
+'LECC.OmitRows.Rows.byTags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Plan.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tait.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tait.fourPerRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.fourTerminals' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_PACK.lean   sha256 (LF) f2b2a0fe7acca319cccbd4c2c5b77816068a95b32e41e00bdb934cc2d7052169
+'LECC.OmitRows.Pack.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.swapGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_BOARD.lean   sha256 (LF) 6c468594574ee89f7f136e174e11e7b8fa1e0907233e9df7bd87645fc555ec95
+'LECC.OmitRows.Board.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Matching.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_DUO.lean   sha256 (LF) 320bfbf55298465f9f0266aaa429ee42d6a3dfcb3ce372a1af937fb9a490430c
+'LECC.OmitRows.Board.duoCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Board.duoMate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Board.lockPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_CROSS.lean   sha256 (LF) a22a2a7c951f9f5113cc7e01e9660b025cbb043e5ec39fac33d0cf0dcd76f9d7
+'LECC.OmitRows.Board.cutPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Board.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Pack.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_FLEX.lean   sha256 (LF) 297d5b71426beb5b3e19e8a2181aed9294f3ff4838e039502bfcc5674546d182
+'LECC.OmitRows.Whole.flex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Board.noAnchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_CLASH.lean   sha256 (LF) fcebac8c6cbf43c1bec87b0941a4dd6839a8cd287e32761ee7dad78ad19ae61f
+'LECC.OmitRows.Anchor.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Board.noTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_HALVES.lean   sha256 (LF) e7424d919e9df04bc0790c992218a8fa507c39c550af116955900ec915fe9605
+'LECC.OmitRows.Anchor.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Anchor.halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_FLEX_FOUR.lean   sha256 (LF) fc2d6b2a185cda50deaa977e0f4724708d67630b9cfec00c52a58c55bc1738ac
+'LECC.OmitRows.Anchor.flex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Board.flex4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_REPLIES.lean   sha256 (LF) a279c80a79635a0052ec016a6f8d899c85ede6d8e367e35fda99f32055153dd8
+'LECC.OmitRows.Board.getReplies' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_WEAVE.lean   sha256 (LF) a09c854b82d95e660159107599142a372f763c7e1893fd2aac0e1f70cdb089de
+'LECC.OmitRows.Replies.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Replies.tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Welcomes.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_OMIT_SIX.lean   sha256 (LF) 82b39e98a4df475104ace7ea0c21e71014e97b6e1851eb3ea04935b4a4e91606
+'LECC.OmitRows.Board.adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tait.sixRoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.Tait.sixPerRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.OmitRows.sixTerminals' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASS: 38 modules, 95 distinct declarations.

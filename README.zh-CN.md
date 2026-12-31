@@ -1,12 +1,17 @@
 # 列表边染色的结构归约与局部障碍
 
-**陈冯鹏宇（Univeroc）** · 2026 年 12 月 25–30 日研究记录 · 2026 年 12 月 31 日首次公开
+**陈冯鹏宇（Univeroc）** · 2026 年 12 月 25 日至 2027 年 1 月 1 日研究记录 · 2026 年 12 月 31 日首次公开
 
-[English](README.md) · [四项归约](reductions/README.md) · [三项候选](candidates/README.md) · [核验说明](VERIFICATION.md) · [Lean 源码](lean/) · [编译记录](verification/build.txt)
+[English](README.md) · [两类弱化版证明](special-cases/README.md) · [四项归约](reductions/README.md) · [三项候选](candidates/README.md) · [核验说明](VERIFICATION.md) · [Lean 源码](lean/) · [编译记录](verification/build.txt)
 
 设有限无自环多重图有一份普通正常 $k$ 边染色。给每条实边分别指定至少 $k$ 个可用色，能否总从各表中取一个颜色，使共端的不同实边异色？下文研究的是事先给齐全部列表的静态问题。平行边保留各自身份。
 
-**本版没有证明一般 LECC，也没有证明任意三正则图上的猜想。** 本版收录四项任意规模的结构归约，以及局部定理、边界替换条件和延拓受阻的例子。
+**本版没有证明一般 LECC，也没有证明任意三正则图上的猜想。** v0.4.0 收入[两类能保证整图可染的特例](special-cases/README.md)，原有四项 A 级归约和三项候选的分类不变。
+
+## 已有完整染色证明的两类特例
+
+- **[每分量六端点](special-cases/LECC_SIX_TERMINALS.md)**。有限三正则无自环多重图已有普通三边染色，每边给三元表。若某个颜色缺席的边组成匹配，且删去该匹配后每个分量至多含其六个端点，则全图有列表解。[Lean 定理](special-cases/lean/LECC_OMIT_SIX.lean)和[复编记录](special-cases/verification/build.txt)已公开。
+- **[三张种子图的任意菱形链](special-cases/LECC_DIAMOND_TRANSFER.md#zh)**。在指定的 8、10、16 点图上，每条原边独立选任意非负链长，允许选相邻边和同时全选。所得图对任意静态三元表可染。证明由[种子证书](special-cases/LECC_DIAMOND_SEEDS.md#zh)、[系数传递和归纳](special-cases/LECC_DIAMOND_TRANSFER.md)组成。
 
 <a id="reductions"></a>
 ## 四项 A 级成果
@@ -56,6 +61,6 @@
 
 ## 核验和署名
 
-原有局部结果的 10 个 Lean 文件打印了 74 个声明的公理依赖。[候选目录](candidates/verification/build.txt)另有 3 个模块、12 份报告。两个项目分别使用 Lean 4.14.0 和 4.35.0。图论手稿中仍有未形式化的步骤。[核验范围与更正](VERIFICATION.md)给出了对应关系。复核命令见[英文说明](README.md#reproduce-the-checks)。
+原有局部结果的 10 个 Lean 文件打印了 74 个声明的公理依赖。[候选目录](candidates/verification/build.txt)另有 3 个模块、12 份报告。[特例目录](special-cases/README.md#run)有 38 个模块和 95 份报告，其中含候选目录的 3 个模块。根目录使用 Lean 4.14.0，其余两个项目使用 4.35.0。图论手稿中仍有未形式化的步骤。[核验范围与更正](VERIFICATION.md)给出了对应关系。复核命令见[英文说明](README.md#reproduce-the-checks)。
 
 本仓库登记陈冯鹏宇主导的原创研究工作。OpenAI Codex 深度参与数学探索、证明草拟、Lean 形式化与检查。已有文献和外部定理按正文注明。手稿尚未经过独立同行评议。

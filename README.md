@@ -1,12 +1,17 @@
 # Structural reductions and local obstructions in list edge-colouring
 
-**陈冯鹏宇 (Univeroc)** · Research notes dated 25–30 December 2026 · First posted 31 December 2026
+**陈冯鹏宇 (Univeroc)** · Research notes dated 25 December 2026 to 1 January 2027 · First posted 31 December 2026
 
-[中文导读](README.zh-CN.md) · [Four reductions](reductions/README.md) · [Three candidates](candidates/README.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
+[中文导读](README.zh-CN.md) · [Special cases](special-cases/README.md#en) · [Four reductions](reductions/README.md) · [Three candidates](candidates/README.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
 
 The list edge-colouring conjecture asks whether every finite loopless multigraph with an ordinary proper $k$-edge-colouring can be properly edge-coloured from arbitrary fixed lists of at least $k$ colours per edge. Parallel edges retain their identities.
 
-**The general conjecture and its unrestricted cubic case remain open in this work.** This release includes four structural reductions, three separately listed candidates, Chinese manuscripts and an English guide. Two independent build directories cover different parts of the work.
+**The general conjecture and its unrestricted cubic case remain open in this work.** Version 0.4.0 adds [two special cases with complete colourings](special-cases/README.md#en). The four reductions and three candidate reductions retain their separate status.
+
+## When a full colouring is guaranteed
+
+* **[Six endpoints per component](special-cases/README.md#six)**. In an ordinarily three-edge-colourable loopless cubic multigraph with three-element lists, suppose the edges omitting one particular colour form a matching. If each component after deleting it contains at most six of its endpoints, the graph has a list edge-colouring. The [Lean theorem](special-cases/lean/LECC_OMIT_SIX.lean) concludes a colouring of all edges.
+* **[Independent diamond chains](special-cases/LECC_DIAMOND_TRANSFER.md)**. On three specified cubic graphs of orders 8, 10 and 16, each original edge may independently be replaced by a chain of any nonnegative length. All resulting graphs are three-edge-choosable for arbitrary static lists. This is a computer-assisted proof with [reproducible finite checks](special-cases/README.md#run).
 
 <a id="reductions"></a>
 ## Four structural reductions
@@ -53,7 +58,7 @@ The short-list model at a deficient root and the full-list model have different 
 
 ## Reproduce the checks
 
-Use [Elan](https://github.com/leanprover/elan), Git and Python 3.10 or later. The root package pins Lean and Mathlib to 4.14.0. For the candidate proofs use the [separate 4.35.0 instructions](candidates/README.md). From the repository root run
+Use [Elan](https://github.com/leanprover/elan), Git and Python 3.10 or later. The root package pins Lean and Mathlib to 4.14.0. The [candidate proofs](candidates/README.md) and [special cases](special-cases/README.md#run) have separate Lean 4.35.0 build directories. From the repository root run
 
 ```sh
 lake update

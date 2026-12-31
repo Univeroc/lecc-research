@@ -1,0 +1,7 @@
+G8 grid checks 205
+G8 pivot (3, 6) supports 38 connected 32 matchings 30 repeated (-1, 2)
+N10 grid checks 700
+N10 pivot (6, 8) supports 229 connected 145 matchings 143 repeated (-1, 1)
+G16 grid checks 5771
+G16 pivot (2, 8) supports 1858 connected 1075 matchings 1073 repeated (-2, -2)
+PASS

@@ -1,0 +1,4 @@
+full witness: 38 vertices, 57 edges, ordinary rows verified
+ordinary assignments 864 distinct terminal descriptions 104
+allowable sets 30 of 70, 105 pairings, min/max 5 12 of 16
+complementary choices verified, so the two copies are compatible

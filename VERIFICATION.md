@@ -1,8 +1,23 @@
 # Verification record · 核验范围
 
-The Lean checks below cover the local formalizations accompanying the 30 December 2026 manuscripts. The source files were rechecked on 31 December in a separate build directory using Lean 4.14.0 (410fab728470) with Mathlib v4.14.0. The finite version of Hall's theorem came from that Mathlib source tree. The ten project modules compile with warnings treated as errors.
+The Lean checks in the root package cover the local formalizations accompanying the 30 December 2026 manuscripts. The source files were rechecked on 31 December in a separate build directory using Lean 4.14.0 (410fab728470) with Mathlib v4.14.0. The finite version of Hall's theorem came from that Mathlib source tree. The ten project modules compile with warnings treated as errors.
 
 [Raw axiom reports and source hashes](verification/build.txt) · [Rebuild script](scripts/check.py) · [Main page](README.md)
+
+<a id="special-cases"></a>
+## Two special cases · 两类完整染色结论
+
+The [special cases package](special-cases/README.md) in v0.4.0 has a separate build and two independent sets of hypotheses.
+
+| Proof | Scope | Evidence |
+| --- | --- | --- |
+| [Six endpoints per component](special-cases/LECC_SIX_TERMINALS.md) | A matching omits one colour. Each component of the remaining graph has at most six endpoints. The graph is loopless, cubic and ordinarily three-edge-colourable. | [Lean 4.35.0 theorem](special-cases/lean/LECC_OMIT_SIX.lean), [38 modules and 95 axiom reports](special-cases/verification/build.txt) |
+| [Two-row and four-omission variants](special-cases/LECC_MATCHING_OMISSIONS.md) | Ordinary three-edge-colouring required. The graph may be subcubic. The missing edges must form a matching. | [Lean declarations](special-cases/lean/LECC_MATCHING_OMISSIONS.lean) in the same 38 modules |
+| [Independent diamond chains](special-cases/LECC_DIAMOND_TRANSFER.md) | Arbitrary three-element lists on three specified seed families. The lengths are unrestricted. | Hand proof with [finite H1 checks](special-cases/verification/diamond_seeds.txt) and [H2 witnesses](special-cases/verification/diamond_transfer.txt) |
+
+The [Lean audit](special-cases/scripts/check.py) rebuilt every module in a fresh directory using prebuilt Mathlib v4.35.0. The 95 reports include the candidate package's 12. Only subsets of the three standard axioms were accepted. The [finite pairing example](special-cases/LECC_SIX_TERMINALS.md#limit) is outside the Lean proof.
+
+The diamond verifiers compare two coefficient algorithms on 6,676 seed calls and 34,176 deletion entries. These are cross-checks in the same project. The passage to arbitrary chain lengths uses a proof by induction and Galié's one-diamond theorem. The diamond result has no complete Lean proof in this version. [Commands and coverage](special-cases/README.md#run).
 
 <a id="reductions"></a>
 ## Hand-checked reductions · 四项结构归约的核验范围
