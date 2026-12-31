@@ -1,14 +1,26 @@
-# Local obstructions in list edge-colouring
+# Structural reductions and local obstructions in list edge-colouring
 
-**陈冯鹏宇 (Univeroc)** · Research notes dated 30 December 2026 · First posted 31 December 2026
+**陈冯鹏宇 (Univeroc)** · Research notes dated 25–30 December 2026 · First posted 31 December 2026
 
-[中文导读](README.zh-CN.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
+[中文导读](README.zh-CN.md) · [Four reductions](reductions/README.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
 
 The list edge-colouring conjecture asks whether every finite loopless multigraph with an ordinary proper $k$-edge-colouring can be properly edge-coloured from arbitrary fixed lists of at least $k$ colours per edge. Parallel edges retain their identities.
 
-**The general conjecture and its unrestricted cubic case remain open in this work.** This release studies what a counterexample would force at a vertex and across a cut. It includes Chinese manuscripts and ten Lean files with axiom reports for 74 distinct local declarations.
+**The general conjecture and its unrestricted cubic case remain open in this work.** This release includes four structural reductions with hand proofs in Chinese, an English guide, and ten Lean files with axiom reports for 74 separate local declarations.
 
-## A result to start with
+<a id="reductions"></a>
+## Four structural reductions
+
+The project assigns these results its internal grade **A / V2** for removing intermediate requirements at arbitrary size, with the proofs and hypotheses checked step by step within the project. [Verification details](VERIFICATION.md#reductions) separate the hand proofs from the Lean results.
+
+1. **[Removing nontrivial odd cuts of size k](reductions/README.md#odd-cuts)**. For every $k\ge3$, it suffices to handle connected $k$-regular graphs admitting ordinary $k$-edge-colourings in which all nontrivial odd cuts have size greater than $k$. The construction preserves the palette and transfers solutions in both directions.
+2. **[Large girth and cyclic edge-connectivity five](reductions/README.md#cubic)**. A failure for three lists would yield a sequence of simple cubic examples with widely separated list changes. Every choice of a colour and a maximal matching in its support would leave linearly many vertex-disjoint obstructions, measured against the number of vertices with incident lists that differ.
+3. **[Filling a connected bipartite part at optimum cost](reductions/README.md#body)**. On a specified family, a transformation preserves the minimum number of uncoloured edges. From any complete colouring of the new bipartite part, each attainable missing-colour vector can be reached in steps using at most three colours and changing at most six endpoint entries.
+4. **[Prescribed distant positions and expansion of every colour support](reductions/README.md#supports)**. After deletion of any subset of a designated matching, the graph and each colour support retain a uniform positive expansion bound. The reduction transfers exact sets of uncoloured edges in each copy of the input.
+
+The hypotheses differ across the four results. In particular, the graph used for the last recolouring statement need not have the bipartite structure required in the third result.
+
+## A local result with Lean lemmas
 
 Take a path of even positive length with fixed edge lists. The left request forbids colour $a$ on the first edge and the right request forbids $b$ on the last edge. Among **ordered pairs with $a$ different from $b$** for which each request can be met separately, at most one pair fails jointly.
 
@@ -16,7 +28,7 @@ For example, take consecutive lists $\{1,2\}$ and $\{2,3\}$. Avoiding 1 on the f
 
 [Proof and assumptions](notes/LECC_ROOT_EVEN_PATH.md#path) · [Lean lemmas](lean/LECC_ROOT_EVEN_PATH.lean)
 
-## Contents
+## Local results and proof strategy
 
 | Question | Result | Scope |
 | --- | --- | --- |

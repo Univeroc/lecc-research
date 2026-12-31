@@ -1,10 +1,24 @@
 # Verification record · 核验范围
 
-This record covers the 30 December 2026 manuscripts. The source files were rechecked on 31 December in a separate build directory using Lean 4.14.0 (410fab728470) with Mathlib v4.14.0. The finite version of Hall's theorem came from that Mathlib source tree. The ten project modules compile with warnings treated as errors.
+The Lean checks below cover the local formalizations accompanying the 30 December 2026 manuscripts. The source files were rechecked on 31 December in a separate build directory using Lean 4.14.0 (410fab728470) with Mathlib v4.14.0. The finite version of Hall's theorem came from that Mathlib source tree. The ten project modules compile with warnings treated as errors.
 
 [Raw axiom reports and source hashes](verification/build.txt) · [Rebuild script](scripts/check.py) · [Main page](README.md)
 
-## What was checked
+<a id="reductions"></a>
+## Hand-checked reductions · 四项结构归约的核验范围
+
+The four [structural reductions](reductions/README.md) in v0.2.0 are hand proofs. The internal grade A describes the contribution to a proof strategy. V2 describes a step-by-step review of the reasoning and hypotheses within the project. These grades carry no external peer-review or Lean certification. The original numbering is retained in edited excerpts. Their supporting arguments do not add to the count of four.
+
+| 结果 | 项目内逐步核对的范围 | 限制 |
+| --- | --- | --- |
+| [无非平凡紧奇割](reductions/LECC_TIGHT_CUT_REDUCTION.md#statement) | §§1–4 的补度、四口件、实际列表的双向传递及逐割计数 | 不保留最少边反例的阶。一般度数允许小偶割。 |
+| [三列表放大](reductions/LECC_KELSHI_PACKING.md#cubic) | 定理二的六口传色、割界、围长与所有极大匹配共用的坏块计数 | [外部存在性输入](reductions/LECC_KELSHI_PACKING.md#snark)取自 Karabáš 等的论文。定理一使用另一类序列。 |
+| [先染二部本体](reductions/LECC_RESERVE_F_LAST.md#reachability) | 全部接线版本的费用等式、起点任意性、三色及六个端点的计数 | 未证明未变换本体可无损染满。没有单调性结论。 |
+| [逐色扩张与读回](reductions/LECC_DISTANT_JUNCTIONS_expansion.md#original) | 定理 1、任删同岸边后的扩张、指定空位、[定理 3 的星记录](reductions/LECC_DISTANT_JUNCTIONS_ports.md#ports) | 距离门槛须事先固定。初次整理可能涉及全图。此后单次改星才有统一改边上界。 |
+
+The [three-layer argument](reductions/LECC_SIX_PORT_LIFT.md) is a technical input. The [cut](reductions/LECC_DISTANT_JUNCTIONS_cut_check.md) and [incidence](reductions/LECC_DISTANT_JUNCTIONS_incidence_check.md) notes examine specific steps given the stated construction. None of the four reductions are counted in the 74 axiom reports below.
+
+## What was checked in Lean
 
 Each row counts distinct declarations named by `#print axioms`. The count measures the scope of this audit. Some declarations are intermediate lemmas. Their precise hypotheses are in the source.
 
