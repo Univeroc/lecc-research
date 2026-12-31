@@ -43,4 +43,4 @@ The last command recompiles the local modules into a fresh temporary directory, 
 
 ## Authorship
 
-This repository records original project work led by 陈冯鹏宇 (Univeroc). OpenAI Codex provided substantial assistance with mathematical exploration, drafting, Lean formalization and checks. References to prior results are included in the notes. The work has not undergone independent peer review. No claim of priority over unpublished or unexamined work is made.
+This repository records original project work led by 陈冯鹏宇 (Univeroc). OpenAI Codex provided substantial assistance with mathematical exploration, drafting, Lean formalization and checks. References to prior results are included in the notes. The work has not undergone independent peer review.
