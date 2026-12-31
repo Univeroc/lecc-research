@@ -11,7 +11,7 @@ The list edge-colouring conjecture asks whether every finite loopless multigraph
 ## When a full colouring is guaranteed
 
 * **[Six endpoints per component](special-cases/README.md#six)**. In an ordinarily three-edge-colourable loopless cubic multigraph with three-element lists, suppose the edges omitting one particular colour form a matching. If each component after deleting it contains at most six of its endpoints, the graph has a list edge-colouring. The [Lean theorem](special-cases/lean/LECC_OMIT_SIX.lean) concludes a colouring of all edges.
-* **[Independent diamond chains](special-cases/LECC_DIAMOND_TRANSFER.md)**. On three specified cubic graphs of orders 8, 10 and 16, each original edge may independently be replaced by a chain of any nonnegative length. All resulting graphs are three-edge-choosable for arbitrary static lists. This is a computer-assisted proof with [reproducible finite checks](special-cases/README.md#run).
+* **[Independent diamond chains](special-cases/LECC_DIAMOND_TRANSFER.md)**. On three specified cubic graphs of orders 8, 10 and 16, each original edge may independently be replaced by a chain of any nonnegative length. All resulting graphs are three-edge-choosable for arbitrary static lists. This is a computer-assisted proof with [reproducible finite checks](special-cases/README.md#run) and a [local Lean proof of the coefficient transfer](special-cases/LECC_DIAMOND_LOCAL.md).
 
 <a id="reductions"></a>
 ## Four structural reductions

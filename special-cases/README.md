@@ -24,9 +24,9 @@
 
 从 [8、10、16 点的三张指定三正则图](LECC_DIAMOND_SEEDS.md#graphs) 中任选一张，对每一条原边各自选任意非负长度，换成相应长度的菱形链。允许相邻边同时替换，也允许全选。得到的图对**任意静态三元表**都有正常列表边染色。因此列表边色数与普通边色数都为三。
 
-[定理与证明](LECC_DIAMOND_TRANSFER.md) · [中文导读](LECC_DIAMOND_TRANSFER.md#zh) · [种子证明](LECC_DIAMOND_SEEDS.md) · [传递证书](verification/diamond_transfer.txt)
+[定理与证明](LECC_DIAMOND_TRANSFER.md) · [中文导读](LECC_DIAMOND_TRANSFER.md#zh) · [种子证明](LECC_DIAMOND_SEEDS.md) · [传递证书](verification/diamond_transfer.txt) · [局部 Lean 证明](LECC_DIAMOND_LOCAL.md#zh)
 
-这是手证和有限程序核验结合的无限族定理。单次替换使用 Galié 的定理。本文给出多条原边连续替换时，如何把删边后的短表证书传到下一步。没有要求任何指定颜色在大部分列表中出现。
+这是手证和有限程序核验结合的无限族定理。Lean 已核验四颗新星的局部恒等式和模三行空间的传递，整条图论证明尚未形式化。单次替换使用 Galié 的定理。本文给出多条原边连续替换时，如何把删边后的短表证书传到下一步。没有要求任何指定颜色在大部分列表中出现。
 
 **一般静态 LECC 和任意普通三边可染三正则图的三列表问题仍未解决。**
 
@@ -54,6 +54,14 @@ lake env python scripts/check.py
 ~~~
 
 The [audit script](scripts/check.py) recompiles the 38 modules into an empty temporary directory and checks 95 distinct declarations. The [record](verification/build.txt) includes source hashes and printed axioms. The first three modules and their twelve reports are shared with the [candidate package](../candidates/README.md). A prebuilt Mathlib tree was used for the recorded run. Only subsets of `propext`, `Classical.choice` and `Quot.sound` are allowed.
+
+The [diamond supplement](LECC_DIAMOND_LOCAL.md) is a standalone Lean file with only the standard library. In the same directory run
+
+~~~sh
+lean -DwarningAsError=true LECC_DIAMOND_LOCAL.lean
+~~~
+
+The [42 additional reports](verification/diamond_lean.txt) cover the four local factors, the transport of row combinations with arbitrary exterior weights and the linear implication of the support equations. The derivation of those equations, the conversion from graphs to exterior data, the finite seed calculations and the graph induction remain outside this file.
 
 The finite checks need only the Python standard library. Run them from `special-cases`.
 

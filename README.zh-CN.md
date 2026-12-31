@@ -11,7 +11,7 @@
 ## 已有完整染色证明的两类特例
 
 - **[每分量六端点](special-cases/LECC_SIX_TERMINALS.md)**。有限三正则无自环多重图已有普通三边染色，每边给三元表。若某个颜色缺席的边组成匹配，且删去该匹配后每个分量至多含其六个端点，则全图有列表解。[Lean 定理](special-cases/lean/LECC_OMIT_SIX.lean)和[复编记录](special-cases/verification/build.txt)已公开。
-- **[三张种子图的任意菱形链](special-cases/LECC_DIAMOND_TRANSFER.md#zh)**。在指定的 8、10、16 点图上，每条原边独立选任意非负链长，允许选相邻边和同时全选。所得图对任意静态三元表可染。证明由[种子证书](special-cases/LECC_DIAMOND_SEEDS.md#zh)、[系数传递和归纳](special-cases/LECC_DIAMOND_TRANSFER.md)组成。
+- **[三张种子图的任意菱形链](special-cases/LECC_DIAMOND_TRANSFER.md#zh)**。在指定的 8、10、16 点图上，每条原边独立选任意非负链长，允许选相邻边和同时全选。所得图对任意静态三元表可染。证明由[种子证书](special-cases/LECC_DIAMOND_SEEDS.md#zh)、[系数传递和归纳](special-cases/LECC_DIAMOND_TRANSFER.md)组成。另有[局部传递的 Lean 证明](special-cases/LECC_DIAMOND_LOCAL.md#zh)。
 
 <a id="reductions"></a>
 ## 四项 A 级成果

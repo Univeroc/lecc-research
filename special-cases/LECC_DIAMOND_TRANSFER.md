@@ -2,7 +2,7 @@
 
 陈冯鹏宇 (Univeroc) · 1 January 2027 · Mathematical development and verification with OpenAI Codex
 
-[Seed definitions and H1](LECC_DIAMOND_SEEDS.md#graphs) · [Transfer program](scripts/check_diamond_transfer.py) · [All 102 witnesses](verification/diamond_transfer.txt) · [中文导读](#zh)
+[Seed definitions and H1](LECC_DIAMOND_SEEDS.md#graphs) · [Local Lean proof](LECC_DIAMOND_LOCAL.md) · [Transfer program](scripts/check_diamond_transfer.py) · [All 102 witnesses](verification/diamond_transfer.txt) · [中文导读](#zh)
 
 <a id="statement"></a>
 ## 1. Theorem
@@ -145,7 +145,7 @@ For the deleted seed matrices the first algorithm uses $t=b+u_j$. The coefficien
 | $G_{16}$ | 25,392 | 44 | 4 |
 | Total | 34,176 | 98 | 4 |
 
-The computations prove finite assertions about the seeds and the four new stars. The passage to unbounded lengths is the mathematical induction in §§2–6. This note makes no claim for arbitrary cubic graphs. The proof is computer-assisted and has no complete Lean formalization here.
+The [Lean supplement](LECC_DIAMOND_LOCAL.md) checks the four-star expansion and the transfer and unit-vector arguments for arbitrary exterior term lists. It also proves the linear obstruction given the support equations. The computations prove finite assertions about the seeds and the four new stars. The passage to unbounded lengths is the mathematical induction in §§2–6. This note makes no claim for arbitrary cubic graphs. The proof is computer-assisted and has no complete Lean formalization here.
 
 ## References
 
