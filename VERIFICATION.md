@@ -4,6 +4,19 @@ The Lean checks in the root package cover the local formalizations accompanying 
 
 [Raw axiom reports and source hashes](verification/build.txt) · [Rebuild script](scripts/check.py) · [Main page](README.md)
 
+<a id="two-factorizations"></a>
+## Two 1-factorizations · 两份完美匹配分解
+
+The [v0.5.0 manuscript](papers/two-factorizations/LECC_TWO_FACTORIZATIONS.pdf) gives a hand proof for all $k\ge 3$ under the stated factorization hypothesis. It awaits independent review. There is no Lean verification of the full proof.
+
+The [Python script](papers/two-factorizations/check_two_factorizations_table.py) checks the root-of-unity averages and table entries in Section 4 for each $k$ from 3 through 20. It fixes one node by rotation, enumerates the other nodes used by each term and reduces integer polynomials modulo the corresponding cyclotomic polynomial. Run from the repository root with Python 3.10 or later and assertions enabled.
+
+~~~
+python papers/two-factorizations/check_two_factorizations_table.py
+~~~
+
+程序只检查指定次数下的单位根平均值和表项。任意 $k$ 的恒等式及其在图上的应用由正文手证，整篇尚未独立评审或完整形式化。
+
 <a id="special-cases"></a>
 ## Two special cases · 两类完整染色结论
 

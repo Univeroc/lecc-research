@@ -2,13 +2,23 @@
 
 **陈冯鹏宇（Univeroc）** · 2026 年 12 月 25 日至 2027 年 1 月 1 日研究记录 · 2026 年 12 月 31 日首次公开
 
-[English](README.md) · [两类弱化版证明](special-cases/README.md) · [四项归约](reductions/README.md) · [三项候选](candidates/README.md) · [核验说明](VERIFICATION.md) · [Lean 源码](lean/) · [编译记录](verification/build.txt)
+[English](README.md) · [两份完美匹配分解](papers/two-factorizations/) · [三正则特例](special-cases/README.md) · [四项归约](reductions/README.md) · [三项候选](candidates/README.md) · [核验说明](VERIFICATION.md) · [Lean 源码](lean/) · [编译记录](verification/build.txt)
 
 设有限无自环多重图有一份普通正常 $k$ 边染色。给每条实边分别指定至少 $k$ 个可用色，能否总从各表中取一个颜色，使共端的不同实边异色？下文研究的是事先给齐全部列表的静态问题。平行边保留各自身份。
 
-**本版没有证明一般 LECC，也没有证明任意三正则图上的猜想。** v0.4.0 收入[两类能保证整图可染的特例](special-cases/README.md)，原有四项 A 级归约和三项候选的分类不变。
+**本版没有证明一般 LECC，也没有证明任意三正则图上的猜想。**
 
-## 已有完整染色证明的两类特例
+## 恰有两份完美匹配分解的正则多重图
+
+[五页英文论文](papers/two-factorizations/LECC_TWO_FACTORIZATIONS.pdf) · [LaTeX 源码](papers/two-factorizations/LECC_TWO_FACTORIZATIONS.tex) · [表格检查程序](papers/two-factorizations/check_two_factorizations_table.py) · [核验范围](VERIFICATION.md#two-factorizations)
+
+**v0.5.0 稿件中的定理。** 对任意 $k\ge 3$，设非空有限无自环 $k$ 正则多重图的边集恰有两种划分成完美匹配的方式。给每条边任意指定至少 $k$ 个可用颜色，全图就能从这些静态列表中正常边染色。计数时忽略匹配的排列顺序，区分平行边。两份分解可以共享部分匹配。
+
+**推论。** 普通 $k$ 边可染的 $k$ 正则反例至少要有四份这样的分解。证明通过交换两条标记边的权重，处理两份分解符号相反、相互抵消的情形。
+
+这篇手稿有 AI 协助，尚待独立评审。Python 程序只核对了第 4 节中 $3\le k\le 20$ 的算式。
+
+## 此前的两类三正则特例
 
 - **[每分量六端点](special-cases/LECC_SIX_TERMINALS.md)**。有限三正则无自环多重图已有普通三边染色，每边给三元表。若某个颜色缺席的边组成匹配，且删去该匹配后每个分量至多含其六个端点，则全图有列表解。[Lean 定理](special-cases/lean/LECC_OMIT_SIX.lean)和[复编记录](special-cases/verification/build.txt)已公开。
 - **[三张种子图的任意菱形链](special-cases/LECC_DIAMOND_TRANSFER.md#zh)**。在指定的 8、10、16 点图上，每条原边独立选任意非负链长，允许选相邻边和同时全选。所得图对任意静态三元表可染。证明由[种子证书](special-cases/LECC_DIAMOND_SEEDS.md#zh)、[系数传递和归纳](special-cases/LECC_DIAMOND_TRANSFER.md)组成。另有[局部传递的 Lean 证明](special-cases/LECC_DIAMOND_LOCAL.md#zh)。

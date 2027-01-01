@@ -2,13 +2,23 @@
 
 **陈冯鹏宇 (Univeroc)** · Research notes dated 25 December 2026 to 1 January 2027 · First posted 31 December 2026
 
-[中文导读](README.zh-CN.md) · [Special cases](special-cases/README.md#en) · [Four reductions](reductions/README.md) · [Three candidates](candidates/README.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
+[中文导读](README.zh-CN.md) · [Two 1-factorizations](papers/two-factorizations/) · [Cubic special cases](special-cases/README.md#en) · [Four reductions](reductions/README.md) · [Three candidates](candidates/README.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
 
 The list edge-colouring conjecture asks whether every finite loopless multigraph with an ordinary proper $k$-edge-colouring can be properly edge-coloured from arbitrary fixed lists of at least $k$ colours per edge. Parallel edges retain their identities.
 
-**The general conjecture and its unrestricted cubic case remain open in this work.** Version 0.4.0 adds [two special cases with complete colourings](special-cases/README.md#en). The four reductions and three candidate reductions retain their separate status.
+**The general conjecture and its unrestricted cubic case remain open in this work.**
 
-## When a full colouring is guaranteed
+## Regular multigraphs with exactly two 1-factorizations
+
+[Read the five-page paper](papers/two-factorizations/LECC_TWO_FACTORIZATIONS.pdf) · [LaTeX source](papers/two-factorizations/LECC_TWO_FACTORIZATIONS.tex) · [Check the table](papers/two-factorizations/check_two_factorizations_table.py) · [Verification scope](VERIFICATION.md#two-factorizations)
+
+**Theorem in the v0.5.0 draft.** Let $k\ge 3$. If a nonempty finite loopless $k$-regular multigraph has exactly two partitions of its edges into perfect matchings, it admits a proper edge colouring from any fixed lists of at least $k$ colours per edge. We ignore the order of the matchings and distinguish parallel edges. The two partitions may share matchings.
+
+**Consequence.** Any ordinarily $k$-edge-colourable $k$-regular counterexample must have at least four such partitions. The proof handles cancellation between two factorizations of opposite signs by exchanging the weights on two marked edges.
+
+This AI-assisted manuscript awaits independent review. The Python check covers the arithmetic in Section 4 for $3\le k\le 20$.
+
+## Two earlier cubic cases
 
 * **[Six endpoints per component](special-cases/README.md#six)**. In an ordinarily three-edge-colourable loopless cubic multigraph with three-element lists, suppose the edges omitting one particular colour form a matching. If each component after deleting it contains at most six of its endpoints, the graph has a list edge-colouring. The [Lean theorem](special-cases/lean/LECC_OMIT_SIX.lean) concludes a colouring of all edges.
 * **[Independent diamond chains](special-cases/LECC_DIAMOND_TRANSFER.md)**. On three specified cubic graphs of orders 8, 10 and 16, each original edge may independently be replaced by a chain of any nonnegative length. All resulting graphs are three-edge-choosable for arbitrary static lists. This is a computer-assisted proof with [reproducible finite checks](special-cases/README.md#run) and a [local Lean proof of the coefficient transfer](special-cases/LECC_DIAMOND_LOCAL.md).

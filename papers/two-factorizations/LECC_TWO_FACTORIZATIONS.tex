@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=25mm,bottom=26mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,xcolor,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal]{hyperref}
+\definecolor{ink}{HTML}{153844}
+\definecolor{sea}{HTML}{03695E}
+\newtheorem{theorem}{Theorem}
+\newcommand{\E}{\mathbb E}
+\newcommand{\parthead}[2]{\par\bigskip\noindent{\large\bfseries\color{ink}#1\quad #2}\par\smallskip}
+\newcommand{\subhead}[1]{\par\medskip\noindent{\bfseries\color{sea}#1.}\enspace}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{sea}\textsf{LIST EDGE COLOURING \enspace / \enspace RESEARCH NOTE}}
+\fancyhead[R]{\small\color{ink}\textsf{Draft for review \enspace 1 January 2027}}
+\fancyfoot[L]{\small\color{ink}Two 1-factorizations}
+\fancyfoot[R]{\small\color{ink}\thepage}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\raggedbottom
+\hypersetup{pdftitle={List edge colouring of regular multigraphs with two 1-factorizations}}
+\begin{document}
+\noindent{\LARGE\bfseries\color{ink}List edge colouring of regular multigraphs\\[3pt]with two 1-factorizations\par}
+\medskip
+\noindent{\small\textsf{Univeroc LECC project \quad / \quad AI-assisted working draft \quad / \quad Unrefereed}}
+\bigskip
+
+\noindent\textbf{Abstract.} We give a proof that a finite loopless $k$-regular multigraph with exactly two unordered 1-factorizations is $k$-edge-choosable. The case of opposite signs escapes the usual nonzero signed sum criterion. We mark two edges in a determinant expansion and interchange their weights. A third-degree coefficient then forces the lists on the changing factors to have a common set of colours. The two factorizations may share perfect matchings.
+
+\parthead{1}{Statement and scope}
+A \emph{1-factorization} is a partition of the edges into perfect matchings, called factors. The factors are unlabelled. Parallel edges have individual identities. In particular, the count is taken before quotienting by any graph automorphisms. A proper edge colouring gives distinct colours to distinct incident edges.
+
+\begin{theorem}
+Let $G$ be a nonempty finite loopless $k$-regular multigraph, $k\ge3$. If $G$ has exactly two 1-factorizations, then every assignment of lists of size at least $k$ to its edges admits a proper edge colouring from those lists.
+\end{theorem}
+
+Order the edges at each vertex. Label the factors of $F$ by $1,\ldots,k$ and write $\epsilon_F$ for the product of the signs of the resulting local permutations. The graph has even order, so the product is independent of the labelling. The classical criterion $\sum_F\epsilon_F\ne0$ suffices for list edge colouring [1]. We recover this implication below, including for smaller positive degrees.
+
+\subhead{An immediate consequence}
+A $k$-regular, ordinarily $k$-edge-colourable counterexample must have at least four 1-factorizations. The signed sum forces an even number, and the theorem excludes two.
+
+\subhead{An infinite family}
+$K_{3,3}$ has six perfect matchings. Each has a complementary six-cycle, with a unique unordered split into two perfect matchings. Thus there are $6/3=2$ factorizations. Replacing any cubic vertex by a triangle, one old edge per new vertex, preserves this count. Each ordinary three-edge colouring uses all three colours on the triangle and hence on its external edges. Conversely the external colours determine each opposite internal edge. These operations commute with colour permutations.
+
+The first replacement gives the eight-vertex graph in Tanaka's online counterexample [2]. Further replacements give nonbipartite simple examples of unbounded order. The two signs are opposite on $K_{3,3}$, since swapping two vertices in one part reverses the local orders at three opposite vertices. Use neighbour orders induced by fixed orders on the parts. Each triangle replacement changes both signs by the same factor, since the ratio of the three new local signs to the old one is invariant under permuting the three colours.
+
+\subhead{Scope}
+All lists are fixed in advance. Incident edges may have arbitrarily overlapping or identical lists. We use no kernel-perfect orientation. Shared colour variables encode actual colour equality, so the proof does not give a correspondence colouring theorem.
+
+\newpage
+\parthead{2}{Edge weights and two cancellations}
+Trim each list $L_e$ to size $k$ and suppose there is no list colouring. Work over a rational function field of characteristic zero in variables $z_c$ for the colour names and distinct nodes $t_1,\ldots,t_k$. Write
+\[
+ P_e(X)=\prod_{c\in L_e}(X-z_c),\qquad D(X)=\prod_{i=1}^k(X-t_i),\qquad D_i=D'(t_i).
+\]
+For each choice of one listed colour per edge, put the column $((t_i-z_c)^{-1})_{i=1}^k$ at both ends of an edge assigned $c$. Multiply the vertex determinants in the fixed local orders, weight by the product of arbitrary edge weights $w_{e,c}$, and sum over choices. Every term vanishes by a repeated column at some vertex.
+
+Expand all determinants first. Each incidence receives a slot, bijectively at each vertex. On setting $r_e(X)=\sum_{c\in L_e} w_{e,c}/(X-z_c)$, the edge factor is
+\[
+ H_e(i,j)=\begin{cases}
+ (r_e(t_i)-r_e(t_j))/(t_j-t_i), & i\ne j,\\
+ -r'_e(t_i), & i=j.
+ \end{cases}
+\]
+Every proper rational fraction with denominator $P_e$ is available by partial fractions. The default choice $r_e=1-D/P_e$ gives a diagonal matrix with entries $D_i/P_e(t_i)$. With all edges default, only labelled factorizations contribute. Cancelling the common factor $k!\prod_i D_i^{|V(G)|/2}$ gives
+\[
+ \sum_F\epsilon_F\,\E W=0,\qquad
+ W=\prod_g P_g(t_{\sigma(M_F(g))})^{-1}. \tag{1}
+\]
+Here $M_F(g)$ is the factor containing $g$ and $\sigma$ is a uniform labelling of the factors of $F$. Putting all $z_c=0$ in (1) proves $\sum_F\epsilon_F=0$ since $W$ then has the same nonzero value for all terms. The default calculation works for every $k\ge1$.
+
+\subhead{One marked edge}
+At a single marked edge $e$ both slots must still agree. Each slot occurs an even number of times in total, and default edges use slots in pairs. The map from the $k$ weights to the $k$ diagonal entries is invertible. Indeed, multiply column $j$ of $((t_i-z_{c_j})^{-2})_{ij}$ by $(t_j-z_{c_j})^2$ and specialize $z_{c_j}=t_j$ after cancellation to get the identity. Thus (1) holds with the extra indicator $\mathbf1_{\sigma(M_F(e))=1}$. Multiply by $\prod_i t_i^{k|V(G)|/2}$, set $t_1=1$ and let the other nodes tend to infinity. Writing $b_c(M)=|\{g\in M:c\in L_g\}|$, we obtain
+\[
+ \sum_F\epsilon_F\prod_c (1-z_c)^{-b_c(M_F(e))}=0. \tag{2}
+\]
+The indicator has probability $1/k$ in every summand, which cancels. All specializations here take place after clearing the common factors in the rational identities.
+
+\subhead{Two marked edges}
+For a polynomial $T$ of degree below $k$, use $r_e=T-DQ_e/P_e$, where $Q_e$ is the quotient on dividing $TP_e$ by $D$. This is a proper fraction. Its values at the nodes are $T(t_i)$. Its diagonal entries, divided by the default entries, are
+\[
+ A_e(T)_i=Q_e(t_i)-T'(t_i)P_e(t_i)/D_i. \tag{3}
+\]
+\newpage
+\parthead{3}{The comparison for two factorizations}
+Mark $e,f$ with $T,S$, respectively, then subtract the expansion with $S,T$. By slot parity, if the two ends of one edge use different slots, both marked edges must use the same unordered pair of distinct slots. Their off-diagonal product is unchanged by the exchange. With $a=\sigma(M_F(e))$ and $b=\sigma(M_F(f))$, the remaining identity is
+\[
+ \sum_F\epsilon_F\,\E W\big(A_e(T)_a A_f(S)_b-A_e(S)_a A_f(T)_b\big)=0. \tag{4}
+\]
+
+\subhead{The changing factors}
+Let $F^+,F^-$ be the two factorizations. Their signs are opposite by (1). Form a bipartite multigraph with one shore for each factorization. Each original edge joins its two factors. In each connected component, either shore partitions the same set of original edges. A two-vertex component is a common factor. There is exactly one other component: two such components would allow four distinct factorizations by independent choices of shores. Write $r$ for the number of factors on either side of that component, $2\le r\le k$. Call its edges changing.
+
+By (2) the two factors containing any given edge have the same colour counts, since the variables $(1-z_c)^{-1}$ are algebraically independent. Thus every changing factor on either side has the same multiset of listed colours. Identify common factors and pair the other factors across the shores by any bijection. Under this identification the weight $W$ is identical on both sides and invariant under permuting the labels of the $r$ changing factors.
+
+\subhead{The difference formula}
+Call two changing edges linked if they share a factor in exactly one factorization. Their linkage graph is connected. Indeed, on merging parallel edges of the changing component its line graph is connected and has at least two vertices. Restoring a parallel class replaces its vertex by independent copies with the same nonempty neighbourhood.
+
+For a linked pair $e,f$, take the side on which they share a factor first. Denote the nodes on two distinct changing factors by $u,v$. Write $\delta g=g(u)-g(v)$ for a function of the node. For any functions $g,h$, symmetry under the swap of $u,v$ gives
+\[
+ \E\big[Wg(u)h(u)\big]-\E\big[Wg(u)h(v)\big]
+    =\tfrac12\E\big[W\,\delta g\,\delta h\big].
+\]
+Let $B_{e,j}(t_i)=kA_e(X^j)_i$ for $j=1,2$. Apply the last identity to each product in (4), with $T=X$, $S=X^2$. The two signs are opposite, so
+\[
+ \E W\big(\delta B_{e,1}\,\delta B_{f,2}-\delta B_{e,2}\,\delta B_{f,1}\big)=0. \tag{5}
+\]
+This is where the hypothesis of just two factorizations enters the coefficient calculation.
+
+\subhead{Taking the cubic term}
+Specialize the nodes to the $k$th roots of unity, so $D=X^k-1$. Put $p=k-1$, $q=k-2$. Let $x_e,y_e,w_e$ be the first three elementary symmetric polynomials of the $z_c$ on $L_e$. Modulo node-independent terms and terms of degree above three in the colour variables, (3) gives
+\[
+ B_{e,1}(t)=pt-y_e t^{-1}+w_e t^{-2},\qquad
+ B_{e,2}(t)=qt^2-qx_e t+2w_e t^{-1}. \tag{6}
+\]
+Indeed the coefficient multiplying $[X^{k-j}]P_e$ in $B_{e,s}(t)$ is $(k\mathbf1_{j\le s}-s)t^{s-j}$. Terms constant in the node disappear from (5).
+\newpage
+\parthead{4}{A coefficient identity for a linked pair}
+Use $X_i,Y_i$ for the first two elementary symmetric polynomials of the multiset on factor $i$, and $h_i=X_i^2-Y_i$. Use a subscript $0$ for the common values on changing factors. With the sum over all $k$ factors, put
+\[
+ U=\sum_i X_i,\qquad H=\sum_i h_i,\qquad J=UX_0-kY_0-H.
+\]
+Write $t(i)$ for the random node on factor $i$. The terms of $W$ of degrees zero, one and two are
+\[
+ W_0=1,\qquad W_1=\sum_i\frac{X_i}{t(i)},\qquad
+ W_2=\sum_i\frac{h_i}{t(i)^2}+\sum_{i<j}\frac{X_iX_j}{t(i)t(j)}.
+\]
+The constant part of the bracket in (5) is zero, so the third-degree part of $W$ is unnecessary.
+
+\subhead{Three averages}
+For the notation $\delta t^j=u^j-v^j$, we need
+\begin{align*}
+ \E[\delta t^j\,\delta t^{-j}]&=2k/p \quad(j=1,2),\\
+ \E[\delta t^{-1}\,\delta t^2\, W_1]&=2k(kX_0-U)/(pq),\\
+ \E[(\delta t)^2 W_2]&=2kJ/(pq).
+\end{align*}
+For distinct random nodes $u,v$, the average of $(u/v)^j$ is $-1/p$ for $j=1,2$. This proves the first line. Here is the full table for the other two. The entries are expectations multiplied by $pq/(2k)$. A coordinate is \emph{inside} if its factor is one of the two bearing $u,v$.
+\[
+\begin{array}{l|ccc}
+ &\text{inside}&\text{outside}&\\ \hline
+ \delta t^{-1}\,\delta t^2/t(i)&q/2&-1&\\
+ (\delta t)^2/t(i)^2&q/2&-1&\\[2pt]
+ &\text{both inside}&\text{one inside}&\text{both outside}\\ \hline
+ (\delta t)^2/(t(i)t(j)),\ i\ne j&-q&1/2&0
+\end{array}
+\]
+For the first two rows, put $t(i)=u$ and use the ratio averages. The sum over all $i$ is zero in each row. For the last row both inside gives the average of $u/v+v/u-2$. With $t(i)=u$, summing over $j\ne i$ gives the negative of the second row at $u$, so the mixed entry is $1/2$. With $i$ outside the same summation gives $1$, already accounted for by two mixed entries. For $k=3$ there is no outside pair. This proves the table. In particular the last two rows contribute
+\[
+ kh_0-H-qX_0^2+X_0(U-2X_0)=J.
+\]
+
+\subhead{Combining the terms}
+By (6), the linear and quadratic terms of the bracket in (5) are respectively $pq(x_e-x_f)(\delta t)^2$ and $q(y_f-y_e)\delta t^{-1}\delta t^2$. The cubic term is
+\[
+ q(y_e x_f-x_e y_f)\delta t\,\delta t^{-1}
+ +(w_e-w_f)\big(q\,\delta t^2\delta t^{-2}-2p\,\delta t\,\delta t^{-1}\big).
+\]
+Multiplying the cubic coefficient of (5) by $p/(2k)$ gives the integer polynomial identity
+\[
+ p(x_e-x_f)J+(y_e-y_f)(U-kX_0)
+ +q(y_e x_f-x_e y_f)-k(w_e-w_f)=0. \tag{7}
+\]
+\newpage
+\parthead{5}{Forcing a common palette}
+First suppose $r=k$. Then $U=kX_0$ and $J=0$. Write $A=L_e$, $B=L_f$ for a linked pair. If the lists differ and share a colour $c$, choose $a\in A\setminus B$. The coefficient of $z_a z_c^2$ in (7) is $q\ne0$. If they are disjoint, the coefficient of the product of any three distinct variables from $A$ is $-k$. Both cases contradict (7). Thus all linked pairs have identical lists, and connectivity gives one common list. Any ordinary factorization now colours the graph.
+
+\subhead{Common factors present}
+Suppose $r<k$. Reduce (7) modulo $p=k-1$. With $V=U-X_0$, for every linked pair we have
+\[
+ (y_e-y_f)V\equiv y_e x_f-x_e y_f+w_e-w_f\pmod p. \tag{8}
+\]
+All divisions took place in characteristic zero before (7). No primality assumption is needed.
+
+Fix a linked pair with $A\ne B$, and take $a\in A\setminus B$ and $b\in A\setminus\{a\}$. Compare the coefficients of $z_a^2z_b$ in (8). This gives $[z_a]V\equiv0$. By symmetry all coefficients on the symmetric difference vanish. Comparing $z_a z_c^2$ for $c\in A\cap B$ gives $[z_c]V\equiv1$. Comparing $z_a z_b z_d$ for $d\notin A\cup B$ gives $[z_d]V\equiv0$. Hence
+\[
+ V\equiv\sum_{c\in A\cap B}z_c\pmod p.
+\]
+If $a,b\in A\setminus B$ are distinct and $c\in B\setminus A$, the coefficient of $z_a z_b z_c$ in (8) is zero on the left and one on the right. Thus $|A\cap B|=k-1$.
+
+Crucially, $V$ does not depend on the pair. Since $p\ge2$, the same $(k-1)$-set occurs at every link with unequal lists. Equal links propagate it. If all links are equal, take any $k-1$ colours from their common list. In either case every changing edge contains this set.
+
+Colour the $r$ changing factors of $F^+$ with $r$ distinct colours of the set. Delete these colours from the lists on the common factors, leaving at least $k-r$ choices per edge. The graph on the common factors is $(k-r)$-regular with a unique factorization. Any second one could be combined with each of the two changing parts to give at least four factorizations. The signed sum criterion from (1) therefore colours the remaining graph. The two palettes are disjoint, contradicting the assumed bad lists. \hfill$\square$
+
+\parthead{6}{References and provenance}
+\small
+\noindent [1]\enspace U. Schauz, \href{https://arxiv.org/abs/1705.00484}{\emph{Orientations of 1-Factorizations and the List Chromatic Index of Small Graphs}}.\\
+\hspace*{1.8em}arXiv:1705.00484, 2017.\par
+\noindent [2]\enspace T. Tanaka, \emph{Counterexample to Schauz's On-line List Edge Coloring Conjecture}.\\
+\hspace*{1.8em}\href{https://github.com/truth-mines/online-list-edge-colouring-counterexample/tree/4e1f19395224249d74e876b935672eb8b06d6edd}{Lean source, commit 4e1f1939}, 2026.\par
+\medskip\noindent
+This draft specializes the project's note on exchanging weights at two marked edges. The product-of-differences calculation is given here for the two-factorization case. The project used AI assistance for the mathematics and exposition. The argument awaits independent review.
+\end{document}

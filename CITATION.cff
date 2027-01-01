@@ -5,10 +5,10 @@ type: software
 authors:
   - family-names: "陈"
     given-names: "冯鹏宇"
-version: "0.4.1"
+version: "0.5.0"
 date-released: "2027-01-01"
 repository-code: "https://github.com/Univeroc/lecc-research"
-abstract: "Special cases of static list edge-colouring with a Lean proof for a matching of omissions and a computer-assisted proof for independent diamond chains. Four structural reductions and three candidate reductions are documented separately. The project includes Lean formalizations of the local palette and palette splitting equivalences, local obstruction lemmas and finite gadget checks. The general conjecture remains unresolved here."
+abstract: "An unrefereed research note gives a proof of list edge-colourability for regular multigraphs with exactly two 1-factorizations. Other special cases include a Lean proof for a matching of omissions and a computer-assisted proof for independent diamond chains. Four structural reductions and three candidate reductions are documented separately. The project includes Lean formalizations of the local palette and palette splitting equivalences, local obstruction lemmas and finite gadget checks. The general conjecture remains unresolved here."
 keywords:
   - list edge-colouring
   - graph theory
