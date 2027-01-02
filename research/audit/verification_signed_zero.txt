@@ -1,0 +1,20 @@
+k 3 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 4 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 5 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 6 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 7 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 8 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 9 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 10 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 11 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 12 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 13 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 14 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 15 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 16 cubic 12 incl. skew nonzero 12 pair 30 OK
+k 3 node 4 nonzero 4 OK
+k 4 node 4 nonzero 4 OK
+k 5 node 4 nonzero 4 OK
+k 6 node 4 nonzero 4 OK
+k 7 node 4 nonzero 4 OK
+k 8 node 2 nonzero 2 OK

@@ -1,0 +1,15 @@
+2-CNF projection vs direct assignments: 180 systems, 7020 inputs passed
+tight cost 2 and two-cycle reset verified
+separated 3 2 blocked even with free centre; alternative verified (60, 90, 48, 24, 1, 25) (24, 36, 24, 18, 3, 9)
+tight cost 3 and two-cycle reset verified
+separated 9 3 blocked even with free centre; alternative verified (270, 405, 216, 99, 1, 118) (108, 162, 108, 72, 9, 45)
+transfer vs direct products: 300 path/cycle samples passed
+cut all small solutions 92 {0: 92}
+cut 3 2 (48, 72, 60, 36, 1, 25) -> (12, 18, 24, 18, 2, 8)
+cut 9 3 (216, 324, 270, 162, 1, 109) -> (54, 81, 108, 81, 3, 30)
+cut 45 7 (2520, 3780, 3150, 1890, 1, 1261) -> (630, 945, 1260, 945, 7, 322)
+odd all small solutions 711 {0: 492, 1: 192, 2: 27}
+odd 3 2 (48, 72, 48, 24, 1, 25) -> (12, 18, 24, 18, 2, 8)
+odd 9 3 (216, 324, 216, 108, 1, 109) -> (54, 81, 108, 81, 3, 30)
+odd 45 7 (2520, 3780, 2520, 1260, 1, 1261) -> (630, 945, 1260, 945, 7, 322)
+PASS

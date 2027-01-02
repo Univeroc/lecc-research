@@ -1,0 +1,7 @@
+capacity pairs: ['13', '15', '37', '57'] all 64 exclusions: {True: 36, False: 28}
+13 inside {'12': 4, '21': 4} outside {'11': 18} R 1 full 0 one blank if blocked 600
+15 inside {'11': 2, '12': 3, '21': 5, '22': 8} outside {'11': 6, '12': 5} R 0 full 27 one blank if blocked None
+witness 42134312 2321232313 114414444
+37 inside {'11': 2, '12': 1, '21': 3, '22': 2} outside {} R 1 full 0 one blank if blocked 126
+57 inside {'11': 3, '12': 3, '21': 6, '22': 3} outside {} R 1 full 0 one blank if blocked 201
+NetworkX 3.6.1 OK

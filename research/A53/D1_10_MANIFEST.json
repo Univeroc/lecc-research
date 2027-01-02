@@ -1,0 +1,1798 @@
+{
+  "n": 10,
+  "graph_count": 13,
+  "rooted_graph_count": 63,
+  "task_count": 126,
+  "status_counts": {
+    "UNSAT": 126
+  },
+  "case_counts": {
+    "L": 63,
+    "X": 63
+  },
+  "tasks_per_graph": {
+    "0": 8,
+    "1": 4,
+    "2": 18,
+    "3": 4,
+    "4": 12,
+    "5": 12,
+    "6": 16,
+    "7": 16,
+    "8": 10,
+    "9": 6,
+    "10": 8,
+    "11": 4,
+    "12": 8
+  },
+  "clause_count_total": 3487872,
+  "clause_count_min": 20672,
+  "clause_count_max": 37248,
+  "solver_seconds_sum": 450.516,
+  "tasks": [
+    {
+      "id": 0,
+      "graph": 0,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 28608,
+      "seconds": 3.328,
+      "status": "UNSAT",
+      "result_sha256": "01e2439acb48a9a0748da10d8bb1d054861b044fcfadb06cecce023dc13a06da"
+    },
+    {
+      "id": 1,
+      "graph": 0,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 26688,
+      "seconds": 3.5,
+      "status": "UNSAT",
+      "result_sha256": "bf20dc8fe52777b542f07d5c1a063a8539c2ba29412b58f40054f3b9d20fdd05"
+    },
+    {
+      "id": 2,
+      "graph": 0,
+      "root": 1,
+      "case": "L",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 29248,
+      "seconds": 3.406,
+      "status": "UNSAT",
+      "result_sha256": "77396baaa1ff6161e7fd88a6138b288bbd2ad0104a4adea40fa90230785ba813"
+    },
+    {
+      "id": 3,
+      "graph": 0,
+      "root": 1,
+      "case": "X",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 27968,
+      "seconds": 2.813,
+      "status": "UNSAT",
+      "result_sha256": "121b1d2e2aacfff27dfca5e73c9f60e0af404f26879cc5d546a7b8d59aa5dea0"
+    },
+    {
+      "id": 4,
+      "graph": 0,
+      "root": 7,
+      "case": "L",
+      "uv": [
+        3,
+        8
+      ],
+      "clauses": 30144,
+      "seconds": 3.828,
+      "status": "UNSAT",
+      "result_sha256": "3f7da44476991b652e3ab4f5b719f4e5bc7cbb3fcb977dd9ea0f58d9d1c6a5c8"
+    },
+    {
+      "id": 5,
+      "graph": 0,
+      "root": 7,
+      "case": "X",
+      "uv": [
+        3,
+        8
+      ],
+      "clauses": 29760,
+      "seconds": 4.0,
+      "status": "UNSAT",
+      "result_sha256": "8854bd15e9da19786ba99acad8b289d0b861c58032ee9a89c1ac9e67171f5f6f"
+    },
+    {
+      "id": 6,
+      "graph": 0,
+      "root": 12,
+      "case": "L",
+      "uv": [
+        7,
+        8
+      ],
+      "clauses": 31936,
+      "seconds": 4.219,
+      "status": "UNSAT",
+      "result_sha256": "42b8e0bd3b45a75d06436957f3b39c4ac3ba9040ba262c2bc1775482d29b0d5e"
+    },
+    {
+      "id": 7,
+      "graph": 0,
+      "root": 12,
+      "case": "X",
+      "uv": [
+        7,
+        8
+      ],
+      "clauses": 33344,
+      "seconds": 3.625,
+      "status": "UNSAT",
+      "result_sha256": "6f6c7de5a9055dc16b13d3acf1a835f04f5e0448ff929f41c770098b014cdb29"
+    },
+    {
+      "id": 8,
+      "graph": 1,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 33920,
+      "seconds": 4.156,
+      "status": "UNSAT",
+      "result_sha256": "718065450ef03e35d62b0a7404de62d09ee44adf71efe8ad09cbdc746ec4367e"
+    },
+    {
+      "id": 9,
+      "graph": 1,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 31360,
+      "seconds": 2.922,
+      "status": "UNSAT",
+      "result_sha256": "0187677eac68fc8013bc7159a5ba56cb161e0f82b0b212470d38abf607d82d69"
+    },
+    {
+      "id": 10,
+      "graph": 1,
+      "root": 1,
+      "case": "L",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 35200,
+      "seconds": 3.765,
+      "status": "UNSAT",
+      "result_sha256": "0dc601472b708b9c2553c11ae8007616b538d4fbf3755b07a207bba177f0385d"
+    },
+    {
+      "id": 11,
+      "graph": 1,
+      "root": 1,
+      "case": "X",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 33920,
+      "seconds": 4.047,
+      "status": "UNSAT",
+      "result_sha256": "57c0005d37a2f2745b6b365d36b65fe1f5817f338eaacdff071f1f8636cbd938"
+    },
+    {
+      "id": 12,
+      "graph": 2,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 26688,
+      "seconds": 2.641,
+      "status": "UNSAT",
+      "result_sha256": "dc2133e98210c19860030bd58cfa7449542b1f4bf329e82705e33e45e5d1dff4"
+    },
+    {
+      "id": 13,
+      "graph": 2,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 25152,
+      "seconds": 3.406,
+      "status": "UNSAT",
+      "result_sha256": "6b2e88a148ecdab43844d9f05ede3070cdaadc3d5f609b5d2985e3735146b559"
+    },
+    {
+      "id": 14,
+      "graph": 2,
+      "root": 1,
+      "case": "L",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 27328,
+      "seconds": 3.5,
+      "status": "UNSAT",
+      "result_sha256": "cc732794c73e62df77eef1efa733bc33796b816beccd3aa482cdb020ccd6c7ca"
+    },
+    {
+      "id": 15,
+      "graph": 2,
+      "root": 1,
+      "case": "X",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 26432,
+      "seconds": 3.25,
+      "status": "UNSAT",
+      "result_sha256": "76e8741c1f26308ab18cfbc13fcbcc64bebfa557b7490660a6448991ee51a3fb"
+    },
+    {
+      "id": 16,
+      "graph": 2,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        4
+      ],
+      "clauses": 27456,
+      "seconds": 2.734,
+      "status": "UNSAT",
+      "result_sha256": "666e4a47c134c9175d56c1ffb3ce79685adec58fbc9d977e9b6d860fdc098337"
+    },
+    {
+      "id": 17,
+      "graph": 2,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        4
+      ],
+      "clauses": 26688,
+      "seconds": 3.14,
+      "status": "UNSAT",
+      "result_sha256": "8147d07d07ca0e4c528830202e150f2302fbd86ec2c1c6af1859d8a3f7f07da6"
+    },
+    {
+      "id": 18,
+      "graph": 2,
+      "root": 5,
+      "case": "L",
+      "uv": [
+        2,
+        3
+      ],
+      "clauses": 27328,
+      "seconds": 2.719,
+      "status": "UNSAT",
+      "result_sha256": "5f8f3320b0c71862b8c24d7a0542cb2281e79d848bb335c7df3826b113beeacd"
+    },
+    {
+      "id": 19,
+      "graph": 2,
+      "root": 5,
+      "case": "X",
+      "uv": [
+        2,
+        3
+      ],
+      "clauses": 26432,
+      "seconds": 2.235,
+      "status": "UNSAT",
+      "result_sha256": "cac0fb578d1700c41d9fe82be79346fe391bff8a717fc4de36608a1a5c781ffa"
+    },
+    {
+      "id": 20,
+      "graph": 2,
+      "root": 6,
+      "case": "L",
+      "uv": [
+        2,
+        8
+      ],
+      "clauses": 27840,
+      "seconds": 3.875,
+      "status": "UNSAT",
+      "result_sha256": "b443823874a1248470e6d24a5515c809d2fd2cf425badaa6f5e90f57d19d4961"
+    },
+    {
+      "id": 21,
+      "graph": 2,
+      "root": 6,
+      "case": "X",
+      "uv": [
+        2,
+        8
+      ],
+      "clauses": 27456,
+      "seconds": 3.422,
+      "status": "UNSAT",
+      "result_sha256": "28285d3e3b35d182855b5c08202a417a77c902f22942c626a0da5c08dcffab31"
+    },
+    {
+      "id": 22,
+      "graph": 2,
+      "root": 7,
+      "case": "L",
+      "uv": [
+        3,
+        6
+      ],
+      "clauses": 28480,
+      "seconds": 3.281,
+      "status": "UNSAT",
+      "result_sha256": "906045fb7b11060476c10c74f23c2ef73a624e5c945317de8e4f923dedb63088"
+    },
+    {
+      "id": 23,
+      "graph": 2,
+      "root": 7,
+      "case": "X",
+      "uv": [
+        3,
+        6
+      ],
+      "clauses": 28736,
+      "seconds": 4.031,
+      "status": "UNSAT",
+      "result_sha256": "56acb5008d0fd03b82a269d645e55df3310c6ecd49967ad693bdef2f5a9f9ad0"
+    },
+    {
+      "id": 24,
+      "graph": 2,
+      "root": 11,
+      "case": "L",
+      "uv": [
+        6,
+        7
+      ],
+      "clauses": 27840,
+      "seconds": 2.406,
+      "status": "UNSAT",
+      "result_sha256": "5e54f3095288cac30622968926cdd4cc4fc9d7da5d16de088137fe01ebca006b"
+    },
+    {
+      "id": 25,
+      "graph": 2,
+      "root": 11,
+      "case": "X",
+      "uv": [
+        6,
+        7
+      ],
+      "clauses": 27456,
+      "seconds": 3.782,
+      "status": "UNSAT",
+      "result_sha256": "4aaf8583f443a36d4bfcee3743bc9f7ee14ceaa342677782736e5a612b583c6d"
+    },
+    {
+      "id": 26,
+      "graph": 2,
+      "root": 12,
+      "case": "L",
+      "uv": [
+        7,
+        8
+      ],
+      "clauses": 30144,
+      "seconds": 3.89,
+      "status": "UNSAT",
+      "result_sha256": "6e7b5e2d5e0119ea22a78e7f648cebad5e3861a6006657819a58e4e9c975d66b"
+    },
+    {
+      "id": 27,
+      "graph": 2,
+      "root": 12,
+      "case": "X",
+      "uv": [
+        7,
+        8
+      ],
+      "clauses": 32064,
+      "seconds": 2.766,
+      "status": "UNSAT",
+      "result_sha256": "7e6d44d4a432a894a9901a6cd3f481ffd55b158682f9921390c67c019a005a23"
+    },
+    {
+      "id": 28,
+      "graph": 2,
+      "root": 14,
+      "case": "L",
+      "uv": [
+        8,
+        9
+      ],
+      "clauses": 29632,
+      "seconds": 4.438,
+      "status": "UNSAT",
+      "result_sha256": "d2c9699700d0284f10f6c9aed6f58c6967f3addf99756f9ce35fb4892b7cbc78"
+    },
+    {
+      "id": 29,
+      "graph": 2,
+      "root": 14,
+      "case": "X",
+      "uv": [
+        8,
+        9
+      ],
+      "clauses": 31040,
+      "seconds": 4.64,
+      "status": "UNSAT",
+      "result_sha256": "faefc9bb7b49aac862412f3fb7f2ed2397ff28305d2f9ae27abb26481676aecf"
+    },
+    {
+      "id": 30,
+      "graph": 3,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 36480,
+      "seconds": 3.532,
+      "status": "UNSAT",
+      "result_sha256": "ad8398213231bc0fed6d973432d7e880173d2f59d06d7349ce5bdfa208f3a5f6"
+    },
+    {
+      "id": 31,
+      "graph": 3,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 33408,
+      "seconds": 4.093,
+      "status": "UNSAT",
+      "result_sha256": "b52993b0c84fd5f16fc0e681793928da405fa300a42585021bd362ae34d39e9a"
+    },
+    {
+      "id": 32,
+      "graph": 3,
+      "root": 1,
+      "case": "L",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 37248,
+      "seconds": 4.0,
+      "status": "UNSAT",
+      "result_sha256": "b2ad3d207c401b70f39c28970fe5360115a4e07e66a08aedd85ca1a7897559d4"
+    },
+    {
+      "id": 33,
+      "graph": 3,
+      "root": 1,
+      "case": "X",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 34944,
+      "seconds": 3.688,
+      "status": "UNSAT",
+      "result_sha256": "691bb3db0b89634b8d6e5bd44f9017634c01158460f9c5e0f5409ca4759b3bc5"
+    },
+    {
+      "id": 34,
+      "graph": 4,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 31360,
+      "seconds": 3.078,
+      "status": "UNSAT",
+      "result_sha256": "d2bff318069fd28102f6bd734435df3ff00698795d5fde5522de7b249e82a7b0"
+    },
+    {
+      "id": 35,
+      "graph": 4,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 30848,
+      "seconds": 3.844,
+      "status": "UNSAT",
+      "result_sha256": "a8f7e0832d4a262a2a15c758641646ed8d42df42ead849874016fbd3636a29d5"
+    },
+    {
+      "id": 36,
+      "graph": 4,
+      "root": 1,
+      "case": "L",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 30848,
+      "seconds": 3.766,
+      "status": "UNSAT",
+      "result_sha256": "3fb1439f9763e118e38f2194c26d8ff3d66311bcf6c5b6a849bf1f17dcf56910"
+    },
+    {
+      "id": 37,
+      "graph": 4,
+      "root": 1,
+      "case": "X",
+      "uv": [
+        0,
+        3
+      ],
+      "clauses": 29824,
+      "seconds": 4.047,
+      "status": "UNSAT",
+      "result_sha256": "d2e669e24864db470f319c354d99fdff645245470728da2498ce5d77e5aa251f"
+    },
+    {
+      "id": 38,
+      "graph": 4,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        4
+      ],
+      "clauses": 32128,
+      "seconds": 3.907,
+      "status": "UNSAT",
+      "result_sha256": "cf01d891fe7859049b7e9ec45eef31fcb81bd1ba0d077eee66e1d7ea3e75fcb4"
+    },
+    {
+      "id": 39,
+      "graph": 4,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        4
+      ],
+      "clauses": 32384,
+      "seconds": 3.969,
+      "status": "UNSAT",
+      "result_sha256": "98db15941b422adfa2c2eb495d4bd85543247a50c8d7f27b17b2dbef70201b39"
+    },
+    {
+      "id": 40,
+      "graph": 4,
+      "root": 8,
+      "case": "L",
+      "uv": [
+        4,
+        5
+      ],
+      "clauses": 30976,
+      "seconds": 2.906,
+      "status": "UNSAT",
+      "result_sha256": "9b88cd0c2ee37db8bc399ed56a2d38f1ec54c138163de6af5f71d84b4346320f"
+    },
+    {
+      "id": 41,
+      "graph": 4,
+      "root": 8,
+      "case": "X",
+      "uv": [
+        4,
+        5
+      ],
+      "clauses": 30080,
+      "seconds": 3.609,
+      "status": "UNSAT",
+      "result_sha256": "df81b3cc43d304f0c62dd9492300486832f71e2cbf2fa6f31fb412fbc948a7bb"
+    },
+    {
+      "id": 42,
+      "graph": 4,
+      "root": 9,
+      "case": "L",
+      "uv": [
+        4,
+        9
+      ],
+      "clauses": 30848,
+      "seconds": 3.672,
+      "status": "UNSAT",
+      "result_sha256": "52e4d3a0925fe0c28e83c0bd2d91c75639bffbb11c4f3d23d027edc3da16a797"
+    },
+    {
+      "id": 43,
+      "graph": 4,
+      "root": 9,
+      "case": "X",
+      "uv": [
+        4,
+        9
+      ],
+      "clauses": 29824,
+      "seconds": 3.64,
+      "status": "UNSAT",
+      "result_sha256": "99efe3f6a48e3b80a75ea10b8bb0fd37caf115e2ac863fd306adf204d03b9fe0"
+    },
+    {
+      "id": 44,
+      "graph": 4,
+      "root": 11,
+      "case": "L",
+      "uv": [
+        5,
+        8
+      ],
+      "clauses": 30336,
+      "seconds": 3.719,
+      "status": "UNSAT",
+      "result_sha256": "474e8252b124528e046229f8e763a22d608593441a2bd24dfd60dc2bd4004902"
+    },
+    {
+      "id": 45,
+      "graph": 4,
+      "root": 11,
+      "case": "X",
+      "uv": [
+        5,
+        8
+      ],
+      "clauses": 28800,
+      "seconds": 2.796,
+      "status": "UNSAT",
+      "result_sha256": "ce06e3121ea72ded6faf35cfb967d6bc05edf633b31cc35bd73dc917ce483c60"
+    },
+    {
+      "id": 46,
+      "graph": 5,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 27264,
+      "seconds": 3.171,
+      "status": "UNSAT",
+      "result_sha256": "0b093493b2bed091d1dcbd5f682a642422ee015f416b00a65d042e9c864440df"
+    },
+    {
+      "id": 47,
+      "graph": 5,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 29952,
+      "seconds": 3.156,
+      "status": "UNSAT",
+      "result_sha256": "9352031a854e1e7477e812c638377f32c65f1fe197f9a785999ad2588f2911d1"
+    },
+    {
+      "id": 48,
+      "graph": 5,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 24320,
+      "seconds": 4.062,
+      "status": "UNSAT",
+      "result_sha256": "9d8b19a31dc4877d9c40916bae5e9e29991ac367e653df185bc939a8860a706b"
+    },
+    {
+      "id": 49,
+      "graph": 5,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 24064,
+      "seconds": 3.125,
+      "status": "UNSAT",
+      "result_sha256": "e909c6a8a3d78438950afacef9b8278cdabac12a91b4ed5a6e48893f6c4ce26d"
+    },
+    {
+      "id": 50,
+      "graph": 5,
+      "root": 3,
+      "case": "L",
+      "uv": [
+        1,
+        2
+      ],
+      "clauses": 26112,
+      "seconds": 3.047,
+      "status": "UNSAT",
+      "result_sha256": "e73659015dfe3d7f1332a534c03d0f8f59d533c86d0f92b21208188f5ac35d5d"
+    },
+    {
+      "id": 51,
+      "graph": 5,
+      "root": 3,
+      "case": "X",
+      "uv": [
+        1,
+        2
+      ],
+      "clauses": 27648,
+      "seconds": 3.141,
+      "status": "UNSAT",
+      "result_sha256": "ef3fcb77fe9be0b882ef57816f88a6015604b68a76c889fb6f49e37d47a23446"
+    },
+    {
+      "id": 52,
+      "graph": 5,
+      "root": 4,
+      "case": "L",
+      "uv": [
+        1,
+        4
+      ],
+      "clauses": 24320,
+      "seconds": 3.875,
+      "status": "UNSAT",
+      "result_sha256": "5c879acdcdec5b0cbf24f9c3616e2cf68c08f24ba1102fcf00b63cebd171054b"
+    },
+    {
+      "id": 53,
+      "graph": 5,
+      "root": 4,
+      "case": "X",
+      "uv": [
+        1,
+        4
+      ],
+      "clauses": 24064,
+      "seconds": 3.344,
+      "status": "UNSAT",
+      "result_sha256": "bf9c7487fef44440c1fd0039641b39f99eeea31f324746efc1a9c8319084d87d"
+    },
+    {
+      "id": 54,
+      "graph": 5,
+      "root": 6,
+      "case": "L",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 23808,
+      "seconds": 3.891,
+      "status": "UNSAT",
+      "result_sha256": "86fe5bb1b166fa0e4b63a42779408f0f2a756621d0e855ffce8535de32a9fc67"
+    },
+    {
+      "id": 55,
+      "graph": 5,
+      "root": 6,
+      "case": "X",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 23040,
+      "seconds": 2.984,
+      "status": "UNSAT",
+      "result_sha256": "e255cc1f4ddb0f2804583d23c4e570a62ec42b4e41fcbe882676735e7765b980"
+    },
+    {
+      "id": 56,
+      "graph": 5,
+      "root": 7,
+      "case": "L",
+      "uv": [
+        3,
+        6
+      ],
+      "clauses": 23808,
+      "seconds": 3.265,
+      "status": "UNSAT",
+      "result_sha256": "17f68d5dc9dca4b010d91759a2186f639fdb3617fa568dddf13443643387645f"
+    },
+    {
+      "id": 57,
+      "graph": 5,
+      "root": 7,
+      "case": "X",
+      "uv": [
+        3,
+        6
+      ],
+      "clauses": 23040,
+      "seconds": 3.422,
+      "status": "UNSAT",
+      "result_sha256": "17a33362aff198950bfab6b411af469956cce2a1f494c174a52055ffc4432e1f"
+    },
+    {
+      "id": 58,
+      "graph": 6,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 30976,
+      "seconds": 4.203,
+      "status": "UNSAT",
+      "result_sha256": "edbb84081f1316ad49e13c93a2c91ddd12f2fbcfacb478c97f9de753ba4d7cf6"
+    },
+    {
+      "id": 59,
+      "graph": 6,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 33536,
+      "seconds": 3.453,
+      "status": "UNSAT",
+      "result_sha256": "ccdd81b40f976eb1eaaa7945414bafd494a8e4d12d0f5c04ce5540616b77e740"
+    },
+    {
+      "id": 60,
+      "graph": 6,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 27904,
+      "seconds": 3.485,
+      "status": "UNSAT",
+      "result_sha256": "0d9ddc4a9033346c2cb8fceee2bdeda6b44c353935ca9d7c8e3567484ee8f2d4"
+    },
+    {
+      "id": 61,
+      "graph": 6,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 27392,
+      "seconds": 4.125,
+      "status": "UNSAT",
+      "result_sha256": "1114e3b3eaa7b13ee66df74da27689226900589b789ff477977d5474270c5da0"
+    },
+    {
+      "id": 62,
+      "graph": 6,
+      "root": 3,
+      "case": "L",
+      "uv": [
+        1,
+        2
+      ],
+      "clauses": 30336,
+      "seconds": 3.813,
+      "status": "UNSAT",
+      "result_sha256": "a05d8c36dc61aab284f5de73fbb8fd81bc4b8eae728879af82e24a4559d7f251"
+    },
+    {
+      "id": 63,
+      "graph": 6,
+      "root": 3,
+      "case": "X",
+      "uv": [
+        1,
+        2
+      ],
+      "clauses": 32256,
+      "seconds": 3.25,
+      "status": "UNSAT",
+      "result_sha256": "de4286caba8c93ba4a277b162426709e9023a2e0d1722fb3fcc9613e2c231533"
+    },
+    {
+      "id": 64,
+      "graph": 6,
+      "root": 4,
+      "case": "L",
+      "uv": [
+        1,
+        4
+      ],
+      "clauses": 27904,
+      "seconds": 3.812,
+      "status": "UNSAT",
+      "result_sha256": "156e13544f2206a68449360357398104581a1a294bbd2bd8f13d73d72e41c6c2"
+    },
+    {
+      "id": 65,
+      "graph": 6,
+      "root": 4,
+      "case": "X",
+      "uv": [
+        1,
+        4
+      ],
+      "clauses": 27392,
+      "seconds": 3.922,
+      "status": "UNSAT",
+      "result_sha256": "a64bd4053a14e4c88bdce7887aafba6b871a38659e1d485ceab3276ee08c7c3e"
+    },
+    {
+      "id": 66,
+      "graph": 6,
+      "root": 6,
+      "case": "L",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 28544,
+      "seconds": 2.672,
+      "status": "UNSAT",
+      "result_sha256": "80f54962ad2cdb5a07ac074bcbebb4dba6949ba6f000a5015ecceeeec0caaab4"
+    },
+    {
+      "id": 67,
+      "graph": 6,
+      "root": 6,
+      "case": "X",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 28672,
+      "seconds": 3.078,
+      "status": "UNSAT",
+      "result_sha256": "8936c9fa8eb7b0bef963808edb54abc8e4c12f0080c9da9e39313b869a882f98"
+    },
+    {
+      "id": 68,
+      "graph": 6,
+      "root": 7,
+      "case": "L",
+      "uv": [
+        3,
+        7
+      ],
+      "clauses": 28672,
+      "seconds": 5.578,
+      "status": "UNSAT",
+      "result_sha256": "19ba15217a64eb0b3e64850c1c2bd89f62c2ff6c1613e3f8388c09478e3ce56c"
+    },
+    {
+      "id": 69,
+      "graph": 6,
+      "root": 7,
+      "case": "X",
+      "uv": [
+        3,
+        7
+      ],
+      "clauses": 28928,
+      "seconds": 4.86,
+      "status": "UNSAT",
+      "result_sha256": "6d4f69f310921ccb03fa68bc51cec50e3427dd56f72f7af702a24e8ff26a902d"
+    },
+    {
+      "id": 70,
+      "graph": 6,
+      "root": 9,
+      "case": "L",
+      "uv": [
+        5,
+        6
+      ],
+      "clauses": 27520,
+      "seconds": 4.656,
+      "status": "UNSAT",
+      "result_sha256": "5ca5889ed35fa0a1ebd846f35c3625769044fb21b93d817047bc48381c41bfc3"
+    },
+    {
+      "id": 71,
+      "graph": 6,
+      "root": 9,
+      "case": "X",
+      "uv": [
+        5,
+        6
+      ],
+      "clauses": 26624,
+      "seconds": 4.219,
+      "status": "UNSAT",
+      "result_sha256": "4d272c26fdff151c8f595fd9be17be7405c3977367395767081187e79c0d546e"
+    },
+    {
+      "id": 72,
+      "graph": 6,
+      "root": 12,
+      "case": "L",
+      "uv": [
+        6,
+        9
+      ],
+      "clauses": 27520,
+      "seconds": 4.782,
+      "status": "UNSAT",
+      "result_sha256": "b37ee644f04e41618594a8e1d19a8ea3e7d167d72d15d9a26ab21875262e5a80"
+    },
+    {
+      "id": 73,
+      "graph": 6,
+      "root": 12,
+      "case": "X",
+      "uv": [
+        6,
+        9
+      ],
+      "clauses": 26624,
+      "seconds": 4.39,
+      "status": "UNSAT",
+      "result_sha256": "accda761b25973388a98cf9b869d297981830266f8fb58ca0907800276196f47"
+    },
+    {
+      "id": 74,
+      "graph": 7,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 25728,
+      "seconds": 5.093,
+      "status": "UNSAT",
+      "result_sha256": "479e4bd3fbb81d2c2806e485274800de6f68fb2560796d71f1fc3a9093bbb4ad"
+    },
+    {
+      "id": 75,
+      "graph": 7,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 28416,
+      "seconds": 5.156,
+      "status": "UNSAT",
+      "result_sha256": "c6b7f450ef2de24c7d1e39af392d11a1173fbaff9ce0a5025b3ba2dbde61e7b5"
+    },
+    {
+      "id": 76,
+      "graph": 7,
+      "root": 1,
+      "case": "L",
+      "uv": [
+        0,
+        2
+      ],
+      "clauses": 25216,
+      "seconds": 4.641,
+      "status": "UNSAT",
+      "result_sha256": "b979eecf5c137ed933bc4d682aaf74d17e7cc46df67c7b9d0d1ffe6f92150677"
+    },
+    {
+      "id": 77,
+      "graph": 7,
+      "root": 1,
+      "case": "X",
+      "uv": [
+        0,
+        2
+      ],
+      "clauses": 27392,
+      "seconds": 5.141,
+      "status": "UNSAT",
+      "result_sha256": "be925c6b442b0d65329049968895d989b3243cba60cbc72eb50d86342b27f188"
+    },
+    {
+      "id": 78,
+      "graph": 7,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 23040,
+      "seconds": 5.672,
+      "status": "UNSAT",
+      "result_sha256": "d705f76e7603c804ef1a643a4a64fcba21220d6970c86cb646f9dd646de65262"
+    },
+    {
+      "id": 79,
+      "graph": 7,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 23040,
+      "seconds": 4.516,
+      "status": "UNSAT",
+      "result_sha256": "a9ac1a24a11d46700c0526530fdd78305cbdf8a75f9205adaac4a6f7b15ccf2d"
+    },
+    {
+      "id": 80,
+      "graph": 7,
+      "root": 3,
+      "case": "L",
+      "uv": [
+        1,
+        2
+      ],
+      "clauses": 24576,
+      "seconds": 3.484,
+      "status": "UNSAT",
+      "result_sha256": "908b49c4013aa9300992d7845fd15f5e4cb1fef049b4401f510654ecb6d375ff"
+    },
+    {
+      "id": 81,
+      "graph": 7,
+      "root": 3,
+      "case": "X",
+      "uv": [
+        1,
+        2
+      ],
+      "clauses": 26112,
+      "seconds": 3.297,
+      "status": "UNSAT",
+      "result_sha256": "fe7bac0d034e9143b6448ea385428165e449229933a5f870c1ccde95a525212f"
+    },
+    {
+      "id": 82,
+      "graph": 7,
+      "root": 4,
+      "case": "L",
+      "uv": [
+        1,
+        4
+      ],
+      "clauses": 23040,
+      "seconds": 3.797,
+      "status": "UNSAT",
+      "result_sha256": "9c47aff822a8e1520992e804e44caee9971537e27aa0a64f4303197109c1305b"
+    },
+    {
+      "id": 83,
+      "graph": 7,
+      "root": 4,
+      "case": "X",
+      "uv": [
+        1,
+        4
+      ],
+      "clauses": 23040,
+      "seconds": 4.984,
+      "status": "UNSAT",
+      "result_sha256": "ad044bf8d68eb0fb3753168c6de45d36ce7604ba95d2d1c174a82126d9728017"
+    },
+    {
+      "id": 84,
+      "graph": 7,
+      "root": 5,
+      "case": "L",
+      "uv": [
+        2,
+        3
+      ],
+      "clauses": 23040,
+      "seconds": 3.281,
+      "status": "UNSAT",
+      "result_sha256": "cd001ad4c7def406d965627467757ea0f4262f480821c28e08eceb8ba1297b48"
+    },
+    {
+      "id": 85,
+      "graph": 7,
+      "root": 5,
+      "case": "X",
+      "uv": [
+        2,
+        3
+      ],
+      "clauses": 23040,
+      "seconds": 3.687,
+      "status": "UNSAT",
+      "result_sha256": "35cd6c5dd2f8e7d6088732653ca5a58bf01919aced802970efea24e632a85993"
+    },
+    {
+      "id": 86,
+      "graph": 7,
+      "root": 6,
+      "case": "L",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 23296,
+      "seconds": 3.172,
+      "status": "UNSAT",
+      "result_sha256": "46c3eec0c3d158aef9e6f995810ce894c0ac35ed14132283b977d29372137faf"
+    },
+    {
+      "id": 87,
+      "graph": 7,
+      "root": 6,
+      "case": "X",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 23552,
+      "seconds": 3.875,
+      "status": "UNSAT",
+      "result_sha256": "a76c85b0c322600666310668eb2ab6eafa63bb02c99c26d287527a26c2d9aeca"
+    },
+    {
+      "id": 88,
+      "graph": 7,
+      "root": 8,
+      "case": "L",
+      "uv": [
+        4,
+        5
+      ],
+      "clauses": 23296,
+      "seconds": 3.797,
+      "status": "UNSAT",
+      "result_sha256": "0a8129782c2cd844a1de124c9698901cc4c700be2fc6817403c73012c351cd87"
+    },
+    {
+      "id": 89,
+      "graph": 7,
+      "root": 8,
+      "case": "X",
+      "uv": [
+        4,
+        5
+      ],
+      "clauses": 23552,
+      "seconds": 3.11,
+      "status": "UNSAT",
+      "result_sha256": "f27401537942de674b55d53e74569f7164af022f443921af9b09079157618ab8"
+    },
+    {
+      "id": 90,
+      "graph": 8,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 26112,
+      "seconds": 3.406,
+      "status": "UNSAT",
+      "result_sha256": "54b97593240bf11020f10c347c6d3d94b175f138cff71364183313df8c237288"
+    },
+    {
+      "id": 91,
+      "graph": 8,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 27648,
+      "seconds": 3.391,
+      "status": "UNSAT",
+      "result_sha256": "d6c488d06c0d3b0ff938ae1f65e80dfa1c0df34bfbb54a456e29b24856c07d50"
+    },
+    {
+      "id": 92,
+      "graph": 8,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 24320,
+      "seconds": 3.656,
+      "status": "UNSAT",
+      "result_sha256": "8cfe17f9d59a2b9b3fcf5a2858800d1a3e79ef2b34a6bcc06049364c64564ae0"
+    },
+    {
+      "id": 93,
+      "graph": 8,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 24064,
+      "seconds": 2.813,
+      "status": "UNSAT",
+      "result_sha256": "5db211ef6c801a6a8a31f0c9de0df9cf83fc1e84a07649d2eec9c58aea6cf9a3"
+    },
+    {
+      "id": 94,
+      "graph": 8,
+      "root": 3,
+      "case": "L",
+      "uv": [
+        1,
+        2
+      ],
+      "clauses": 26496,
+      "seconds": 3.828,
+      "status": "UNSAT",
+      "result_sha256": "975dd021eeaadd6133b5affed0a34b1dc7dba77ef8279a167d31d5e2cfe2b399"
+    },
+    {
+      "id": 95,
+      "graph": 8,
+      "root": 3,
+      "case": "X",
+      "uv": [
+        1,
+        2
+      ],
+      "clauses": 28416,
+      "seconds": 3.125,
+      "status": "UNSAT",
+      "result_sha256": "20cff0878a9257f9ed9c25a116888a2d65e9122d6515ca186722807b59d70e14"
+    },
+    {
+      "id": 96,
+      "graph": 8,
+      "root": 4,
+      "case": "L",
+      "uv": [
+        1,
+        5
+      ],
+      "clauses": 24320,
+      "seconds": 2.437,
+      "status": "UNSAT",
+      "result_sha256": "6ce6ba4f83e4b4afeee49b047486506fb2ffaecae74fa397b4e78d37c052426c"
+    },
+    {
+      "id": 97,
+      "graph": 8,
+      "root": 4,
+      "case": "X",
+      "uv": [
+        1,
+        5
+      ],
+      "clauses": 24064,
+      "seconds": 2.906,
+      "status": "UNSAT",
+      "result_sha256": "5a4e11a2bfbeec0f41e90d48a116c0a212c6f658c1c1d9be7ab58c690d35b210"
+    },
+    {
+      "id": 98,
+      "graph": 8,
+      "root": 6,
+      "case": "L",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 23808,
+      "seconds": 3.156,
+      "status": "UNSAT",
+      "result_sha256": "83b82aa351c060aecde6c6ca81d1624908e6d475baeb9bf109f8d92c3f8f4fd3"
+    },
+    {
+      "id": 99,
+      "graph": 8,
+      "root": 6,
+      "case": "X",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 23040,
+      "seconds": 3.016,
+      "status": "UNSAT",
+      "result_sha256": "e22b9e83ace945b7a534d29182ffe6ff6d243b18b2203a466263458e687c448f"
+    },
+    {
+      "id": 100,
+      "graph": 9,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 24384,
+      "seconds": 3.219,
+      "status": "UNSAT",
+      "result_sha256": "4efbce3b7cc56626f85a8a29953023dc5268a62484eb701e7cd49d54356bc199"
+    },
+    {
+      "id": 101,
+      "graph": 9,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 25920,
+      "seconds": 3.485,
+      "status": "UNSAT",
+      "result_sha256": "ed11f83af7aed7e1dcd998a920074660e7c04276aeaeee9858c1e759c8b6433c"
+    },
+    {
+      "id": 102,
+      "graph": 9,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 22976,
+      "seconds": 3.125,
+      "status": "UNSAT",
+      "result_sha256": "4c22a42825dfeb05ab33ae8fd80cb7bb578705592332efe7bbfae98ec09c1ef5"
+    },
+    {
+      "id": 103,
+      "graph": 9,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 23104,
+      "seconds": 2.844,
+      "status": "UNSAT",
+      "result_sha256": "1d30f49a1adb60f3f808c6d9507242975f715a9c65d98136e894efa2db030ef3"
+    },
+    {
+      "id": 104,
+      "graph": 9,
+      "root": 6,
+      "case": "L",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 23104,
+      "seconds": 4.172,
+      "status": "UNSAT",
+      "result_sha256": "e3869fb6389b0e0a56c938719b861f9fd23aee52db0ae3ce6fa350cb0fc43051"
+    },
+    {
+      "id": 105,
+      "graph": 9,
+      "root": 6,
+      "case": "X",
+      "uv": [
+        3,
+        4
+      ],
+      "clauses": 23360,
+      "seconds": 2.984,
+      "status": "UNSAT",
+      "result_sha256": "5075c2ea5a155701e5d02bbc2efb84e5ab676ae0526b51fc990d8f88802779a9"
+    },
+    {
+      "id": 106,
+      "graph": 10,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 22592,
+      "seconds": 3.265,
+      "status": "UNSAT",
+      "result_sha256": "226df6c2bb26a7585d816eb1740fd7f342f1a77821906da4034cdc5d8076a74c"
+    },
+    {
+      "id": 107,
+      "graph": 10,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 24256,
+      "seconds": 3.796,
+      "status": "UNSAT",
+      "result_sha256": "b55e10ec88e15212bb6608e0db7dad4703b2b975313e2216944140fb09062153"
+    },
+    {
+      "id": 108,
+      "graph": 10,
+      "root": 1,
+      "case": "L",
+      "uv": [
+        0,
+        2
+      ],
+      "clauses": 22464,
+      "seconds": 2.812,
+      "status": "UNSAT",
+      "result_sha256": "3536e16469f75b5f8a64aeaf5958397cd9ed15f69723ea29effdbbf4955d439a"
+    },
+    {
+      "id": 109,
+      "graph": 10,
+      "root": 1,
+      "case": "X",
+      "uv": [
+        0,
+        2
+      ],
+      "clauses": 24000,
+      "seconds": 3.344,
+      "status": "UNSAT",
+      "result_sha256": "cb8734c12db4edbfb917aa01d1d53a7b808e784ec7a78047fa2cce5890d0da94"
+    },
+    {
+      "id": 110,
+      "graph": 10,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 20800,
+      "seconds": 3.204,
+      "status": "UNSAT",
+      "result_sha256": "b872df81e2bcdc48822f0a642cbc961c364667aa3138fbc5d4cbe1b9e759d547"
+    },
+    {
+      "id": 111,
+      "graph": 10,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 20672,
+      "seconds": 2.625,
+      "status": "UNSAT",
+      "result_sha256": "b8045db9b95df4b9d47669d0191b767829611b23f95af00615c6bc3f841d211e"
+    },
+    {
+      "id": 112,
+      "graph": 10,
+      "root": 5,
+      "case": "L",
+      "uv": [
+        2,
+        3
+      ],
+      "clauses": 20800,
+      "seconds": 2.813,
+      "status": "UNSAT",
+      "result_sha256": "5a955f0b837d9bb1eea0dfa72956823c1abcf0be4c72ebfb604df2bd8f2367b8"
+    },
+    {
+      "id": 113,
+      "graph": 10,
+      "root": 5,
+      "case": "X",
+      "uv": [
+        2,
+        3
+      ],
+      "clauses": 20672,
+      "seconds": 3.953,
+      "status": "UNSAT",
+      "result_sha256": "9dfa45dd446cdd93a2a2bd1e3c7bf327bd3d7d3538ee8f3842cc8449ca678881"
+    },
+    {
+      "id": 114,
+      "graph": 11,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 35584,
+      "seconds": 3.75,
+      "status": "UNSAT",
+      "result_sha256": "9782ba6035adbdd111641cb8b63d229649f79fd26d5f41b1045e9c37325b2dbc"
+    },
+    {
+      "id": 115,
+      "graph": 11,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 33536,
+      "seconds": 2.719,
+      "status": "UNSAT",
+      "result_sha256": "fb6e3048ca0b6e29536a10b84610ff5437a57fc472ba0db941159965370146ea"
+    },
+    {
+      "id": 116,
+      "graph": 11,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 36352,
+      "seconds": 3.672,
+      "status": "UNSAT",
+      "result_sha256": "a0e9a87b5b6212f847e2f76694e768ffdb5499bad6e4a300db69031c10c62785"
+    },
+    {
+      "id": 117,
+      "graph": 11,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 35072,
+      "seconds": 3.125,
+      "status": "UNSAT",
+      "result_sha256": "e714cadd177f7efca04784f906ef7b5f984fde53c03a457a5394173a8ed9d70c"
+    },
+    {
+      "id": 118,
+      "graph": 12,
+      "root": 0,
+      "case": "L",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 29056,
+      "seconds": 2.671,
+      "status": "UNSAT",
+      "result_sha256": "19c09a4cc2440de99b287768de0a5cbaf82637c114c5163757f4b8e52f18a06d"
+    },
+    {
+      "id": 119,
+      "graph": 12,
+      "root": 0,
+      "case": "X",
+      "uv": [
+        0,
+        1
+      ],
+      "clauses": 28544,
+      "seconds": 3.906,
+      "status": "UNSAT",
+      "result_sha256": "2ab6b6ffe6c0c8049db0d8645dac2775be5a7f6ddc81494302722acdbb3d06b7"
+    },
+    {
+      "id": 120,
+      "graph": 12,
+      "root": 2,
+      "case": "L",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 29824,
+      "seconds": 3.406,
+      "status": "UNSAT",
+      "result_sha256": "89030656a1a9d4d8eacd119a049cdfa830ee5a18d43c59262ae889053690b916"
+    },
+    {
+      "id": 121,
+      "graph": 12,
+      "root": 2,
+      "case": "X",
+      "uv": [
+        0,
+        9
+      ],
+      "clauses": 30080,
+      "seconds": 3.281,
+      "status": "UNSAT",
+      "result_sha256": "ecbe604bee7273218b09a9dcca8961b003857d177bd48e33de92b2644d1d68bf"
+    },
+    {
+      "id": 122,
+      "graph": 12,
+      "root": 4,
+      "case": "L",
+      "uv": [
+        1,
+        5
+      ],
+      "clauses": 30208,
+      "seconds": 3.204,
+      "status": "UNSAT",
+      "result_sha256": "30f86dd10bf72d53d18849344446042ba2ea92f7a31e351f063e4ed1e3c08da5"
+    },
+    {
+      "id": 123,
+      "graph": 12,
+      "root": 4,
+      "case": "X",
+      "uv": [
+        1,
+        5
+      ],
+      "clauses": 30848,
+      "seconds": 3.969,
+      "status": "UNSAT",
+      "result_sha256": "0b705d196ca82d624aa256ab510217545707dba2a63057910742a9a0389dc7b7"
+    },
+    {
+      "id": 124,
+      "graph": 12,
+      "root": 8,
+      "case": "L",
+      "uv": [
+        4,
+        5
+      ],
+      "clauses": 29568,
+      "seconds": 2.938,
+      "status": "UNSAT",
+      "result_sha256": "3a769688484e1068861a1022a9cc4f8a11be396ef27f81a88551913f9fcf6e03"
+    },
+    {
+      "id": 125,
+      "graph": 12,
+      "root": 8,
+      "case": "X",
+      "uv": [
+        4,
+        5
+      ],
+      "clauses": 29568,
+      "seconds": 2.985,
+      "status": "UNSAT",
+      "result_sha256": "993cebcb2b136a7ec7d97186acabd02261314672e592d028b868c688d6f75fa9"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+G8-0 ('excluded', 657)
+G8-3 ('excluded', 608)
+G8-6 ('excluded', 670)
+M8-0 ('excluded', 642)
+M8-8 ('excluded', 704)

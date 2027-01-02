@@ -1,0 +1,6 @@
+{"name": "K4", "root": 0, "uv": [0, 1], "case": "L", "pairs": [[0, 0], [1, 2]], "clauses": 40, "seconds": 0.0, "status": "UNSAT"}
+{"name": "K4", "root": 0, "uv": [0, 1], "case": "X", "pairs": [[0, 1], [2, 3]], "clauses": 32, "seconds": 0.0, "status": "UNSAT"}
+{"name": "K33", "root": 0, "uv": [0, 3], "case": "L", "pairs": [[0, 0], [1, 2]], "clauses": 464, "seconds": 0.0, "status": "UNSAT"}
+{"name": "K33", "root": 0, "uv": [0, 3], "case": "X", "pairs": [[0, 1], [2, 3]], "clauses": 400, "seconds": 0.015, "status": "UNSAT"}
+{"name": "G8", "root": 0, "uv": [0, 2], "case": "L", "pairs": [[0, 0], [1, 2]], "clauses": 3104, "seconds": 0.094, "status": "UNSAT"}
+{"name": "G8", "root": 0, "uv": [0, 2], "case": "X", "pairs": [[0, 1], [2, 3]], "clauses": 2944, "seconds": 0.078, "status": "UNSAT"}

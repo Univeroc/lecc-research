@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同一套列表，为什么在线会输？ · G₈</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#102e36;--sub:#506974;--green:#006e5e;--paper:#f6f6f1;--line:#d7e0db;--rust:#b44324}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1120px;padding:36px 32px 24px;margin:auto}
+header,nav,.bar,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #a7bab4;padding-bottom:19px;margin-bottom:22px}
+small,.eyebrow,.number{font:600 13px/1.4 Consolas,monospace;letter-spacing:1.2px;color:var(--green)}
+h1{font-size:clamp(24px,3.3vw,37px);margin:7px 0 0;line-height:1.32;letter-spacing:-.5px}
+h2{font-size:23px;line-height:1.35;margin:8px 0 12px}
+p{margin:6px 0 14px}.intro{max-width:50em;font-size:15px;color:var(--sub)}
+button{font:inherit;font-weight:600;font-size:15px;color:var(--ink);background:#fff;border:1px solid #a7c0bb;border-radius:8px;min-height:42px;padding:7px 14px;cursor:pointer;transition:background .1s}
+button:hover{background:#e1f2ec}button:focus-visible{outline:3px solid #168e91;outline-offset:3px}button:disabled{opacity:.45;cursor:default}
+.panel{background:white;border:1px solid var(--line);border-radius:16px}
+.layout{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;align-items:start;margin:18px 0}
+.chart{padding:18px 20px 12px}.legend{font-size:13px;color:var(--sub);justify-content:flex-start;gap:16px}
+svg{display:block;width:100%;overflow:visible;margin:12px 0}
+svg text{font-family:Consolas,"Microsoft YaHei",sans-serif;text-anchor:middle;dominant-baseline:central;font-weight:700}
+aside{padding:24px}.rule{padding:12px 0 0;border-top:1px solid var(--line);color:var(--sub);font-size:14px;margin-top:16px}
+#actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 6px}
+#actions button{flex:1 0 27%;white-space:nowrap;font-family:Consolas,"Microsoft YaHei",monospace;min-height:46px}
+#actions .primary{color:#fff;background:var(--green);width:100%;font-family:inherit}
+#actions .primary:hover{background:#004f45}
+#story{font-size:15px;min-height:105px}#story b{color:var(--green)}
+#history{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.pill{font:600 14px/1.7 Consolas,monospace;padding:3px 9px;border-radius:6px;border:1px solid currentColor}
+#caption{font-size:14px;color:var(--sub);margin:0;min-height:2em}
+#ledger{padding:19px 22px;margin-bottom:17px}#ledger h2{font-size:19px;margin:0}
+#grid{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin:12px 0}
+.cell{display:flex;align-items:center;gap:6px;padding:8px;background:var(--paper);border-radius:8px;justify-content:center}
+.id{font:600 15px Consolas,monospace;min-width:29px}
+.cell i{font:600 14px/23px Consolas,monospace;width:23px;height:23px;display:inline-block;border-radius:50%;text-align:center;color:#fff}
+.cell i.pick{box-shadow:0 0 0 2px white,0 0 0 4px #183d44}
+#explain{font-size:14px;margin:0;color:var(--sub)}
+footer{color:var(--sub);font-size:13px;padding-top:8px}a{color:var(--green)}
+@media(max-width:880px){main{padding:22px 15px}.layout{grid-template-columns:1fr}.chart{padding:14px}aside{padding:18px}#story{min-height:0}#grid{grid-template-columns:repeat(3,1fr)}#ledger{padding:14px}}
+@media(max-width:480px){#grid{grid-template-columns:repeat(2,1fr)}header{gap:15px}.intro{font-size:14px}.layout{gap:12px}#actions button{font-size:14px}.legend{gap:8px}svg{margin:7px 0}}
+</style>
+<main>
+<header><div><div class="eyebrow">G₈　/　列表边染色实验</div><h1>同一套列表，为什么在线会输？</h1></div>
+<nav><button id="back">上一步</button><button id="reset">重来</button></nav></header>
+<p class="intro">对手每轮给若干条边同一种新颜色。你可以立即染其中互不碰头的边，一旦染上就不能改。每条边只有三次机会，第三次仍没染上就输。试着选两三轮，再看全部列表。</p>
+<div class="layout">
+<section class="chart panel"><div class="bar"><small>8 个顶点　/　12 条边</small><div id="mode"></div></div>
+<svg id="graph" viewBox="0 0 710 474" role="img" aria-label="把完全二部图 K3,3 的一个顶点替换成三角形所得的三正则图。圆点是顶点，短标签是边的编号。"></svg>
+<p id="caption"></p></section>
+<aside class="panel" aria-live="polite"><div id="step" class="number"></div>
+<h2 id="heading"></h2><div id="story"></div><div id="actions"></div><div id="tip" class="rule"></div></aside>
+</div>
+<section class="panel" id="ledger"><div class="bar"><h2 id="ldtitle"></h2><div id="history"></div></div><div id="grid"></div><p id="explain"></p></section>
+<footer>根据 Toru Tanaka 的 <a href="https://github.com/truth-mines/online-list-edge-colouring-counterexample/tree/4e1f19395224249d74e876b935672eb8b06d6edd">Lean 证书</a>简化。演示覆盖 45 条极大应对分支。末段色表由本演示构造，每条边恰好三色。仅讨论此图。</footer>
+</main>
+<script>
+const DATA=[{"kind":"spoke","order":[1,2,4,5,7,8,9,10,11],"safe":[[9],[11]],"moves":[[[3,4,5],[3]],[[6,9,11],[6]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,3,4],[1,3,4],[2,3,4],[3,4,5],[3,4,5],[2,3,4],[3,4,5],[2,3,4]],"solution":[5,4,3,1,3,4,3,5,5,2,3,4]},{"kind":"C8","order":[5,2,0,6,11,10,7,4],"safe":[[0,5,10],[1,5,10]],"moves":[[[3,4,5],[3]],[[6,9,11],[9]],[[0,1,2,5,7,8,10],[1,8]]],"lists":[[3,5,6],[3,5,6],[3,4,5],[1,4,5],[1,4,6],[1,3,4],[2,5,6],[3,5,6],[3,5,6],[2,4,5],[3,5,6],[2,5,6]],"solution":[3,5,4,1,4,3,5,6,5,2,3,6]},{"kind":"star","order":[8,10,11],"safe":[[1,8],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[9]],[[0,1,2,5,7,8,10],[2,7]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,3,5,1,5,4,5,4,3,2,5,4]},{"kind":"star","order":[1,4,7],"safe":[[1,8],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[9]],[[0,1,2,5,7,8,10],[2,10]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,3,5,1,5,4,5,4,3,2,5,4]},{"kind":"star","order":[8,10,11],"safe":[[1,8],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[9]],[[0,1,2,5,7,8,10],[0,5,7]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,3,5,1,5,4,5,4,3,2,5,4]},{"kind":"star","order":[1,4,7],"safe":[[1,8],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[9]],[[0,1,2,5,7,8,10],[0,5,10]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,3,5,1,5,4,5,4,3,2,5,4]},{"kind":"C4","order":[5,2,1,4],"safe":[[0,5,10],[1,5,10]],"moves":[[[3,4,5],[3]],[[6,9,11],[9]],[[0,1,2,5,7,8,10],[0,7,8]]],"lists":[[3,5,6],[3,5,6],[3,4,5],[1,4,5],[1,4,6],[1,3,4],[2,5,6],[3,5,6],[3,5,6],[2,4,5],[3,5,6],[2,5,6]],"solution":[3,5,4,1,4,3,5,6,5,2,3,6]},{"kind":"C5","order":[0,2,8,11,6],"safe":[[1,8],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[9]],[[0,1,2,5,7,8,10],[1,5,10]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,3,5,1,5,4,5,4,3,2,5,4]},{"kind":"C8","order":[4,1,0,6,9,10,8,5],"safe":[[0,4,10],[2,4,10]],"moves":[[[3,4,5],[3]],[[6,9,11],[11]],[[0,1,2,4,7,8,10],[2,7]]],"lists":[[3,5,6],[3,4,5],[3,5,6],[1,4,5],[1,3,4],[1,4,6],[2,5,6],[3,5,6],[3,5,6],[2,5,6],[3,5,6],[2,4,5]],"solution":[3,4,5,1,3,4,5,5,6,6,3,2]},{"kind":"star","order":[7,10,9],"safe":[[2,7],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[11]],[[0,1,2,4,7,8,10],[1,8]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,5,3,1,4,5,5,3,4,4,5,2]},{"kind":"star","order":[2,5,8],"safe":[[2,7],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[11]],[[0,1,2,4,7,8,10],[1,10]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,5,3,1,4,5,5,3,4,4,5,2]},{"kind":"star","order":[7,10,9],"safe":[[2,7],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[11]],[[0,1,2,4,7,8,10],[0,4,8]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,5,3,1,4,5,5,3,4,4,5,2]},{"kind":"star","order":[2,5,8],"safe":[[2,7],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[11]],[[0,1,2,4,7,8,10],[0,4,10]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,5,3,1,4,5,5,3,4,4,5,2]},{"kind":"C4","order":[4,1,2,5],"safe":[[0,4,10],[2,4,10]],"moves":[[[3,4,5],[3]],[[6,9,11],[11]],[[0,1,2,4,7,8,10],[0,7,8]]],"lists":[[3,5,6],[3,4,5],[3,5,6],[1,4,5],[1,3,4],[1,4,6],[2,5,6],[3,5,6],[3,5,6],[2,5,6],[3,5,6],[2,4,5]],"solution":[3,4,5,1,3,4,5,5,6,6,3,2]},{"kind":"C5","order":[0,1,7,9,6],"safe":[[2,7],[0,7,8]],"moves":[[[3,4,5],[3]],[[6,9,11],[11]],[[0,1,2,4,7,8,10],[2,4,10]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[2,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5]],"solution":[4,5,3,1,4,5,5,3,4,4,5,2]},{"kind":"spoke","order":[0,2,3,5,6,8,9,11,10],"safe":[[9],[10]],"moves":[[[3,4,5],[4]],[[7,9,10],[7]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,3,4],[1,3,4],[3,4,5],[2,3,4],[3,4,5],[2,3,4],[2,3,4],[3,4,5]],"solution":[4,5,3,3,1,4,5,3,5,2,4,3]},{"kind":"C8","order":[5,2,1,7,10,11,6,3],"safe":[[0,5,11],[1,5,11]],"moves":[[[3,4,5],[4]],[[7,9,10],[9]],[[0,1,2,5,6,8,11],[0,8]]],"lists":[[3,5,6],[3,5,6],[3,4,5],[1,4,6],[1,4,5],[1,3,4],[3,5,6],[2,5,6],[3,5,6],[2,4,5],[2,5,6],[3,5,6]],"solution":[3,5,4,4,1,3,5,6,6,2,5,3]},{"kind":"star","order":[8,11,10],"safe":[[0,8],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[9]],[[0,1,2,5,6,8,11],[2,6]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[3,4,5,5,1,4,4,5,3,2,4,5]},{"kind":"star","order":[0,3,6],"safe":[[0,8],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[9]],[[0,1,2,5,6,8,11],[2,11]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[3,4,5,5,1,4,4,5,3,2,4,5]},{"kind":"star","order":[8,11,10],"safe":[[0,8],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[9]],[[0,1,2,5,6,8,11],[1,5,6]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[3,4,5,5,1,4,4,5,3,2,4,5]},{"kind":"star","order":[0,3,6],"safe":[[0,8],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[9]],[[0,1,2,5,6,8,11],[1,5,11]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[3,4,5,5,1,4,4,5,3,2,4,5]},{"kind":"C4","order":[5,2,0,3],"safe":[[0,5,11],[1,5,11]],"moves":[[[3,4,5],[4]],[[7,9,10],[9]],[[0,1,2,5,6,8,11],[1,6,8]]],"lists":[[3,5,6],[3,5,6],[3,4,5],[1,4,6],[1,4,5],[1,3,4],[3,5,6],[2,5,6],[3,5,6],[2,4,5],[2,5,6],[3,5,6]],"solution":[3,5,4,4,1,3,5,6,6,2,5,3]},{"kind":"C5","order":[1,2,8,10,7],"safe":[[0,8],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[9]],[[0,1,2,5,6,8,11],[0,5,11]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,4,5],[1,3,4],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[3,4,5,5,1,4,4,5,3,2,4,5]},{"kind":"C8","order":[3,0,1,7,9,11,8,5],"safe":[[1,3,11],[2,3,11]],"moves":[[[3,4,5],[4]],[[7,9,10],[10]],[[0,1,2,3,6,8,11],[2,6]]],"lists":[[3,4,5],[3,5,6],[3,5,6],[1,3,4],[1,4,5],[1,4,6],[3,5,6],[2,5,6],[3,5,6],[2,5,6],[2,4,5],[3,5,6]],"solution":[4,3,5,3,1,4,5,5,6,6,2,3]},{"kind":"star","order":[6,11,9],"safe":[[2,6],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[10]],[[0,1,2,3,6,8,11],[0,8]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[5,4,3,4,1,5,3,5,4,4,2,5]},{"kind":"star","order":[2,5,8],"safe":[[2,6],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[10]],[[0,1,2,3,6,8,11],[0,11]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[5,4,3,4,1,5,3,5,4,4,2,5]},{"kind":"star","order":[6,11,9],"safe":[[2,6],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[10]],[[0,1,2,3,6,8,11],[1,3,8]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[5,4,3,4,1,5,3,5,4,4,2,5]},{"kind":"star","order":[2,5,8],"safe":[[2,6],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[10]],[[0,1,2,3,6,8,11],[1,3,11]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[5,4,3,4,1,5,3,5,4,4,2,5]},{"kind":"C4","order":[3,0,2,5],"safe":[[1,3,11],[2,3,11]],"moves":[[[3,4,5],[4]],[[7,9,10],[10]],[[0,1,2,3,6,8,11],[1,6,8]]],"lists":[[3,4,5],[3,5,6],[3,5,6],[1,3,4],[1,4,5],[1,4,6],[3,5,6],[2,5,6],[3,5,6],[2,5,6],[2,4,5],[3,5,6]],"solution":[4,3,5,3,1,4,5,5,6,6,2,3]},{"kind":"C5","order":[1,0,6,9,7],"safe":[[2,6],[1,6,8]],"moves":[[[3,4,5],[4]],[[7,9,10],[10]],[[0,1,2,3,6,8,11],[2,3,11]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5],[3,4,5]],"solution":[5,4,3,4,1,5,3,5,4,4,2,5]},{"kind":"spoke","order":[0,1,3,4,6,7,11,9,10],"safe":[[10],[11]],"moves":[[[3,4,5],[5]],[[8,10,11],[8]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,3,4],[1,3,4],[3,4,5],[3,4,5],[2,3,4],[3,4,5],[2,3,4],[2,3,4]],"solution":[4,3,5,3,4,1,5,5,3,3,2,4]},{"kind":"C8","order":[4,1,2,8,10,9,6,3],"safe":[[0,4,9],[2,4,9]],"moves":[[[3,4,5],[5]],[[8,10,11],[11]],[[0,1,2,4,6,7,9],[0,7]]],"lists":[[3,5,6],[3,4,5],[3,5,6],[1,4,6],[1,3,4],[1,4,5],[3,5,6],[3,5,6],[2,5,6],[3,5,6],[2,5,6],[2,4,5]],"solution":[3,4,5,4,3,1,5,6,6,3,5,2]},{"kind":"star","order":[7,9,10],"safe":[[0,7],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[11]],[[0,1,2,4,6,7,9],[1,6]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[3,5,4,5,4,1,4,3,5,5,4,2]},{"kind":"star","order":[0,3,6],"safe":[[0,7],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[11]],[[0,1,2,4,6,7,9],[1,9]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[3,5,4,5,4,1,4,3,5,5,4,2]},{"kind":"star","order":[7,9,10],"safe":[[0,7],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[11]],[[0,1,2,4,6,7,9],[2,4,6]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[3,5,4,5,4,1,4,3,5,5,4,2]},{"kind":"star","order":[0,3,6],"safe":[[0,7],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[11]],[[0,1,2,4,6,7,9],[2,4,9]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[3,5,4,5,4,1,4,3,5,5,4,2]},{"kind":"C4","order":[4,1,0,3],"safe":[[0,4,9],[2,4,9]],"moves":[[[3,4,5],[5]],[[8,10,11],[11]],[[0,1,2,4,6,7,9],[2,6,7]]],"lists":[[3,5,6],[3,4,5],[3,5,6],[1,4,6],[1,3,4],[1,4,5],[3,5,6],[3,5,6],[2,5,6],[3,5,6],[2,5,6],[2,4,5]],"solution":[3,4,5,4,3,1,5,6,6,3,5,2]},{"kind":"C5","order":[2,1,7,10,8],"safe":[[0,7],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[11]],[[0,1,2,4,6,7,9],[0,4,9]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,4,5],[1,3,4],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[3,5,4,5,4,1,4,3,5,5,4,2]},{"kind":"C8","order":[3,0,2,8,11,9,7,4],"safe":[[1,3,9],[2,3,9]],"moves":[[[3,4,5],[5]],[[8,10,11],[10]],[[0,1,2,3,6,7,9],[1,6]]],"lists":[[3,4,5],[3,5,6],[3,5,6],[1,3,4],[1,4,6],[1,4,5],[3,5,6],[3,5,6],[2,5,6],[3,5,6],[2,4,5],[2,5,6]],"solution":[4,3,5,3,4,1,6,5,6,3,2,5]},{"kind":"star","order":[6,9,11],"safe":[[1,6],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[10]],[[0,1,2,3,6,7,9],[0,7]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[5,3,4,4,5,1,3,4,5,5,2,4]},{"kind":"star","order":[1,4,7],"safe":[[1,6],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[10]],[[0,1,2,3,6,7,9],[0,9]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[5,3,4,4,5,1,3,4,5,5,2,4]},{"kind":"star","order":[6,9,11],"safe":[[1,6],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[10]],[[0,1,2,3,6,7,9],[2,3,7]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[5,3,4,4,5,1,3,4,5,5,2,4]},{"kind":"star","order":[1,4,7],"safe":[[1,6],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[10]],[[0,1,2,3,6,7,9],[2,3,9]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[5,3,4,4,5,1,3,4,5,5,2,4]},{"kind":"C4","order":[3,0,1,4],"safe":[[1,3,9],[2,3,9]],"moves":[[[3,4,5],[5]],[[8,10,11],[10]],[[0,1,2,3,6,7,9],[2,6,7]]],"lists":[[3,4,5],[3,5,6],[3,5,6],[1,3,4],[1,4,6],[1,4,5],[3,5,6],[3,5,6],[2,5,6],[3,5,6],[2,4,5],[2,5,6]],"solution":[4,3,5,3,4,1,6,5,6,3,2,5]},{"kind":"C5","order":[2,0,6,11,8],"safe":[[1,6],[2,6,7]],"moves":[[[3,4,5],[5]],[[8,10,11],[10]],[[0,1,2,3,6,7,9],[1,3,9]]],"lists":[[3,4,5],[3,4,5],[3,4,5],[1,3,4],[1,4,5],[1,4,5],[3,4,5],[3,4,5],[2,4,5],[3,4,5],[2,4,5],[2,4,5]],"solution":[5,3,4,4,5,1,3,4,5,5,2,4]}];
+const $=id=>document.getElementById(id);
+const edges=[[0,2],[0,3],[0,4],[1,2],[1,3],[1,4],[2,5],[3,6],[4,7],[5,6],[6,7],[5,7]];
+const v=[[57,161],[433,161],[245,39],[245,245],[245,435],[645,39],[532,265],[645,435]];
+const names=['A','B','W₁','W₂','W₃','T₁','T₂','T₃'];
+const col=['#79898d','#1567b8','#b54121','#087562','#8846ac','#996005','#b02f6b'];
+const label=m=>m.map(i=>'e'+i).join('、');
+const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+let path=[],staticView=false;
+function draw(active,chosen,hot,done){
+ let lines='',tags='';
+ edges.forEach(([a,b],i)=>{
+ const [x,y]=v[a],[u,w]=v[b],t=[.49,.50,.61,.52,.47,.68,.5,.69,.5,.48,.5,.50][i];
+ const X=x+(u-x)*t,Y=y+(w-y)*t,lit=active.includes(i),paint=chosen[i];
+ const color=paint?col[paint]:lit?hot:'#b7c7c6',wide=paint||lit?6:3;
+ lines+='<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+w+'" stroke="white" stroke-width="11"/><line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+w+'" stroke="'+color+'" stroke-width="'+wide+'" '+(lit&&!paint?'stroke-dasharray="12 6"':'')+'/>';
+ const txt='e'+i+(paint?'·'+paint:'');let width=paint?74:49;
+ tags+='<g transform="translate('+X+' '+Y+')"><rect x="'+(-width/2)+'" y="-15" rx="7" width="'+width+'" height="30" fill="'+(paint?color:'white')+'" stroke="'+color+'" stroke-width="2.5"/><text y="-1" font-size="20" fill="'+(paint?'white':lit?hot:'#445f64')+'">'+txt+'</text></g>';
+ });
+ $('graph').innerHTML=lines+tags+v.map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="24" fill="#102e36" stroke="white" stroke-width="3"/><text x="'+x+'" y="'+(y-1)+'" fill="white" font-size="23">'+names[i]+'</text>').join('');
+}
+function render(){
+ const group=DATA.filter(c=>path.every((m,i)=>c.moves[i]&&eq(c.moves[i][1],m)));
+ const c=group[0],n=path.length,end=c.moves.length===n,active=end?c.order:c.moves[n][0];
+ const history=c.moves.slice(0,n),chosen={};
+ history.forEach(([,m],k)=>m.forEach(i=>chosen[i]=k+1));
+ const hot=end?'#b44324':col[n+1];
+ $('mode').innerHTML='<small style="color:'+ (staticView?'#006e5e':hot)+'">'+(staticView?'全表重选':end?'在线已无解':'本轮颜色 '+(n+1))+'</small>';
+ $('back').disabled=!n&&!staticView;
+ $('step').textContent=staticView?'静态版　/　一次看完':end?'在线版　/　锁定前 '+n+' 轮':'在线版　/　第 '+(n+1)+' 轮';
+ $('history').innerHTML=path.map((m,j)=>'<span class="pill" style="color:'+col[j+1]+'">'+(j+1)+' → '+label(m)+'</span>').join('');
+ const actions=$('actions');actions.replaceChildren();
+ function button(txt,fn,main=false){const b=document.createElement('button');b.textContent=txt;b.onclick=fn;if(main)b.className='primary';actions.append(b);return b}
+ let title,story,tip,caption;
+ if(!end){
+ title=['先挑一条边','对手跟着你换星','这次能同时染几条？'][n];
+ const w=path[0]?.[0]-2;
+ story=[ '对手先标出 B 周围的三条边。它们两两相邻，最多选一条。<br><br><b>试试 e3</b>，注意下一轮对手选中的顶点。',
+ '上一轮你选了 e'+path[0]?.[0]+'，连到 W'+w+'。对手沿着它找到对应的 T'+w+'，标出那里的三条边。<br><br>选通往 W 的边，或选三角形内的一条边。',
+ '对手根据刚才选的三角形边，标出图上七条虚线。下面是所有不能再加边的合法选法。<br><br>选定后，对手就能给出使你必输的剩余列表。'][n];
+ const opts=[];for(const x of group){let m=x.moves[n][1];if(!opts.some(o=>eq(o,m)))opts.push(m)}
+ opts.forEach(m=>{let b=button(m.map(i=>'e'+i).join(' + '),()=>{path.push(m);render()});
+ b.onmouseenter=()=>draw(m,chosen,hot);b.onmouseleave=()=>renderGraph();
+ b.onfocus=b.onmouseenter;b.onblur=b.onmouseleave});
+ tip='这里只列极大匹配。少染的边以后还要处理，只会让任务更难。';
+ caption='虚线表示本轮可选边。实线标签 e3·1 表示边 e3 已染颜色 1。交叉处没有圆点就不相邻。';
+ }else if(!staticView){
+ const [a,b,d]=[n+1,n+2,n+3];
+ const j=path[0][0]-3, other=[0,1,2].filter(i=>i!==j);
+ const t=other.map(i=>'W'+(i+1)).join('、');
+ const z=c.order;
+ if(c.kind==='spoke'){
+ title='两条边被迫在 A 撞色';
+ story='两条没染的 B 边和 T'+(j+1)+' 的两条三角形边都只剩 3、4。因此另两顶点之间的三角形边必须染 5，两条剩余的连接边又都不能染 5。<br><br>在 '+t+' 这两处，各有三条边要用 3、4、5，结果 <b>'+label(other)+'</b> 都必须染 5。它们在 A 相碰。';
+ }else if(c.kind==='star'){title='三条相邻边只剩两色';story='<b>'+label(z)+'</b> 共用一个顶点，却都只剩 '+a+'、'+b+'。这三条边需要三个不同的颜色。'}
+ else if(c.kind==='C5'){title='奇圈不能交替两色';story='沿 <b>'+label(z)+'</b> 绕一圈，五条边都只剩 '+a+'、'+b+'。两色依次交替，到最后会与第一条边撞色。'}
+ else{title='偶圈被一条边锁住';story='沿 <b>'+label(z)+'</b> 绕一圈。e'+z[0]+' 只剩 '+a+'，迫使下一条用 '+b+'，接着在 '+b+'、'+d+' 之间交替。最后一条 e'+z.at(-1)+' 仅剩 '+a+'、'+d+'，两端都被占用。'}
+ tip='此时再把后面的颜色全告诉你也来不及了。下一步保持色表不变，允许从第一轮重新选。';
+ caption='红色虚线标出矛盾所在。下方列出已用颜色或每条未染边的全部剩余颜色。';
+ button('看同一套表的静态解 →',()=>{staticView=true;render()},true);
+ }else{
+ const changed=path.map((m,k)=>m.filter(i=>c.solution[i]!==k+1)).flat();
+ title='12 条边全部染好';
+ const partner=n===3?DATA.find(x=>eq(x.moves.slice(0,2),history.slice(0,2))&&!eq(x.lists,c.lists)):null;
+ const fmt=x=>x.safe.map(m=>'('+m.map(i=>'e'+i).join(' + ')+')').join(' 或 ');
+ story='保留前 '+(n-1)+' 轮的选择，只重选第 '+n+' 轮。原先的 <b>'+label(changed)+'</b> 改用后面的颜色，12 条边都能染好。<br><br>这套表下，第 '+n+' 轮能完成的极大选法只有<br><b>'+fmt(c)+'</b>。'+(partner?'<br><br>另有一套表，前三轮看到的内容完全相同，能完成的极大选法却只有<br><b>'+fmt(partner)+'</b>。<br>两组没有交集。':'');
+ caption='标签显示边号和最终取色。下方黑圈标出每条边的选择。';
+ tip='已染边的列表用未来颜色补齐，不改变当时看到的出招。这里只说明这套表可解，所有三元表都可解另有证明。';
+ button('返回在线终局',()=>{staticView=false;render()},true);
+ }
+ function renderGraph(){draw(staticView?[]:active,staticView?c.solution:chosen,hot,end)}
+ renderGraph();$('heading').textContent=title;$('story').innerHTML=story;$('caption').textContent=caption;$('tip').textContent=tip;
+ $('ldtitle').textContent=staticView?'固定列表和静态选择':end?'已染颜色与剩余选项':'每条边的三次机会';
+ $('grid').innerHTML=c.lists.map((l,i)=>{
+ const seen=history.flatMap(([s],k)=>s.includes(i)?[k+1]:[]);
+ if(!end&&active.includes(i))seen.push(n+1);
+ let values=staticView?l:chosen[i]?[chosen[i]]:end?l.filter(x=>x>n):[...seen,...Array(3-seen.length).fill(0)];
+ return '<div class="cell"><span class="id">e'+i+'</span>'+values.map(x=>'<i class="'+((staticView?c.solution[i]:chosen[i])===x?'pick':'')+'" style="background:'+ (x?col[x]:'#dce4e1')+'">'+(x||'')+'</i>').join('')+'</div>'}).join('');
+ $('explain').textContent=staticView?'上方保留原先的在线选择，便于对照。':end?'黑圈表示之前已锁定的颜色。其余边显示下一轮起能用的颜色。':'黑圈表示已经染好。其余边的数字包含历次错过的颜色和本轮选项，灰点表示以后还会出现的机会。';
+}
+$('reset').onclick=()=>{path=[];staticView=false;render()};$('back').onclick=()=>{if(staticView)staticView=false;else path.pop();render()};render();
+</script>
+</html>

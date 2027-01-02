@@ -1,0 +1,11 @@
+A1 18 [(1, 3, 2), (2, 1, 3), (2, 3, 1), (3, 1, 2)] weight 30
+H* 23 [(1, 2, 3), (2, 3, 1), (3, 1, 2), (3, 2, 1)] weight 35
+H 21 [(1, 3, 2), (2, 1, 3), (3, 1, 2)] weight 30
+vertices <= 1 minimal relations across profiles 39
+vertices <= 3 minimal relations across profiles 4553
+vertices <= 5 minimal relations across profiles 12269
+vertices <= 7 minimal relations across profiles 12257
+vertices <= 9 minimal relations across profiles 12257
+fixed point: 7 = 9
+minimum twice-weight surplus 1
+minimum intersection 2

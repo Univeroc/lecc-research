@@ -1,12 +1,27 @@
 # 列表边染色的结构归约与局部障碍
 
-**陈冯鹏宇（Univeroc）** · 2026 年 12 月 25 日至 2027 年 1 月 1 日研究记录 · 2026 年 12 月 31 日首次公开
+**陈冯鹏宇（Univeroc）** · 2026 年 12 月至 2027 年 1 月 2 日研究记录 · 2026 年 12 月 31 日首次公开
 
-[English](README.md) · [两份完美匹配分解](papers/two-factorizations/) · [三正则特例](special-cases/README.md) · [四项归约](reductions/README.md) · [三项候选](candidates/README.md) · [核验说明](VERIFICATION.md) · [Lean 源码](lean/) · [编译记录](verification/build.txt)
+[English](README.md) · [成果档案](research/README.md) · [两份完美匹配分解](papers/two-factorizations/) · [三正则特例](special-cases/README.md) · [四项归约](reductions/README.md) · [三项候选](candidates/README.md) · [核验说明](VERIFICATION.md) · [Lean 源码](lean/) · [编译记录](verification/build.txt)
 
 设有限无自环多重图有一份普通正常 $k$ 边染色。给每条实边分别指定至少 $k$ 个可用色，能否总从各表中取一个颜色，使共端的不同实边异色？下文研究的是事先给齐全部列表的静态问题。平行边保留各自身份。
 
 **本版没有证明一般 LECC，也没有证明任意三正则图上的猜想。**
+
+<a id="nested-triangles"></a>
+## 三角形可以反复展开
+
+[完整证明稿](research/audit/LECC_NESTED_TRIANGLES.md) · [有限检查程序](research/audit/verify_nested_triangles.py) · [集合复算](research/audit/check_nested_sets.py) · [核验范围](VERIFICATION.md#nested-triangles)
+
+**v0.6.0 手稿去掉了只能展开一层的限制。** 从任意有限、无自环、最大度至多三的二部多重图出发。选一个三度点，把它换成三角形，三条旧边分别接在三个新点上。可以反复做任意有限次，包括继续展开新点。手稿给出计算机辅助证明，说明所得图每条边任给至少三个可选颜色，都能从各自的静态列表中正常边染色。
+
+关键是把每个片的三个口能共同实现的选色保留到最后，再用二部图上的稳定匹配协调。两份程序已通过，使用同一批模板核查有限断言。整图推理仍待独立评审。
+
+### 全部研究材料
+
+[按问题阅读](research/README.md) · [研究稿目录](research/INDEX.md) · [证书与复算材料](research/evidence/README.md) · [修订与撤回](research/CORRECTIONS.md) · [尚未解决的步骤](research/PROJECT_STATUS.md)
+
+档案收录历史手稿、限制和反例、形式化源码及计算记录。早期稿按成稿日期理解，核验等级只适用于标明的命题。归档源码与下列固定版本的 Lean 工程分开保存。
 
 ## 恰有两份完美匹配分解的正则多重图
 

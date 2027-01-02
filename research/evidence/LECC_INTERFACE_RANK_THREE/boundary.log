@@ -1,0 +1,15 @@
+three triangles blocks 3 rank 7
+a,b (1, 2) J 18 12 paired boundary counts {48: 2, 192: 1}
+234224433431141241
+134114433431242142
+all six compressions have paired lifts
+old fixed grouping obstruction blocks 27 rank 14
+a,b (3, 4) J 68 56 paired boundary counts {3: 9, 6: 1, 96: 1, 24: 1, 126: 1, 5: 14}
+111422411114114133333333333322241122222223
+111322311113113143433334433322231122222224
+all six compressions have paired lifts
+pentagonal prism blocks 4 rank 6
+a,b (2, 4) J 17 14 paired boundary counts {32: 2, 6: 1, 48: 1}
+121321313234424
+141321313232224
+all six compressions have paired lifts

@@ -1,0 +1,10 @@
+vertices 10 k 4 decompositions 8 rank_nu 4 all_gap 5 active_gap 5
+ q 3 M (3, 4, 12, 15, 16) weight 2 residual -2 gap 2 tree [(3, 4), (3, 12), (3, 15), (3, 16)]
+vertices 8 k 4 decompositions 8 rank_nu 4 all_gap 4 active_gap 2
+ q 3 M (1, 5, 9, 13) weight -2 residual -2 gap 2 tree [(1, 5), (1, 9), (5, 13)]
+vertices 10 k 4 decompositions 24 rank_nu 8 all_gap 2 active_gap 2
+ q 3 M (0, 4, 11, 17, 19) weight -3 residual -3 gap 2 tree [(0, 11), (0, 17), (0, 19), (4, 11)]
+vertices 10 k 5 decompositions 180 rank_nu 12 all_gap 3 active_gap 3
+ q 4 M (0, 9, 13, 22, 24) weight 2 residual 2 gap 3 tree [(0, 9), (0, 11), (0, 17), (9, 22), (11, 13), (17, 24)]
+vertices 10 k 6 decompositions 4160 rank_nu 18 all_gap 2 active_gap 2
+ q 5 M (0, 11, 17, 23, 27) weight -4 residual 4 gap 2 tree [(0, 11), (0, 27), (11, 17), (11, 23)]

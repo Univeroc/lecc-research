@@ -1,0 +1,11 @@
+# LECC · Windows x64 · CPython 3.11
+# Direct requirements from the project reports and local environments.
+# Existing versions were used in separate environments. This is not a lock file.
+networkx==3.6.1
+igraph==1.0.0
+python-sat==1.9.dev27
+z3-solver==5.5.0.0
+ortools==9.15.6755
+numpy==2.4.6
+sympy==1.14.0
+pandas==3.1.2

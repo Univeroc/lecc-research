@@ -1,0 +1,15 @@
+odd prisms n=5,7,9: 2 -> 0 across candidates
+DI 1 [9, 3, 0, 0] 12
+DI 2 [6, 2, 0, 0] 8
+DI 4 [18, 0, 0, 0] 0
+GJ 1 [6, 0, 3, 0] 12
+GJ 2 [11, 0, 6, 0] 24
+GJ 4 [18, 0, 0, 0] 0
+q 2 number of completions 490
+q 3 number of completions 8918
+q 4 number of completions 196882
+q 5 number of completions 4067294
+q 6 number of completions 85883770
+q 7 number of completions 1800264998
+q 8 number of completions 37828624162
+OK

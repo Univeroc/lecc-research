@@ -1,0 +1,19 @@
+CPython 3.11.1 (tags/v3.11.1:a7a450f, Dec  6 2022, 19:58:39) [MSC v.1934 64 bit (AMD64)] 
+Proof streams checked using the same mathematical encoding.
+
+Final pure Python verifier
+OK 0 Counter({'added': 198009, 'fast': 67330, 'root': 65780, 'rup': 6737, 'open': 720, 'refine': 288, 'depth0': 288, 'depth1': 33, 'depth2': 5, 'size': 2}) 73.0
+OK 1 Counter({'added': 358941, 'root': 91677, 'fast': 81010, 'rup': 13165, 'open': 267, 'refine': 169, 'depth0': 169, 'size': 3}) 101.4
+OK 2 Counter({'added': 473030, 'root': 58174, 'fast': 46394, 'rup': 12391, 'open': 120, 'refine': 89, 'depth0': 89, 'size': 4}) 109.1
+OK 3 Counter({'added': 342843, 'root': 21203, 'fast': 15618, 'rup': 5581, 'size': 4}) 86.9
+OK 4 Counter({'added': 119699, 'root': 4697, 'fast': 3108, 'rup': 1586, 'size': 3}) 45.7
+OK 5 Counter({'added': 16357, 'root': 565, 'rup': 287, 'fast': 276, 'size': 2}) 7.3
+
+C++ accelerator, shared enumeration and proof streams before cosmetic/ordering edits
+OK 0 Counter({'added': 198009, 'fast': 67330, 'root': 65780, 'rup': 6737, 'open': 720, 'refine': 288, 'depth0': 288, 'depth1': 33, 'depth2': 5, 'size': 2}) 29.2
+OK 1 Counter({'added': 358941, 'root': 91677, 'fast': 81010, 'rup': 13165, 'open': 267, 'refine': 169, 'depth0': 169, 'size': 3}) 31.3
+OK 2 Counter({'added': 473030, 'root': 58174, 'fast': 46394, 'rup': 12391, 'open': 120, 'refine': 89, 'depth0': 89, 'size': 4}) 23.9
+OK 3 Counter({'added': 342843, 'root': 21203, 'fast': 15618, 'rup': 5581, 'size': 4}) 11.7
+OK 4 Counter({'added': 119699, 'root': 4697, 'fast': 3108, 'rup': 1586, 'size': 3}) 3.9
+OK 5 Counter({'added': 16357, 'root': 565, 'rup': 287, 'fast': 276, 'size': 2}) 0.7
+

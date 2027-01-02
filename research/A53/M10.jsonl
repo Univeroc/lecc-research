@@ -1,0 +1,2 @@
+{"name": "M10", "root": 0, "uv": [0, 1], "case": "L", "pairs": [[0, 0], [1, 2]], "clauses": 37248, "seconds": 4.515, "status": "UNSAT"}
+{"name": "M10", "root": 0, "uv": [0, 1], "case": "X", "pairs": [[0, 1], [2, 3]], "clauses": 34944, "seconds": 3.453, "status": "UNSAT"}

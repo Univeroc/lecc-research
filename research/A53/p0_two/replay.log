@@ -1,0 +1,200 @@
+$ python verify.py --csv
+H 90 135 | root (34, 64) | X 134 | U 80 | T 54 | B 54
+43 triangle contractions -> K4 | one ordinary decomposition up to names
+18 local checks x 3^8 | 3 survivors per side, 1 forced color
+9 incompatible center edges | 0 possible completions in <= 2 rounds
+pair 2 3 | components 18 | selected 3 | flipped edges 7
+pair 1 3 | components 17 | selected 4 | flipped edges 7
+pair 2 3 | components 21 | selected 1 | flipped edges 2
+F_34 = {y,z}, F_64 = {a,z} | root can even be reinserted with x
+X (lex order) yzxaxyzxyzyxyzaxzyzxzazxyzaxyzxyyzxzyaxyyzxzyaxxzyayxzyzxyxazyxxzyxzyxyzyzxazxxzyazyxxyaxyzxyzzyxazxyyxazxxyzzayzxyzzyxyzxyzayxzxyazyx
+PASS | minimum rounds = 3
+
+exit 0
+$ python audit.py
+p cnf 1299 7682
+
+exit 0
+$ cadical --version
+3.1.1
+
+exit 0
+$ cadical --no-binary two.cnf two.drat
+c --- [ banner ] -------------------------------------------------------------
+c 
+c CaDiCaL SAT Solver
+c Copyright (c) 2016-2026
+c Armin Biere, Mathias Fleury, Nils Froleyks, Katalin Fazekas
+c Florian Pollitt, Tobias Faller, Emil Landbeck
+c JKU Linz, University of Freiburg, TU Wien
+c 
+c Version 3.1.1
+c clang++-Clang 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+c Dec 22 2026 20:58:28
+c 
+c --- [ proof tracing ] ------------------------------------------------------
+c 
+c opening file to write 'two.drat'
+c writing non-binary proof trace to 'two.drat'
+c 
+c --- [ parsing input ] ------------------------------------------------------
+c 
+c reading DIMACS file from 'two.cnf'
+c opening file to read 'two.cnf'
+c found 'p cnf 1299 7682' header
+c parsed 7682 clauses in 0.00 seconds process time
+c 
+c --- [ options ] ------------------------------------------------------------
+c 
+c   --binary=false                 (different from default 'true')
+c 
+c --- [ solving ] ------------------------------------------------------------
+c 
+c time measured in process time since initialization
+c 
+c  seconds  reduction conflicts       size tier2     variables
+c         MB    restarts   redundant    glue  trail       remaining
+c          level     rate       size/glu tier1 irredundant
+c 
+c *  0.00  5  0 0   0  0    0    0 0.0 0 0 2 6  0% 7682 1299 100%
+c {  0.00  5  0 0   0  0    0    0 0.0 0 0 2 6  0% 7682 1299 100%
+c -  0.00  5 30 1   4  2  300  258 1.7 4 2 2 6 49% 7682 1299 100%
+c -  0.00  6 22 2  51  3  733  635 1.7 4 2 2 6 39% 7682 1299 100%
+c }  0.02  6 20 2  59  3 1001  879 1.9 5 2 2 6 40% 7682 1299 100%
+c [  0.02  6  0 2  59  0 1001  879 0.0 0 0 2 6  0% 7682 1299 100%
+c O  0.02  6  5 2  59  6 1002  880 1.5 3 2 2 6 27% 7682 1299 100%
+c i  0.02  6 14 2  59  2 1236 1099 3.0 9 3 2 6 60% 7682 1298 100%
+c i  0.02  6 13 2  59  2 1279 1135 2.9 9 3 2 6 56% 7682 1295 100%
+c i  0.02  6 12 2  59  2 1374 1199 2.8 8 3 2 6 56% 7682 1293 100%
+c -  0.02  6 12 3  59  2 1410 1103 2.7 7 3 2 6 53% 7642 1293 100%
+c ]  0.02  6 11 3  59  2 1450 1132 2.6 7 3 2 6 51% 7642 1293 100%
+c {  0.02  6 20 3  59  3 1450 1132 1.9 5 2 2 6 40% 7642 1293 100%
+c d  0.03  6 20 3  76  3 1509 1176 1.9 5 3 2 6 40% 7625 1280 99%
+c p  0.03  6 20 3  76  3 1509 1195 1.9 5 3 2 6 40% 7625 1280 99%
+c k  0.03  6 20 3  76  3 1509 1195 1.9 5 3 2 6 40% 7619 1277 98%
+c t  0.03  6 20 3  76  3 1509 1178 1.9 5 3 2 6 40% 7572 1277 98%
+c i  0.03  6 20 3  87  3 1559 1224 1.9 5 3 2 6 40% 7572 1274 98%
+c i  0.03  6 18 3 110  3 1681 1295 1.9 5 3 2 6 39% 7572 1273 98%
+c i  0.03  6 18 3 110  3 1690 1299 1.9 5 3 2 6 40% 7572 1272 98%
+c 
+c  seconds  reduction conflicts       size tier2     variables
+c         MB    restarts   redundant    glue  trail       remaining
+c          level     rate       size/glu tier1 irredundant
+c 
+c i  0.05  6 18 3 110  3 1737 1337 1.9 5 3 2 6 40% 7572 1189 92%
+c i  0.05  6 18 3 110  3 1747 1343 1.9 5 3 2 6 40% 7572 1188 91%
+c i  0.05  6 18 3 110  3 1752 1341 1.9 5 3 2 6 40% 7572 1187 91%
+c i  0.05  6 18 3 110  3 1756 1343 1.9 5 3 2 6 40% 7572 1119 86%
+c i  0.05  6 18 3 110  3 1760 1346 1.9 5 3 2 6 40% 7572 694 53%
+c }  0.05  6 18 3 110  3 1762 1346 1.9 5 3 2 6 40% 7572 662 51%
+c 0  0.05  6 18 3 110  3 1762 1346 1.9 5 3 2 6 40% 7572 662 51%
+c 
+c --- [ closing proof ] ------------------------------------------------------
+c 
+c DRAT proof file 'two.drat' closed
+c DRAT 2592 added clauses 78.88%
+c DRAT 694 deleted clauses 21.12%
+c DRAT 73303 bytes (0.07 MB)
+c 
+c --- [ result ] -------------------------------------------------------------
+c 
+s UNSATISFIABLE
+c 
+c --- [ run-time profiling ] -------------------------------------------------
+c 
+c process time and ticks taken by individual solving procedures
+c (percentage relative to process time for solving)
+c 
+c       ticks  percent     rate         real   solve
+c 
+c     1.2e+06   91.16%  2.6e+07         0.05  100.00% search              
+c     1.2e+06   90.57%  2.6e+07         0.05  100.00% unstable            
+c     1.2e+05    8.84%  0.0e+00         0.00    0.00% simplify            
+c     0.0e+00    0.00%  0.0e+00         0.00    0.00% parse               
+c   ====================================================================
+c     1.3e+06  100.00%  2.8e+07         0.05  100.00% solve               
+c 
+c last line shows process time for solving
+c (percentage relative to total process time)
+c 
+c --- [ statistics ] ---------------------------------------------------------
+c 
+c backbone_phases:                     2      881.00     interval             
+c backbone_units:                      2        1.00 per backbone_phases      
+c clauses:                          9484
+c collections:                         3      587.33     interval             
+c conflicts:                        1762    37589.33 per second               
+c congruence_rounds:                   1     1762.00     interval             
+c decisions:                        4819   102805.33 per second               
+c decompositions:                      2      881.00     interval             
+c deduplications:                      2      881.00     interval             
+c eager_subsumed:                    184       96.84 %   subsumed             
+c hbrs:                               19       19.00 per probed               
+c inprobingphases:                     1     1762.00     interval             
+c inprobingsuccess:                    1      100.00 %   inprobingphases      
+c otfs_strengthened:                  28        1.59 %   conflicts            
+c probed:                              1        0.08 %   vars                 
+c propagations:                   255250        5.45 M   per second           
+c reduced:                            56        3.31 %   learned_clauses      
+c reductions:                          3      587.33     interval             
+c rephased:                            1     1762.00     interval             
+c restart:                           110       16.02     interval             
+c reused:                             53        0.48 per restart              
+c searches:                            1
+c shrunken:                         2175       18.30 %   learned_literals     
+c shrunken_minimize:                 479        4.03 %   learned_literals     
+c stable_phases_total:                 1     1762.00     interval             
+c strengthened:                       28        0.30 %   clauses              
+c subsumed:                          190        2.00 %   clauses              
+c sweepings:                           1     1762.00     interval             
+c ticks:                         1333825       28.45 M   per second           
+c transitive_clauses:                 37       19.47 %   subsumed             
+c transitive_rounds:                   1     1762.00     interval             
+c variables_original:               1299      100.00 %   vars                 
+c vars:                             1299
+c weakened:                           26        0.27 %   clauses              
+c 
+c seconds are measured in process time for solving
+c 
+c --- [ glue usage ] ---------------------------------------------------------
+c 
+c focused glue 1 used 2930 clauses 72.20% accumulated 72.20% tier1
+c focused glue 2 used 713 clauses 17.57% accumulated 89.77% tier2
+c 
+c stable glue 2 used 324 clauses 14.93% accumulated 91.56% tier1
+c stable glue 3 used 93 clauses 4.287% accumulated 95.85%
+c stable glue 4 used 32 clauses 1.475% accumulated 97.32%
+c stable glue 5 used 22 clauses 1.014% accumulated 98.34%
+c stable glue 6 used 8 clauses 0.368% accumulated 98.70% tier2
+c 
+c 
+c --- [ resources ] ----------------------------------------------------------
+c 
+c total process time since initialization:         0.05    seconds
+c total real time since initialization:            0.06    seconds
+c maximum resident set size of process:            6.27    MB
+c 
+c --- [ shutting down ] ------------------------------------------------------
+c 
+c exit 20
+
+exit 20
+$ drat-trim two.cnf two.drat -L two.lrat
+c parsing input formula with 1299 variables and 7682 clauses
+c finished parsing
+c detected empty clause; start verification via backward checking
+c 3108 of 7682 clauses in core                            
+c 1416 of 2593 lemmas in core using 36813 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.105 seconds
+
+exit 0
+$ lrat-check two.cnf two.lrat
+c parsed a formula with 1299 variables and 7682 clauses
+c VERIFIED
+c allocated 1024 51853 12990
+c Added clauses = 9098.  Deleted clauses = 9001.  Max live clauses = 7682
+c verification time = 0.04 secs
+
+exit 0

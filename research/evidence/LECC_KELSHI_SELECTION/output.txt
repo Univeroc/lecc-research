@@ -1,0 +1,12 @@
+direct matching comparison {True: 155, False: 25}
+three cells and local avoidance: both blocked as claimed
+four ports {4: 11}
+five ports: labelled 313 isomorphism types by number of branches {1: 9, 3: 6}
+old 18, covered by 4: ['1A', '2B', '3C', '45', '6F', '70', 'DE', 'GJ', 'HI'] answer 121343143234123432244414214
+partial, released [0, 7] answer 123433414123
+family n 6 naive 3 direct and gadget selection 0
+selected 4 indices [2, 4, 7, 9, 12, 14, 17, 19, 20, 22, 25, 27, 31, 36, 42]
+edge colours 124141341423424214144341342423242131432211413
+family n 12 naive 9 direct and gadget selection 0
+family n 18 naive 15 direct and gadget selection 0
+OK

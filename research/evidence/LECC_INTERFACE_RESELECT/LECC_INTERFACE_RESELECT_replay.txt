@@ -1,0 +1,17 @@
+NetworkX 3.6.1
+m 3 Fano False centres True (V,E,J*,cc,degrees) (150, 225, 126, 1, {3: 150}) (60, 90, 96, 1, {3: 60}) locked 6 max pairs 2 changed by flow 32 remaining 0
+m 5 Fano False centres True (V,E,J*,cc,degrees) (250, 375, 210, 1, {3: 250}) (100, 150, 160, 1, {3: 100}) locked 10 max pairs 4 changed by flow 44 remaining 0
+m 17 Fano False centres True (V,E,J*,cc,degrees) (850, 1275, 714, 1, {3: 850}) (340, 510, 544, 1, {3: 340}) locked 34 max pairs 16 changed by flow 116 remaining 0
+m 51 Fano False centres True (V,E,J*,cc,degrees) (2550, 3825, 2142, 1, {3: 2550}) (1020, 1530, 1632, 1, {3: 1020}) locked 102 max pairs 50 changed by flow 320 remaining 0
+Fano binary locked circles per side {1: 70, 2: 42, 4: 14, 7: 2}
+m 7 Fano True centres True (V,E,J*,cc,degrees) (350, 525, 294, 1, {3: 350}) (140, 210, 224, 1, {3: 140}) locked 14 max pairs 6 changed by flow 56 remaining 0
+Fano binary locked circles per side {1: 70, 2: 42, 4: 14, 7: 2}
+m 7 Fano True centres False (V,E,J*,cc,degrees) (350, 490, 224, 1, {3: 280, 2: 70}) (140, 210, 224, 1, {3: 140}) locked 14 max pairs 6 changed by flow 56 remaining 0
+fixed straight 5 0 False greedy distances [10, 10, 10, 10] exact all-zero cost 10
+fixed straight 5 1 False greedy distances [10, 10, 8, 0] exact all-zero cost 6
+fixed straight 51 0 True greedy distances [102, 102, 102, 102] exact all-zero cost 102
+fixed straight 51 1 True greedy distances [102, 102, 100, 0] exact all-zero cost 52
+frozen-straight obstruction 3 forced changes >= 2 ordinary lift OK
+frozen-straight obstruction 21 forced changes >= 14 ordinary lift OK
+frozen-straight obstruction 51 forced changes >= 34 ordinary lift OK
+PASS

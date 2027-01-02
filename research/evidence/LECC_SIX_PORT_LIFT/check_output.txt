@@ -1,0 +1,14 @@
+integer probability bounds OK
+four-port equality patterns 3 14
+four-port equality patterns 4 15
+four-port equality patterns 5 15
+four-port equality patterns 6 15
+four-port equality patterns 7 15
+four-port equality patterns 8 15
+four-port equality patterns 9 15
+whole bundle k 3 t 1 V 906 E 1359 colors 7 max anchor distance 14 disjoint copies 3
+whole bundle k 4 t 1 V 2248 E 4496 colors 9 max anchor distance 20 disjoint copies 4
+whole bundle k 5 t 1 V 4610 E 11525 colors 11 max anchor distance 26 disjoint copies 5
+whole bundle k 7 t 1 V 13930 E 48755 colors 15 max anchor distance 38 disjoint copies 7
+whole K4 k 3 t 2 V 3624 E 5436 colors 7 max anchor distance 14 disjoint copies 6
+whole K4 k 4 t 1 V 4496 E 8992 colors 9 max anchor distance 20 disjoint copies 4

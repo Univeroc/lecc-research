@@ -1,0 +1,56 @@
+>>> ports_min.py
+2 1 1 Counter({1: 1})
+3 1 1 Counter({1: 1})
+4 4 2 Counter({2: 2})
+5 10 3 Counter({3: 1, 4: 1, 5: 1})
+count 100
+count 200
+count 300
+count 400
+6 31 483 Counter({17: 153, 18: 112, 16: 111, 15: 50, 14: 25, 13: 9, 12: 5, 19: 5, 11: 4, 10: 3, 6: 2, 8: 2, 5: 1, 9: 1})
+>>> ports_count.py
+excluded 190 Counter({17: 68, 16: 50, 18: 46, 15: 20, 14: 5, 12: 1})
+other 293 Counter({17: 85, 18: 66, 16: 61, 15: 30, 14: 20, 13: 9, 19: 5, 11: 4, 12: 4, 10: 3, 6: 2, 8: 2, 5: 1, 9: 1})
+>>> ports_audit.py
+2 1 1 verified
+3 1 1 verified
+4 4 2 verified
+5 10 3 verified
+connected replacements verified
+partial symmetry, including empty 244919 pointed 1164
+size total impossible witnesses other
+5 1 0 1 0
+6 2 0 2 0
+8 2 0 2 0
+9 1 0 0 1
+10 3 0 1 2
+11 4 0 1 3
+12 5 1 1 3
+13 9 0 2 7
+14 25 5 2 18
+15 50 20 1 29
+16 111 50 2 59
+17 153 68 0 85
+18 112 46 0 66
+19 5 0 0 5
+PASS 483 supports, 190 integer certificates, 15 verified witnesses
+>>> ports_disk.py
+12 pairs reduced to 39 rays
+16 pairs reduced to 45 rays
+16 pairs reduced to 51 rays
+18 pairs reduced to 58 rays
+18 pairs reduced to 65 rays
+122 pairs reduced to 101 rays
+430 pairs reduced to 180 rays
+1932 pairs reduced to 181 rays
+0 pairs reduced to 181 rays
+2911 pairs reduced to 334 rays
+5512 pairs reduced to 329 rays
+0 pairs reduced to 329 rays
+0 pairs reduced to 329 rays
+0 pairs reduced to 329 rays
+0 pairs reduced to 329 rays
+distinct count vectors 329 supports 329 Counter({18: 56, 17: 53, 20: 40, 16: 36, 15: 24, 13: 21, 14: 16, 6: 15, 8: 14, 10: 12, 19: 12, 21: 12, 12: 6, 5: 5, 23: 4, 22: 2, 11: 1})
+essential supports 208 remaining shapes 22 Counter({17: 5, 18: 5, 14: 4, 16: 3, 15: 2, 13: 1, 20: 1, 19: 1})
+PASS disk supports of size <=12 covered for all anchors, <=6 internal points
+PASS 3.11.1 ['--generate']

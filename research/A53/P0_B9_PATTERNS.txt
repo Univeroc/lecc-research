@@ -1,0 +1,1416 @@
+k initial after_direct after_match orbits
+1 9 9 9 6
+axy axz ayz | axy axz ayz | axy axz ayz
+axz axz ayz | axy axz ayz | axy axz ayz
+axz ayz | axy axy axz ayz | axy axz ayz
+axz ayz | axy axz axz ayz | axy axz ayz
+axz ayz | axy axz ayz | axy axz ayz ayz
+axz ayz ayz | axy axz ayz | axy axz ayz
+2 10298 10298 5578 1406
+abx ayz | abx ayz | axy axz byz
+abx ayz | abx byz | aby bxz
+abx ayz | abx byz | axy axz byz
+abx ayz | abx byz | axy bxz byz
+abx ayz | abx byz | ayz bxy bxz
+abx ayz | aby axz | abz axy
+abx ayz | aby axz | axy axz byz
+abx ayz | aby axz | axy ayz bxz
+abx ayz | aby axz | axy bxz byz
+abx ayz | aby bxz | axy axz byz
+abx ayz | aby bxz | axy bxz byz
+abx ayz | aby bxz | axz bxy byz
+abx ayz | abz axy | axy axz byz
+abx ayz | abz axy | axz ayz bxy
+abx ayz | abz axy | axz bxy byz
+abx ayz | abz bxy | axy axz byz
+abx ayz | abz bxy | axy bxz byz
+abx ayz | axy axz ayz | axy axz byz
+abx ayz | axy axz byz | axy axz byz
+abx ayz | axy axz byz | axy ayz bxz
+abx ayz | axy axz byz | axy bxz byz
+abx ayz | axy axz byz | axz ayz bxy
+abx ayz | axy axz byz | axz bxy byz
+abx ayz | axy axz byz | ayz bxy bxz
+abx ayz | axy axz byz | bxy bxz byz
+abx ayz | axy ayz bxz | axz ayz bxy
+abx ayz | axy ayz bxz | axz bxy byz
+abx ayz | axy bxz byz | axy bxz byz
+abx ayz | axy bxz byz | axz ayz bxy
+abx ayz | axy bxz byz | axz bxy byz
+abx ayz | axy bxz byz | ayz bxy bxz
+abx ayz | axy bxz byz | bxy bxz byz
+abx ayz | axz bxy byz | ayz bxy bxz
+aby axz | abx ayz | abz axy
+aby axz | abx ayz | axy axz byz
+aby axz | abx ayz | axy ayz bxz
+aby axz | abx ayz | axy bxz byz
+aby axz | abx byz | aby bxz
+aby axz | abx byz | abz axy
+aby axz | abx byz | axy axz byz
+aby axz | abx byz | axy ayz bxz
+aby axz | abx byz | axy bxz byz
+aby axz | abx byz | ayz bxy bxz
+aby axz | aby axz | axy ayz bxz
+aby axz | aby axz | axy bxz byz
+aby axz | aby bxz | abz axy
+aby axz | aby bxz | axy axz byz
+aby axz | aby bxz | axy ayz bxz
+aby axz | aby bxz | axy bxz byz
+aby axz | aby bxz | axz bxy byz
+aby axz | abz axy | abz bxy
+aby axz | abz axy | axy ayz bxz
+aby axz | abz axy | axy bxz byz
+aby axz | abz axy | axz ayz bxy
+aby axz | abz axy | axz bxy byz
+aby axz | abz axy | ayz bxy bxz
+aby axz | abz axy | bxy bxz byz
+aby axz | abz bxy | axy axz byz
+aby axz | abz bxy | axy ayz bxz
+aby axz | abz bxy | axy bxz byz
+aby axz | axy axz ayz | axy ayz bxz
+aby axz | axy axz ayz | axy bxz byz
+aby axz | axy axz byz | axy ayz bxz
+aby axz | axy axz byz | axy bxz byz
+aby axz | axy axz byz | axz ayz bxy
+aby axz | axy axz byz | axz bxy byz
+aby axz | axy axz byz | ayz bxy bxz
+aby axz | axy axz byz | bxy bxz byz
+aby axz | axy ayz bxz | axy ayz bxz
+aby axz | axy ayz bxz | axy bxz byz
+aby axz | axy ayz bxz | axz ayz bxy
+aby axz | axy ayz bxz | axz bxy byz
+aby axz | axy ayz bxz | ayz bxy bxz
+aby axz | axy ayz bxz | bxy bxz byz
+aby axz | axy bxz byz | axy bxz byz
+aby axz | axy bxz byz | axz ayz bxy
+aby axz | axy bxz byz | axz bxy byz
+aby axz | axy bxz byz | ayz bxy bxz
+aby axz | axy bxz byz | bxy bxz byz
+aby axz | axz bxy byz | ayz bxy bxz
+abz | abx aby | aby axz
+abz | abx aby | axy axz byz
+abz | abx aby | axy bxz byz
+abz | abx axy ayz | aby axz
+abz | abx axy ayz | axy axz byz
+abz | abx axy ayz | axz ayz bxy
+abz | abx axy byz | aby axz
+abz | abx axy byz | aby bxz
+abz | abx axy byz | axy axz byz
+abz | abx axy byz | axy bxz byz
+abz | abx axy byz | axz ayz bxy
+abz | abx axy byz | ayz bxy bxz
+abz | abx axz ayz | aby axz
+abz | abx axz ayz | axy axz byz
+abz | abx axz ayz | axz ayz bxy
+abz | abx axz byz | aby bxz
+abz | abx axz byz | axy ayz bxz
+abz | abx axz byz | axy bxz byz
+abz | abx axz byz | ayz bxy bxz
+abz | abx ayz | aby axy axz
+abz | abx ayz | aby axz axz
+abz | abx ayz | aby axz ayz
+abz | abx ayz | aby axz bxy
+abz | abx ayz | aby axz bxz
+abz | abx ayz | aby axz byz
+abz | abx ayz | axy axy axz byz
+abz | abx ayz | axy axz axz byz
+abz | abx ayz | axy axz ayz bxy
+abz | abx ayz | axy axz ayz byz
+abz | abx ayz | axy axz bxy byz
+abz | abx ayz | axy axz bxz byz
+abz | abx ayz | axy axz byz byz
+abz | abx ayz | axz axz ayz bxy
+abz | abx ayz | axz ayz ayz bxy
+abz | abx ayz | axz ayz bxy bxy
+abz | abx ayz | axz ayz bxy bxz
+abz | abx ayz | axz ayz bxy byz
+abz | abx ayz ayz | aby axz
+abz | abx ayz ayz | axy axz byz
+abz | abx ayz ayz | axz ayz bxy
+abz | abx ayz byz | aby axz
+abz | abx ayz byz | axy axz byz
+abz | abx ayz byz | axy bxz byz
+abz | aby abz | axy bxz byz
+abz | aby axy axz | aby bxz
+abz | aby axy axz | axy ayz bxz
+abz | aby axy axz | axy bxz byz
+abz | aby axy axz | axz ayz bxy
+abz | aby axy axz | ayz bxy bxz
+abz | aby axy bxz | aby axz
+abz | aby axy bxz | aby bxz
+abz | aby axy bxz | abz bxy
+abz | aby axy bxz | axy axz byz
+abz | aby axy bxz | axy bxz byz
+abz | aby axy bxz | axz ayz bxy
+abz | aby axy bxz | axz bxy byz
+abz | aby axy bxz | ayz bxy bxz
+abz | aby axy bxz | bxy bxz byz
+abz | aby axz | aby axz bxz
+abz | aby axz | aby ayz bxz
+abz | aby axz | aby bxz bxz
+abz | aby axz | aby bxz byz
+abz | aby axz | abz axy bxy
+abz | aby axz | abz axy bxz
+abz | aby axz | abz ayz bxy
+abz | aby axz | axy axy ayz bxz
+abz | aby axz | axy axy bxz byz
+abz | aby axz | axy axz ayz bxy
+abz | aby axz | axy axz ayz bxz
+abz | aby axz | axy axz bxy byz
+abz | aby axz | axy axz bxz byz
+abz | aby axz | axy ayz ayz bxz
+abz | aby axz | axy ayz bxy bxz
+abz | aby axz | axy ayz bxz bxz
+abz | aby axz | axy ayz bxz byz
+abz | aby axz | axy bxy bxz byz
+abz | aby axz | axy bxz bxz byz
+abz | aby axz | axy bxz byz byz
+abz | aby axz | axz axz ayz bxy
+abz | aby axz | axz ayz ayz bxy
+abz | aby axz | axz ayz bxy bxy
+abz | aby axz | axz ayz bxy bxz
+abz | aby axz | axz ayz bxy byz
+abz | aby axz | ayz ayz bxy bxz
+abz | aby axz | ayz bxy bxy bxz
+abz | aby axz | ayz bxy bxz bxz
+abz | aby axz | ayz bxy bxz byz
+abz | aby axz axz | axy ayz bxz
+abz | aby axz axz | axy bxz byz
+abz | aby axz axz | axz ayz bxy
+abz | aby axz axz | ayz bxy bxz
+abz | aby axz ayz | axy ayz bxz
+abz | aby axz ayz | axy bxz byz
+abz | aby axz ayz | axz ayz bxy
+abz | aby axz ayz | ayz bxy bxz
+abz | aby axz bxz | abz axy
+abz | aby axz bxz | axy axz ayz
+abz | aby axz bxz | axy axz byz
+abz | aby axz bxz | axy ayz bxz
+abz | aby axz bxz | axy bxz byz
+abz | aby axz byz | axy ayz bxz
+abz | aby axz byz | axy bxz byz
+abz | aby axz byz | axz ayz bxy
+abz | aby axz byz | ayz bxy bxz
+abz | abz axy | axy axz ayz bxy
+abz | abz axy | axy axz bxy byz
+abz | abz axy | axy axz bxz byz
+abz | abz axy | axz axz ayz bxy
+abz | abz axy | axz ayz ayz bxy
+abz | abz axy | axz ayz bxy bxy
+abz | abz axy | axz ayz bxy bxz
+abz | abz axy | axz ayz bxy byz
+abz | abz axy axy | axz ayz bxy
+abz | abz axy axz | axz ayz bxy
+abz | abz axy ayz | axz ayz bxy
+abz | abz axy bxy | axy axz byz
+abz | abz axy bxy | axy bxz byz
+abz | abz axy bxz | axy axz byz
+abz | abz axy bxz | axz ayz bxy
+abz | abz axy bxz | axz bxy byz
+abz | abz axy byz | axy bxz byz
+abz | abz axy byz | axz ayz bxy
+abz | abz axy byz | ayz bxy bxz
+abz | axy axy axz ayz | axz ayz bxy
+abz | axy axy axz byz | axy ayz bxz
+abz | axy axy axz byz | axy bxz byz
+abz | axy axy axz byz | axz ayz bxy
+abz | axy axy axz byz | ayz bxy bxz
+abz | axy axy ayz bxz | axy axz byz
+abz | axy axy ayz bxz | axz ayz bxy
+abz | axy axy ayz bxz | axz bxy byz
+abz | axy axy bxz byz | axy axz byz
+abz | axy axy bxz byz | axy bxz byz
+abz | axy axy bxz byz | axz ayz bxy
+abz | axy axy bxz byz | axz bxy byz
+abz | axy axy bxz byz | ayz bxy bxz
+abz | axy axy bxz byz | bxy bxz byz
+abz | axy axz axz ayz | axz ayz bxy
+abz | axy axz axz byz | axy ayz bxz
+abz | axy axz axz byz | axy bxz byz
+abz | axy axz axz byz | axz ayz bxy
+abz | axy axz axz byz | ayz bxy bxz
+abz | axy axz ayz | axy axz ayz bxy
+abz | axy axz ayz | axy axz bxy byz
+abz | axy axz ayz | axy axz bxz byz
+abz | axy axz ayz | axz axz ayz bxy
+abz | axy axz ayz | axz ayz ayz bxy
+abz | axy axz ayz | axz ayz bxy bxz
+abz | axy axz ayz | axz ayz bxy byz
+abz | axy axz ayz ayz | axz ayz bxy
+abz | axy axz ayz bxy | axy axz byz
+abz | axy axz ayz bxy | axy ayz bxz
+abz | axy axz ayz bxy | axy bxz byz
+abz | axy axz ayz bxy | axz ayz bxy
+abz | axy axz ayz bxy | ayz bxy bxz
+abz | axy axz ayz bxz | axy axz byz
+abz | axy axz ayz bxz | axz ayz bxy
+abz | axy axz ayz bxz | axz bxy byz
+abz | axy axz ayz byz | axy ayz bxz
+abz | axy axz ayz byz | axy bxz byz
+abz | axy axz ayz byz | axz ayz bxy
+abz | axy axz ayz byz | ayz bxy bxz
+abz | axy axz bxy byz | axy axz byz
+abz | axy axz bxy byz | axy ayz bxz
+abz | axy axz bxy byz | axy bxz byz
+abz | axy axz bxy byz | axz ayz bxy
+abz | axy axz bxy byz | ayz bxy bxz
+abz | axy axz bxz byz | axy axz byz
+abz | axy axz bxz byz | axy ayz bxz
+abz | axy axz bxz byz | axy bxz byz
+abz | axy axz bxz byz | axz ayz bxy
+abz | axy axz bxz byz | axz bxy byz
+abz | axy axz bxz byz | ayz bxy bxz
+abz | axy axz byz | axy ayz ayz bxz
+abz | axy axz byz | axy ayz bxz bxz
+abz | axy axz byz | axy ayz bxz byz
+abz | axy axz byz | axy bxz bxz byz
+abz | axy axz byz | axy bxz byz byz
+abz | axy axz byz | axz axz ayz bxy
+abz | axy axz byz | axz ayz ayz bxy
+abz | axy axz byz | axz ayz bxy byz
+abz | axy axz byz | ayz ayz bxy bxz
+abz | axy axz byz byz | axy ayz bxz
+abz | axy axz byz byz | axy bxz byz
+abz | axy axz byz byz | axz ayz bxy
+abz | axy ayz ayz bxz | axz ayz bxy
+abz | axy ayz ayz bxz | axz bxy byz
+abz | axy ayz bxz | axz axz ayz bxy
+abz | axy ayz bxz | axz axz bxy byz
+abz | axy ayz bxz | axz ayz ayz bxy
+abz | axy ayz bxz | axz ayz bxy byz
+abz | axy ayz bxz bxz | axz ayz bxy
+abz | axy ayz bxz byz | axy bxz byz
+abz | axy ayz bxz byz | axz ayz bxy
+abz | axy bxz bxz byz | axy bxz byz
+abz | axy bxz bxz byz | axz ayz bxy
+abz | axy bxz byz | axy bxz byz byz
+abz | axy bxz byz | axz ayz ayz bxy
+abz axy | abx ayz | aby axz
+abz axy | abx ayz | axy axz byz
+abz axy | abx ayz | axz ayz bxy
+abz axy | abx ayz | axz bxy byz
+abz axy | abx byz | aby axz
+abz axy | abx byz | aby bxz
+abz axy | abx byz | axy axz byz
+abz axy | abx byz | axy bxz byz
+abz axy | abx byz | axz ayz bxy
+abz axy | abx byz | ayz bxy bxz
+abz axy | aby axz | aby bxz
+abz axy | aby axz | abz bxy
+abz axy | aby axz | axy ayz bxz
+abz axy | aby axz | axy bxz byz
+abz axy | aby axz | axz ayz bxy
+abz axy | aby axz | axz bxy byz
+abz axy | aby axz | ayz bxy bxz
+abz axy | aby axz | bxy bxz byz
+abz axy | aby bxz | axy axz byz
+abz axy | aby bxz | axy bxz byz
+abz axy | aby bxz | axz ayz bxy
+abz axy | aby bxz | axz bxy byz
+abz axy | abz axy | axz ayz bxy
+abz axy | abz axy | axz bxy byz
+abz axy | abz bxy | axy axz byz
+abz axy | abz bxy | axy bxz byz
+abz axy | abz bxy | axz ayz bxy
+abz axy | axy axz ayz | axz ayz bxy
+abz axy | axy axz ayz | axz bxy byz
+abz axy | axy axz byz | axy ayz bxz
+abz axy | axy axz byz | axy bxz byz
+abz axy | axy axz byz | axz ayz bxy
+abz axy | axy axz byz | axz bxy byz
+abz axy | axy axz byz | ayz bxy bxz
+abz axy | axy axz byz | bxy bxz byz
+abz axy | axy ayz bxz | axz ayz bxy
+abz axy | axy ayz bxz | axz bxy byz
+abz axy | axy bxz byz | axy bxz byz
+abz axy | axy bxz byz | axz ayz bxy
+abz axy | axy bxz byz | axz bxy byz
+abz axy | axy bxz byz | ayz bxy bxz
+abz axy | axy bxz byz | bxy bxz byz
+abz axy | axz ayz bxy | axz ayz bxy
+abz axy | axz ayz bxy | axz bxy byz
+abz axy | axz ayz bxy | ayz bxy bxz
+abz axy | axz ayz bxy | bxy bxz byz
+abz axy | axz bxy byz | ayz bxy bxz
+abz axz | abx ayz | aby axz
+abz axz | abx ayz | axy axz byz
+abz axz | abx ayz | axz ayz bxy
+abz axz | abx byz | aby bxz
+abz axz | abx byz | axy bxz byz
+abz axz | abx byz | ayz bxy bxz
+abz axz | aby axz | aby bxz
+abz axz | aby axz | axy ayz bxz
+abz axz | aby axz | axy bxz byz
+abz axz | aby axz | axz ayz bxy
+abz axz | aby axz | ayz bxy bxz
+abz axz | aby bxz | axy axz byz
+abz axz | aby bxz | axy bxz byz
+abz axz | aby bxz | axz ayz bxy
+abz axz | aby bxz | axz bxy byz
+abz axz | abz axy | axz ayz bxy
+abz axz | abz bxy | axy bxz byz
+abz axz | axy axz ayz | axz ayz bxy
+abz axz | axy axz byz | axy ayz bxz
+abz axz | axy axz byz | axy bxz byz
+abz axz | axy axz byz | axz ayz bxy
+abz axz | axy axz byz | ayz bxy bxz
+abz axz | axy ayz bxz | axz ayz bxy
+abz axz | axy ayz bxz | axz bxy byz
+abz axz | axy bxz byz | axy bxz byz
+abz axz | axy bxz byz | axz ayz bxy
+abz axz | axy bxz byz | axz bxy byz
+abz axz | axy bxz byz | ayz bxy bxz
+abz axz | axy bxz byz | bxy bxz byz
+abz axz | axz ayz bxy | axz ayz bxy
+abz axz | axz ayz bxy | ayz bxy bxz
+abz axz | axz bxy byz | ayz bxy bxz
+abz ayz | abx ayz | aby axz
+abz ayz | abx ayz | axy axz byz
+abz ayz | abx ayz | axz ayz bxy
+abz ayz | abx ayz | axz bxy byz
+abz ayz | abx byz | aby axz
+abz ayz | abx byz | aby bxz
+abz ayz | abx byz | axy axz byz
+abz ayz | abx byz | axy bxz byz
+abz ayz | abx byz | axz ayz bxy
+abz ayz | abx byz | ayz bxy bxz
+abz ayz | aby axz | aby bxz
+abz ayz | aby axz | abz bxy
+abz ayz | aby axz | axy ayz bxz
+abz ayz | aby axz | axy bxz byz
+abz ayz | aby axz | axz ayz bxy
+abz ayz | aby axz | axz bxy byz
+abz ayz | aby axz | ayz bxy bxz
+abz ayz | aby axz | bxy bxz byz
+abz ayz | aby bxz | axy axz byz
+abz ayz | aby bxz | axy bxz byz
+abz ayz | aby bxz | axz ayz bxy
+abz ayz | aby bxz | axz bxy byz
+abz ayz | abz axy | axz ayz bxy
+abz ayz | abz axy | axz bxy byz
+abz ayz | abz bxy | axy axz byz
+abz ayz | abz bxy | axy bxz byz
+abz ayz | abz bxy | axz ayz bxy
+abz ayz | axy axz ayz | axz ayz bxy
+abz ayz | axy axz ayz | axz bxy byz
+abz ayz | axy axz byz | axy ayz bxz
+abz ayz | axy axz byz | axy bxz byz
+abz ayz | axy axz byz | axz ayz bxy
+abz ayz | axy axz byz | axz bxy byz
+abz ayz | axy axz byz | ayz bxy bxz
+abz ayz | axy axz byz | bxy bxz byz
+abz ayz | axy ayz bxz | axz ayz bxy
+abz ayz | axy ayz bxz | axz bxy byz
+abz ayz | axy bxz byz | axy bxz byz
+abz ayz | axy bxz byz | axz ayz bxy
+abz ayz | axy bxz byz | axz bxy byz
+abz ayz | axy bxz byz | ayz bxy bxz
+abz ayz | axy bxz byz | bxy bxz byz
+abz ayz | axz ayz bxy | axz ayz bxy
+abz ayz | axz ayz bxy | axz bxy byz
+abz ayz | axz ayz bxy | ayz bxy bxz
+abz ayz | axz ayz bxy | bxy bxz byz
+abz ayz | axz bxy byz | ayz bxy bxz
+axy axz ayz | abx ayz | axy axz byz
+axy axz ayz | abx byz | aby bxz
+axy axz ayz | abx byz | axy axz byz
+axy axz ayz | abx byz | axy bxz byz
+axy axz ayz | abx byz | ayz bxy bxz
+axy axz ayz | aby axz | axy ayz bxz
+axy axz ayz | aby axz | axy bxz byz
+axy axz ayz | aby bxz | axy axz byz
+axy axz ayz | aby bxz | axy bxz byz
+axy axz ayz | aby bxz | axz bxy byz
+axy axz ayz | abz axy | axz ayz bxy
+axy axz ayz | abz axy | axz bxy byz
+axy axz ayz | abz bxy | axy axz byz
+axy axz ayz | abz bxy | axy bxz byz
+axy axz byz | abx ayz | abx ayz
+axy axz byz | abx ayz | abx byz
+axy axz byz | abx ayz | aby axz
+axy axz byz | abx ayz | aby bxz
+axy axz byz | abx ayz | abz axy
+axy axz byz | abx ayz | abz bxy
+axy axz byz | abx ayz | axy axz ayz
+axy axz byz | abx ayz | axy axz byz
+axy axz byz | abx ayz | axy ayz bxz
+axy axz byz | abx ayz | axy bxz byz
+axy axz byz | abx ayz | axz ayz bxy
+axy axz byz | abx ayz | axz bxy byz
+axy axz byz | abx ayz | ayz bxy bxz
+axy axz byz | abx ayz | bxy bxz byz
+axy axz byz | abx byz | aby axz
+axy axz byz | abx byz | aby bxz
+axy axz byz | abx byz | abz axy
+axy axz byz | abx byz | axy axz ayz
+axy axz byz | abx byz | axy axz byz
+axy axz byz | abx byz | axy ayz bxz
+axy axz byz | abx byz | axy bxz byz
+axy axz byz | abx byz | axz ayz bxy
+axy axz byz | abx byz | ayz bxy bxz
+axy axz byz | aby axz | aby bxz
+axy axz byz | aby axz | abz bxy
+axy axz byz | aby axz | axy ayz bxz
+axy axz byz | aby axz | axy bxz byz
+axy axz byz | aby axz | axz ayz bxy
+axy axz byz | aby axz | axz bxy byz
+axy axz byz | aby axz | ayz bxy bxz
+axy axz byz | aby axz | bxy bxz byz
+axy axz byz | aby bxz | aby bxz
+axy axz byz | aby bxz | abz axy
+axy axz byz | aby bxz | abz bxy
+axy axz byz | aby bxz | axy axz ayz
+axy axz byz | aby bxz | axy axz byz
+axy axz byz | aby bxz | axy ayz bxz
+axy axz byz | aby bxz | axy bxz byz
+axy axz byz | aby bxz | axz ayz bxy
+axy axz byz | aby bxz | axz bxy byz
+axy axz byz | aby bxz | ayz bxy bxz
+axy axz byz | aby bxz | bxy bxz byz
+axy axz byz | abz axy | abz bxy
+axy axz byz | abz axy | axy ayz bxz
+axy axz byz | abz axy | axy bxz byz
+axy axz byz | abz axy | axz ayz bxy
+axy axz byz | abz axy | axz bxy byz
+axy axz byz | abz axy | ayz bxy bxz
+axy axz byz | abz axy | bxy bxz byz
+axy axz byz | abz bxy | axy axz ayz
+axy axz byz | abz bxy | axy axz byz
+axy axz byz | abz bxy | axy ayz bxz
+axy axz byz | abz bxy | axy bxz byz
+axy axz byz | abz bxy | axz ayz bxy
+axy axz byz | abz bxy | ayz bxy bxz
+axy ayz bxz | abx ayz | aby axz
+axy ayz bxz | abx ayz | axy axz byz
+axy ayz bxz | abx ayz | axz ayz bxy
+axy ayz bxz | abx ayz | axz bxy byz
+axy ayz bxz | abx byz | abx byz
+axy ayz bxz | abx byz | aby axz
+axy ayz bxz | abx byz | aby bxz
+axy ayz bxz | abx byz | abz bxy
+axy ayz bxz | abx byz | axy axz byz
+axy ayz bxz | abx byz | axy bxz byz
+axy ayz bxz | abx byz | axz ayz bxy
+axy ayz bxz | abx byz | axz bxy byz
+axy ayz bxz | abx byz | ayz bxy bxz
+axy ayz bxz | abx byz | bxy bxz byz
+axy ayz bxz | aby axz | aby axz
+axy ayz bxz | aby axz | aby bxz
+axy ayz bxz | aby axz | abz axy
+axy ayz bxz | aby axz | abz bxy
+axy ayz bxz | aby axz | axy axz ayz
+axy ayz bxz | aby axz | axy axz byz
+axy ayz bxz | aby axz | axy ayz bxz
+axy ayz bxz | aby axz | axy bxz byz
+axy ayz bxz | aby axz | axz ayz bxy
+axy ayz bxz | aby axz | axz bxy byz
+axy ayz bxz | aby axz | ayz bxy bxz
+axy ayz bxz | aby axz | bxy bxz byz
+axy ayz bxz | aby bxz | axy axz byz
+axy ayz bxz | aby bxz | axy bxz byz
+axy ayz bxz | aby bxz | axz ayz bxy
+axy ayz bxz | aby bxz | axz bxy byz
+axy ayz bxz | abz axy | axy axz byz
+axy ayz bxz | abz axy | axz ayz bxy
+axy ayz bxz | abz axy | axz bxy byz
+axy ayz bxz | abz bxy | axy axz byz
+axy ayz bxz | abz bxy | axy bxz byz
+axy ayz bxz | abz bxy | axz ayz bxy
+axy ayz bxz | abz bxy | axz bxy byz
+axy bxz byz | abx ayz | aby axz
+axy bxz byz | abx ayz | abz bxy
+axy bxz byz | abx ayz | axy axz byz
+axy bxz byz | abx ayz | axz ayz bxy
+axy bxz byz | abx ayz | axz bxy byz
+axy bxz byz | abx ayz | ayz bxy bxz
+axy bxz byz | abx byz | abz bxy
+axy bxz byz | abx byz | axz ayz bxy
+axy bxz byz | abx byz | axz bxy byz
+axy bxz byz | abx byz | ayz bxy bxz
+axy bxz byz | aby axz | abz bxy
+axy bxz byz | aby axz | axy ayz bxz
+axy bxz byz | aby axz | axz ayz bxy
+axy bxz byz | aby axz | axz bxy byz
+axy bxz byz | aby axz | ayz bxy bxz
+axy bxz byz | aby bxz | abz bxy
+axy bxz byz | aby bxz | axz ayz bxy
+axy bxz byz | aby bxz | axz bxy byz
+axy bxz byz | aby bxz | ayz bxy bxz
+axy bxz byz | abz axy | abz bxy
+axy bxz byz | abz axy | axz ayz bxy
+axy bxz byz | abz axy | axz bxy byz
+axy bxz byz | abz axy | ayz bxy bxz
+axy bxz byz | abz bxy | abz bxy
+axy bxz byz | abz bxy | axy axz ayz
+axy bxz byz | abz bxy | axy axz byz
+axy bxz byz | abz bxy | axy ayz bxz
+axy bxz byz | abz bxy | axy bxz byz
+axy bxz byz | abz bxy | axz ayz bxy
+axy bxz byz | abz bxy | axz bxy byz
+axy bxz byz | abz bxy | ayz bxy bxz
+axy bxz byz | abz bxy | bxy bxz byz
+axz axz ayz | abx ayz | axy axz byz
+axz axz ayz | abx byz | aby bxz
+axz axz ayz | abx byz | axy axz byz
+axz axz ayz | abx byz | axy bxz byz
+axz axz ayz | abx byz | ayz bxy bxz
+axz axz ayz | aby axz | axy ayz bxz
+axz axz ayz | aby axz | axy bxz byz
+axz axz ayz | aby bxz | axy axz byz
+axz axz ayz | aby bxz | axy bxz byz
+axz axz ayz | aby bxz | axz bxy byz
+axz axz ayz | abz axy | axz ayz bxy
+axz axz ayz | abz axy | axz bxy byz
+axz axz ayz | abz bxy | axy axz byz
+axz axz ayz | abz bxy | axy bxz byz
+axz axz byz | abx ayz | abx ayz
+axz axz byz | abx ayz | aby axz
+axz axz byz | abx ayz | aby bxz
+axz axz byz | abx ayz | abz axy
+axz axz byz | abx ayz | axy axz ayz
+axz axz byz | abx ayz | axy axz byz
+axz axz byz | abx ayz | axy ayz bxz
+axz axz byz | abx ayz | axy bxz byz
+axz axz byz | abx ayz | axz ayz bxy
+axz axz byz | abx ayz | ayz bxy bxz
+axz axz byz | abx byz | aby bxz
+axz axz byz | abx byz | axy ayz bxz
+axz axz byz | abx byz | axy bxz byz
+axz axz byz | abx byz | ayz bxy bxz
+axz axz byz | aby axz | aby bxz
+axz axz byz | aby axz | axy ayz bxz
+axz axz byz | aby axz | axy bxz byz
+axz axz byz | aby axz | axz ayz bxy
+axz axz byz | aby axz | ayz bxy bxz
+axz axz byz | aby bxz | aby bxz
+axz axz byz | aby bxz | abz axy
+axz axz byz | aby bxz | abz bxy
+axz axz byz | aby bxz | axy axz ayz
+axz axz byz | aby bxz | axy axz byz
+axz axz byz | aby bxz | axy ayz bxz
+axz axz byz | aby bxz | axy bxz byz
+axz axz byz | aby bxz | axz ayz bxy
+axz axz byz | aby bxz | axz bxy byz
+axz axz byz | aby bxz | ayz bxy bxz
+axz axz byz | aby bxz | bxy bxz byz
+axz axz byz | abz axy | axy ayz bxz
+axz axz byz | abz axy | axy bxz byz
+axz axz byz | abz axy | axz ayz bxy
+axz axz byz | abz axy | ayz bxy bxz
+axz axz byz | abz bxy | axy ayz bxz
+axz axz byz | abz bxy | axy bxz byz
+axz axz byz | abz bxy | ayz bxy bxz
+axz ayz | abx aby | axy axz byz
+axz ayz | abx aby | axy bxz byz
+axz ayz | abx abz | axy axz byz
+axz ayz | abx axy ayz | axy axz byz
+axz ayz | abx axy byz | abx byz
+axz ayz | abx axy byz | aby axz
+axz ayz | abx axy byz | aby bxz
+axz ayz | abx axy byz | abz bxy
+axz ayz | abx axy byz | axy axz byz
+axz ayz | abx axy byz | axy bxz byz
+axz ayz | abx axy byz | axz ayz bxy
+axz ayz | abx axy byz | axz bxy byz
+axz ayz | abx axy byz | ayz bxy bxz
+axz ayz | abx axy byz | bxy bxz byz
+axz ayz | abx axz ayz | axy axz byz
+axz ayz | abx axz byz | aby bxz
+axz ayz | abx axz byz | abz axy
+axz ayz | abx axz byz | axy axz byz
+axz ayz | abx axz byz | axy ayz bxz
+axz ayz | abx axz byz | axy bxz byz
+axz ayz | abx axz byz | ayz bxy bxz
+axz ayz | abx ayz | axy axy axz byz
+axz ayz | abx ayz | axy axz axz byz
+axz ayz | abx ayz | axy axz ayz byz
+axz ayz | abx ayz | axy axz bxy byz
+axz ayz | abx ayz | axy axz bxz byz
+axz ayz | abx ayz | axy axz byz byz
+axz ayz | abx ayz ayz | axy axz byz
+axz ayz | abx ayz bxy | axy axz byz
+axz ayz | abx ayz bxy | axy bxz byz
+axz ayz | abx ayz bxz | axy axz byz
+axz ayz | abx ayz bxz | axz bxy byz
+axz ayz | abx ayz byz | abx byz
+axz ayz | abx ayz byz | aby bxz
+axz ayz | abx ayz byz | abz bxy
+axz ayz | abx ayz byz | axy axz byz
+axz ayz | abx ayz byz | axy bxz byz
+axz ayz | abx ayz byz | axz bxy byz
+axz ayz | abx ayz byz | ayz bxy bxz
+axz ayz | abx ayz byz | bxy bxz byz
+axz ayz | abx bxy byz | aby bxz
+axz ayz | abx bxy byz | axy axz byz
+axz ayz | abx bxy byz | axy bxz byz
+axz ayz | abx bxy byz | ayz bxy bxz
+axz ayz | abx bxz byz | aby bxz
+axz ayz | abx bxz byz | axy axz byz
+axz ayz | abx bxz byz | axy bxz byz
+axz ayz | abx bxz byz | ayz bxy bxz
+axz ayz | abx byz | aby abz
+axz ayz | abx byz | aby axy bxz
+axz ayz | abx byz | aby axz bxz
+axz ayz | abx byz | aby axz byz
+axz ayz | abx byz | aby ayz bxz
+axz ayz | abx byz | aby bxy bxz
+axz ayz | abx byz | aby bxz bxz
+axz ayz | abx byz | aby bxz byz
+axz ayz | abx byz | abz axy bxy
+axz ayz | abx byz | abz axy byz
+axz ayz | abx byz | abz ayz bxy
+axz ayz | abx byz | axy axy axz byz
+axz ayz | abx byz | axy axy bxz byz
+axz ayz | abx byz | axy axz axz byz
+axz ayz | abx byz | axy axz ayz byz
+axz ayz | abx byz | axy axz bxy byz
+axz ayz | abx byz | axy axz bxz byz
+axz ayz | abx byz | axy axz byz byz
+axz ayz | abx byz | axy ayz bxy bxz
+axz ayz | abx byz | axy ayz bxz byz
+axz ayz | abx byz | axy bxy bxz byz
+axz ayz | abx byz | axy bxz bxz byz
+axz ayz | abx byz | axy bxz byz byz
+axz ayz | abx byz | axz ayz bxy bxz
+axz ayz | abx byz | axz ayz bxy byz
+axz ayz | abx byz | ayz ayz bxy bxz
+axz ayz | abx byz | ayz bxy bxy bxz
+axz ayz | abx byz | ayz bxy bxz bxz
+axz ayz | abx byz | ayz bxy bxz byz
+axz ayz | abx byz byz | aby bxz
+axz ayz | abx byz byz | axy axz byz
+axz ayz | abx byz byz | axy bxz byz
+axz ayz | abx byz byz | ayz bxy bxz
+axz ayz | aby abz | axy bxz byz
+axz ayz | aby abz | axz bxy byz
+axz ayz | aby axy axz | axy ayz bxz
+axz ayz | aby axy axz | axy bxz byz
+axz ayz | aby axy bxz | aby axz
+axz ayz | aby axy bxz | aby bxz
+axz ayz | aby axy bxz | abz bxy
+axz ayz | aby axy bxz | axy axz byz
+axz ayz | aby axy bxz | axy bxz byz
+axz ayz | aby axy bxz | axz ayz bxy
+axz ayz | aby axy bxz | axz bxy byz
+axz ayz | aby axy bxz | ayz bxy bxz
+axz ayz | aby axy bxz | bxy bxz byz
+axz ayz | aby axz | abz axy bxy
+axz ayz | aby axz | abz axy bxz
+axz ayz | aby axz | axy axy ayz bxz
+axz ayz | aby axz | axy axy bxz byz
+axz ayz | aby axz | axy axz ayz bxz
+axz ayz | aby axz | axy axz bxy byz
+axz ayz | aby axz | axy axz bxz byz
+axz ayz | aby axz | axy ayz ayz bxz
+axz ayz | aby axz | axy ayz bxy bxz
+axz ayz | aby axz | axy ayz bxz bxz
+axz ayz | aby axz | axy ayz bxz byz
+axz ayz | aby axz | axy bxy bxz byz
+axz ayz | aby axz | axy bxz bxz byz
+axz ayz | aby axz | axy bxz byz byz
+axz ayz | aby axz axz | axy ayz bxz
+axz ayz | aby axz axz | axy bxz byz
+axz ayz | aby axz ayz | axy ayz bxz
+axz ayz | aby axz ayz | axy bxz byz
+axz ayz | aby axz bxy | abz axy
+axz ayz | aby axz bxy | axy axz byz
+axz ayz | aby axz bxy | axy ayz bxz
+axz ayz | aby axz bxy | axy bxz byz
+axz ayz | aby axz bxz | aby bxz
+axz ayz | aby axz bxz | abz axy
+axz ayz | aby axz bxz | abz bxy
+axz ayz | aby axz bxz | axy axz byz
+axz ayz | aby axz bxz | axy ayz bxz
+axz ayz | aby axz bxz | axy bxz byz
+axz ayz | aby axz bxz | axz bxy byz
+axz ayz | aby axz bxz | ayz bxy bxz
+axz ayz | aby axz bxz | bxy bxz byz
+axz ayz | aby axz byz | aby bxz
+axz ayz | aby axz byz | abz bxy
+axz ayz | aby axz byz | axy ayz bxz
+axz ayz | aby axz byz | axy bxz byz
+axz ayz | aby axz byz | axz bxy byz
+axz ayz | aby axz byz | ayz bxy bxz
+axz ayz | aby axz byz | bxy bxz byz
+axz ayz | aby ayz bxz | axy axz byz
+axz ayz | aby ayz bxz | axy bxz byz
+axz ayz | aby ayz bxz | axz bxy byz
+axz ayz | aby bxy bxz | axy axz byz
+axz ayz | aby bxy bxz | axy bxz byz
+axz ayz | aby bxy bxz | axz bxy byz
+axz ayz | aby bxz | abz axy bxy
+axz ayz | aby bxz | abz axy byz
+axz ayz | aby bxz | abz axz bxy
+axz ayz | aby bxz | axy axy axz byz
+axz ayz | aby bxz | axy axy bxz byz
+axz ayz | aby bxz | axy axz axz byz
+axz ayz | aby bxz | axy axz ayz byz
+axz ayz | aby bxz | axy axz bxy byz
+axz ayz | aby bxz | axy axz bxz byz
+axz ayz | aby bxz | axy axz byz byz
+axz ayz | aby bxz | axy ayz bxy bxz
+axz ayz | aby bxz | axy ayz bxz byz
+axz ayz | aby bxz | axy bxy bxz byz
+axz ayz | aby bxz | axy bxz bxz byz
+axz ayz | aby bxz | axy bxz byz byz
+axz ayz | aby bxz | axz axz bxy byz
+axz ayz | aby bxz | axz ayz bxy bxz
+axz ayz | aby bxz | axz ayz bxy byz
+axz ayz | aby bxz | axz bxy bxy byz
+axz ayz | aby bxz | axz bxy bxz byz
+axz ayz | aby bxz | axz bxy byz byz
+axz ayz | aby bxz bxz | axy axz byz
+axz ayz | aby bxz bxz | axy bxz byz
+axz ayz | aby bxz bxz | axz bxy byz
+axz ayz | aby bxz byz | axy axz byz
+axz ayz | aby bxz byz | axy bxz byz
+axz ayz | aby bxz byz | axz bxy byz
+axz ayz | abz axy | abz axz bxy
+axz ayz | abz axy | axy axz ayz bxy
+axz ayz | abz axy | axy axz bxy byz
+axz ayz | abz axy | axy axz bxz byz
+axz ayz | abz axy | axz axz ayz bxy
+axz ayz | abz axy | axz axz bxy byz
+axz ayz | abz axy | axz ayz ayz bxy
+axz ayz | abz axy | axz ayz bxy bxy
+axz ayz | abz axy | axz ayz bxy bxz
+axz ayz | abz axy | axz ayz bxy byz
+axz ayz | abz axy | axz bxy bxy byz
+axz ayz | abz axy | axz bxy bxz byz
+axz ayz | abz axy | axz bxy byz byz
+axz ayz | abz axy axy | axz ayz bxy
+axz ayz | abz axy axy | axz bxy byz
+axz ayz | abz axy axz | axz ayz bxy
+axz ayz | abz axy axz | axz bxy byz
+axz ayz | abz axy ayz | axz ayz bxy
+axz ayz | abz axy ayz | axz bxy byz
+axz ayz | abz axy bxy | abz bxy
+axz ayz | abz axy bxy | axy axz byz
+axz ayz | abz axy bxy | axy bxz byz
+axz ayz | abz axy bxy | axz ayz bxy
+axz ayz | abz axy bxy | axz bxy byz
+axz ayz | abz axy bxy | ayz bxy bxz
+axz ayz | abz axy bxy | bxy bxz byz
+axz ayz | abz axy bxz | axy axz byz
+axz ayz | abz axy bxz | axz ayz bxy
+axz ayz | abz axy bxz | axz bxy byz
+axz ayz | abz axy byz | abz bxy
+axz ayz | abz axy byz | axy bxz byz
+axz ayz | abz axy byz | axz ayz bxy
+axz ayz | abz axy byz | axz bxy byz
+axz ayz | abz axy byz | ayz bxy bxz
+axz ayz | abz axy byz | bxy bxz byz
+axz ayz | abz axz bxy | axy axz byz
+axz ayz | abz axz bxy | axy ayz bxz
+axz ayz | abz axz bxy | axy bxz byz
+axz ayz | abz axz bxy | ayz bxy bxz
+axz ayz | abz ayz bxy | axy axz byz
+axz ayz | abz ayz bxy | axy bxz byz
+axz ayz | abz ayz bxy | axz bxy byz
+axz ayz | abz bxy | axy axy axz byz
+axz ayz | abz bxy | axy axy bxz byz
+axz ayz | abz bxy | axy axz axz byz
+axz ayz | abz bxy | axy axz ayz byz
+axz ayz | abz bxy | axy axz bxy byz
+axz ayz | abz bxy | axy axz bxz byz
+axz ayz | abz bxy | axy axz byz byz
+axz ayz | abz bxy | axy ayz bxy bxz
+axz ayz | abz bxy | axy ayz bxz byz
+axz ayz | abz bxy | axy bxy bxz byz
+axz ayz | abz bxy | axy bxz bxz byz
+axz ayz | abz bxy | axy bxz byz byz
+axz ayz | abz bxy | axz ayz bxy bxz
+axz ayz | abz bxy | axz ayz bxy byz
+axz ayz | abz bxy bxy | axy axz byz
+axz ayz | abz bxy bxy | axy bxz byz
+axz ayz | abz bxy bxz | axy axz byz
+axz ayz | abz bxy bxz | axy bxz byz
+axz ayz | abz bxy byz | axy axz byz
+axz ayz | abz bxy byz | axy bxz byz
+axz ayz ayz | abx ayz | axy axz byz
+axz ayz ayz | abx byz | aby bxz
+axz ayz ayz | abx byz | axy axz byz
+axz ayz ayz | abx byz | axy bxz byz
+axz ayz ayz | abx byz | ayz bxy bxz
+axz ayz ayz | aby axz | axy ayz bxz
+axz ayz ayz | aby axz | axy bxz byz
+axz ayz ayz | aby bxz | axy axz byz
+axz ayz ayz | aby bxz | axy bxz byz
+axz ayz ayz | aby bxz | axz bxy byz
+axz ayz ayz | abz axy | axz ayz bxy
+axz ayz ayz | abz axy | axz bxy byz
+axz ayz ayz | abz bxy | axy axz byz
+axz ayz ayz | abz bxy | axy bxz byz
+axz ayz bxz | abx ayz | aby axz
+axz ayz bxz | abx ayz | axy axz byz
+axz ayz bxz | abx ayz | axz ayz bxy
+axz ayz bxz | abx ayz | axz bxy byz
+axz ayz bxz | abx byz | abx byz
+axz ayz bxz | abx byz | aby axz
+axz ayz bxz | abx byz | aby bxz
+axz ayz bxz | abx byz | abz bxy
+axz ayz bxz | abx byz | axy axz byz
+axz ayz bxz | abx byz | axy bxz byz
+axz ayz bxz | abx byz | axz ayz bxy
+axz ayz bxz | abx byz | axz bxy byz
+axz ayz bxz | abx byz | ayz bxy bxz
+axz ayz bxz | abx byz | bxy bxz byz
+axz ayz bxz | aby axz | aby axz
+axz ayz bxz | aby axz | aby bxz
+axz ayz bxz | aby axz | abz axy
+axz ayz bxz | aby axz | abz bxy
+axz ayz bxz | aby axz | axy axz ayz
+axz ayz bxz | aby axz | axy axz byz
+axz ayz bxz | aby axz | axy ayz bxz
+axz ayz bxz | aby axz | axy bxz byz
+axz ayz bxz | aby axz | axz ayz bxy
+axz ayz bxz | aby axz | axz bxy byz
+axz ayz bxz | aby axz | ayz bxy bxz
+axz ayz bxz | aby axz | bxy bxz byz
+axz ayz bxz | aby bxz | axy axz byz
+axz ayz bxz | aby bxz | axy bxz byz
+axz ayz bxz | aby bxz | axz ayz bxy
+axz ayz bxz | aby bxz | axz bxy byz
+axz ayz bxz | abz axy | axy axz byz
+axz ayz bxz | abz axy | axz ayz bxy
+axz ayz bxz | abz axy | axz bxy byz
+axz ayz bxz | abz bxy | axy axz byz
+axz ayz bxz | abz bxy | axy bxz byz
+axz ayz bxz | abz bxy | axz ayz bxy
+axz ayz bxz | abz bxy | axz bxy byz
+axz ayz byz | abx ayz | abx ayz
+axz ayz byz | abx ayz | abx byz
+axz ayz byz | abx ayz | aby axz
+axz ayz byz | abx ayz | aby bxz
+axz ayz byz | abx ayz | abz axy
+axz ayz byz | abx ayz | abz bxy
+axz ayz byz | abx ayz | axy axz ayz
+axz ayz byz | abx ayz | axy axz byz
+axz ayz byz | abx ayz | axy ayz bxz
+axz ayz byz | abx ayz | axy bxz byz
+axz ayz byz | abx ayz | axz ayz bxy
+axz ayz byz | abx ayz | axz bxy byz
+axz ayz byz | abx ayz | ayz bxy bxz
+axz ayz byz | abx ayz | bxy bxz byz
+axz ayz byz | abx byz | aby axz
+axz ayz byz | abx byz | aby bxz
+axz ayz byz | abx byz | abz axy
+axz ayz byz | abx byz | axy axz ayz
+axz ayz byz | abx byz | axy axz byz
+axz ayz byz | abx byz | axy ayz bxz
+axz ayz byz | abx byz | axy bxz byz
+axz ayz byz | abx byz | axz ayz bxy
+axz ayz byz | abx byz | ayz bxy bxz
+axz ayz byz | aby axz | aby bxz
+axz ayz byz | aby axz | abz bxy
+axz ayz byz | aby axz | axy ayz bxz
+axz ayz byz | aby axz | axy bxz byz
+axz ayz byz | aby axz | axz ayz bxy
+axz ayz byz | aby axz | axz bxy byz
+axz ayz byz | aby axz | ayz bxy bxz
+axz ayz byz | aby axz | bxy bxz byz
+axz ayz byz | aby bxz | aby bxz
+axz ayz byz | aby bxz | abz axy
+axz ayz byz | aby bxz | abz bxy
+axz ayz byz | aby bxz | axy axz ayz
+axz ayz byz | aby bxz | axy axz byz
+axz ayz byz | aby bxz | axy ayz bxz
+axz ayz byz | aby bxz | axy bxz byz
+axz ayz byz | aby bxz | axz ayz bxy
+axz ayz byz | aby bxz | axz bxy byz
+axz ayz byz | aby bxz | ayz bxy bxz
+axz ayz byz | aby bxz | bxy bxz byz
+axz ayz byz | abz axy | abz bxy
+axz ayz byz | abz axy | axy ayz bxz
+axz ayz byz | abz axy | axy bxz byz
+axz ayz byz | abz axy | axz ayz bxy
+axz ayz byz | abz axy | axz bxy byz
+axz ayz byz | abz axy | ayz bxy bxz
+axz ayz byz | abz axy | bxy bxz byz
+axz ayz byz | abz bxy | axy axz ayz
+axz ayz byz | abz bxy | axy axz byz
+axz ayz byz | abz bxy | axy ayz bxz
+axz ayz byz | abz bxy | axy bxz byz
+axz ayz byz | abz bxy | axz ayz bxy
+axz ayz byz | abz bxy | ayz bxy bxz
+axz byz | abx aby | abx ayz
+axz byz | abx aby | aby axz
+axz byz | abx aby | aby bxz
+axz byz | abx aby | abz axy
+axz byz | abx aby | axy axz ayz
+axz byz | abx aby | axy axz byz
+axz byz | abx aby | axy ayz bxz
+axz byz | abx aby | axy bxz byz
+axz byz | abx aby | axz ayz bxy
+axz byz | abx aby | ayz bxy bxz
+axz byz | abx abz | aby bxz
+axz byz | abx abz | axy ayz bxz
+axz byz | abx abz | axy bxz byz
+axz byz | abx abz | ayz bxy bxz
+axz byz | abx axy ayz | abx ayz
+axz byz | abx axy ayz | aby axz
+axz byz | abx axy ayz | aby bxz
+axz byz | abx axy ayz | abz axy
+axz byz | abx axy ayz | axy axz ayz
+axz byz | abx axy ayz | axy axz byz
+axz byz | abx axy ayz | axy ayz bxz
+axz byz | abx axy ayz | axy bxz byz
+axz byz | abx axy ayz | axz ayz bxy
+axz byz | abx axy ayz | ayz bxy bxz
+axz byz | abx axy byz | abx ayz
+axz byz | abx axy byz | aby axz
+axz byz | abx axy byz | aby bxz
+axz byz | abx axy byz | abz axy
+axz byz | abx axy byz | axy axz ayz
+axz byz | abx axy byz | axy axz byz
+axz byz | abx axy byz | axy ayz bxz
+axz byz | abx axy byz | axy bxz byz
+axz byz | abx axy byz | axz ayz bxy
+axz byz | abx axy byz | ayz bxy bxz
+axz byz | abx axz ayz | abx ayz
+axz byz | abx axz ayz | aby axz
+axz byz | abx axz ayz | aby bxz
+axz byz | abx axz ayz | abz axy
+axz byz | abx axz ayz | axy axz ayz
+axz byz | abx axz ayz | axy axz byz
+axz byz | abx axz ayz | axy ayz bxz
+axz byz | abx axz ayz | axy bxz byz
+axz byz | abx axz ayz | axz ayz bxy
+axz byz | abx axz ayz | ayz bxy bxz
+axz byz | abx axz byz | aby bxz
+axz byz | abx axz byz | axy ayz bxz
+axz byz | abx axz byz | axy bxz byz
+axz byz | abx axz byz | ayz bxy bxz
+axz byz | abx ayz | abx ayz ayz
+axz byz | abx ayz | abx ayz bxy
+axz byz | abx ayz | abx ayz bxz
+axz byz | abx ayz | abx ayz byz
+axz byz | abx ayz | aby abz
+axz byz | abx ayz | aby axy axz
+axz byz | abx ayz | aby axy bxz
+axz byz | abx ayz | aby axz axz
+axz byz | abx ayz | aby axz ayz
+axz byz | abx ayz | aby axz bxy
+axz byz | abx ayz | aby axz bxz
+axz byz | abx ayz | aby axz byz
+axz byz | abx ayz | aby ayz bxz
+axz byz | abx ayz | aby bxy bxz
+axz byz | abx ayz | aby bxz bxz
+axz byz | abx ayz | aby bxz byz
+axz byz | abx ayz | abz axy axy
+axz byz | abx ayz | abz axy axz
+axz byz | abx ayz | abz axy ayz
+axz byz | abx ayz | abz axy bxy
+axz byz | abx ayz | abz axy bxz
+axz byz | abx ayz | abz axy byz
+axz byz | abx ayz | abz ayz bxy
+axz byz | abx ayz | axy axy axz ayz
+axz byz | abx ayz | axy axy axz byz
+axz byz | abx ayz | axy axy ayz bxz
+axz byz | abx ayz | axy axy bxz byz
+axz byz | abx ayz | axy axz axz ayz
+axz byz | abx ayz | axy axz axz byz
+axz byz | abx ayz | axy axz ayz ayz
+axz byz | abx ayz | axy axz ayz bxy
+axz byz | abx ayz | axy axz ayz bxz
+axz byz | abx ayz | axy axz ayz byz
+axz byz | abx ayz | axy axz bxy byz
+axz byz | abx ayz | axy axz bxz byz
+axz byz | abx ayz | axy axz byz byz
+axz byz | abx ayz | axy ayz ayz bxz
+axz byz | abx ayz | axy ayz bxy bxz
+axz byz | abx ayz | axy ayz bxz bxz
+axz byz | abx ayz | axy ayz bxz byz
+axz byz | abx ayz | axy bxy bxz byz
+axz byz | abx ayz | axy bxz bxz byz
+axz byz | abx ayz | axy bxz byz byz
+axz byz | abx ayz | axz axz ayz bxy
+axz byz | abx ayz | axz ayz ayz bxy
+axz byz | abx ayz | axz ayz bxy bxy
+axz byz | abx ayz | axz ayz bxy bxz
+axz byz | abx ayz | axz ayz bxy byz
+axz byz | abx ayz | ayz ayz bxy bxz
+axz byz | abx ayz | ayz bxy bxy bxz
+axz byz | abx ayz | ayz bxy bxz bxz
+axz byz | abx ayz | ayz bxy bxz byz
+axz byz | abx ayz ayz | aby axz
+axz byz | abx ayz ayz | aby bxz
+axz byz | abx ayz ayz | abz axy
+axz byz | abx ayz ayz | axy axz ayz
+axz byz | abx ayz ayz | axy axz byz
+axz byz | abx ayz ayz | axy ayz bxz
+axz byz | abx ayz ayz | axy bxz byz
+axz byz | abx ayz ayz | axz ayz bxy
+axz byz | abx ayz ayz | ayz bxy bxz
+axz byz | abx ayz bxy | aby axz
+axz byz | abx ayz bxy | aby bxz
+axz byz | abx ayz bxy | abz axy
+axz byz | abx ayz bxy | axy axz ayz
+axz byz | abx ayz bxy | axy axz byz
+axz byz | abx ayz bxy | axy ayz bxz
+axz byz | abx ayz bxy | axy bxz byz
+axz byz | abx ayz bxy | axz ayz bxy
+axz byz | abx ayz bxy | ayz bxy bxz
+axz byz | abx ayz bxz | abx byz
+axz byz | abx ayz bxz | aby axz
+axz byz | abx ayz bxz | aby bxz
+axz byz | abx ayz bxz | abz axy
+axz byz | abx ayz bxz | abz bxy
+axz byz | abx ayz bxz | axy axz ayz
+axz byz | abx ayz bxz | axy axz byz
+axz byz | abx ayz bxz | axy ayz bxz
+axz byz | abx ayz bxz | axy bxz byz
+axz byz | abx ayz bxz | axz ayz bxy
+axz byz | abx ayz bxz | axz bxy byz
+axz byz | abx ayz bxz | ayz bxy bxz
+axz byz | abx ayz bxz | bxy bxz byz
+axz byz | abx ayz byz | aby axz
+axz byz | abx ayz byz | aby bxz
+axz byz | abx ayz byz | abz axy
+axz byz | abx ayz byz | axy axz ayz
+axz byz | abx ayz byz | axy axz byz
+axz byz | abx ayz byz | axy ayz bxz
+axz byz | abx ayz byz | axy bxz byz
+axz byz | abx ayz byz | axz ayz bxy
+axz byz | abx ayz byz | ayz bxy bxz
+axz byz | abx bxy byz | aby bxz
+axz byz | abx bxy byz | axy ayz bxz
+axz byz | abx bxy byz | axy bxz byz
+axz byz | abx bxy byz | ayz bxy bxz
+axz byz | abx bxz byz | aby bxz
+axz byz | abx bxz byz | axy ayz bxz
+axz byz | abx bxz byz | axy bxz byz
+axz byz | abx bxz byz | ayz bxy bxz
+axz byz | abx byz | aby axy bxz
+axz byz | abx byz | aby axz bxz
+axz byz | abx byz | aby ayz bxz
+axz byz | abx byz | aby bxy bxz
+axz byz | abx byz | aby bxz bxz
+axz byz | abx byz | aby bxz byz
+axz byz | abx byz | abz axy bxz
+axz byz | abx byz | axy axy ayz bxz
+axz byz | abx byz | axy axy bxz byz
+axz byz | abx byz | axy axz ayz bxz
+axz byz | abx byz | axy axz bxz byz
+axz byz | abx byz | axy ayz ayz bxz
+axz byz | abx byz | axy ayz bxy bxz
+axz byz | abx byz | axy ayz bxz bxz
+axz byz | abx byz | axy ayz bxz byz
+axz byz | abx byz | axy bxy bxz byz
+axz byz | abx byz | axy bxz bxz byz
+axz byz | abx byz | axy bxz byz byz
+axz byz | abx byz | axz ayz bxy bxz
+axz byz | abx byz | ayz ayz bxy bxz
+axz byz | abx byz | ayz bxy bxy bxz
+axz byz | abx byz | ayz bxy bxz bxz
+axz byz | abx byz | ayz bxy bxz byz
+axz byz | abx byz byz | aby bxz
+axz byz | abx byz byz | axy ayz bxz
+axz byz | abx byz byz | axy bxz byz
+axz byz | abx byz byz | ayz bxy bxz
+axz byz | aby abz | aby bxz
+axz byz | aby abz | axy ayz bxz
+axz byz | aby abz | axy bxz byz
+axz byz | aby abz | axz ayz bxy
+axz byz | aby abz | ayz bxy bxz
+axz byz | aby axy axz | aby bxz
+axz byz | aby axy axz | axy ayz bxz
+axz byz | aby axy axz | axy bxz byz
+axz byz | aby axy axz | axz ayz bxy
+axz byz | aby axy axz | ayz bxy bxz
+axz byz | aby axy bxz | aby axz
+axz byz | aby axy bxz | aby bxz
+axz byz | aby axy bxz | abz axy
+axz byz | aby axy bxz | abz bxy
+axz byz | aby axy bxz | axy axz ayz
+axz byz | aby axy bxz | axy axz byz
+axz byz | aby axy bxz | axy ayz bxz
+axz byz | aby axy bxz | axy bxz byz
+axz byz | aby axy bxz | axz ayz bxy
+axz byz | aby axy bxz | axz bxy byz
+axz byz | aby axy bxz | ayz bxy bxz
+axz byz | aby axy bxz | bxy bxz byz
+axz byz | aby axz | aby axz bxy
+axz byz | aby axz | aby axz bxz
+axz byz | aby axz | aby ayz bxz
+axz byz | aby axz | aby bxy bxz
+axz byz | aby axz | aby bxz bxz
+axz byz | aby axz | aby bxz byz
+axz byz | aby axz | abz axy bxy
+axz byz | aby axz | abz axy bxz
+axz byz | aby axz | abz ayz bxy
+axz byz | aby axz | axy axy ayz bxz
+axz byz | aby axz | axy axy bxz byz
+axz byz | aby axz | axy axz ayz bxy
+axz byz | aby axz | axy axz ayz bxz
+axz byz | aby axz | axy axz bxy byz
+axz byz | aby axz | axy axz bxz byz
+axz byz | aby axz | axy ayz ayz bxz
+axz byz | aby axz | axy ayz bxy bxz
+axz byz | aby axz | axy ayz bxz bxz
+axz byz | aby axz | axy ayz bxz byz
+axz byz | aby axz | axy bxy bxz byz
+axz byz | aby axz | axy bxz bxz byz
+axz byz | aby axz | axy bxz byz byz
+axz byz | aby axz | axz axz ayz bxy
+axz byz | aby axz | axz ayz ayz bxy
+axz byz | aby axz | axz ayz bxy bxy
+axz byz | aby axz | axz ayz bxy bxz
+axz byz | aby axz | axz ayz bxy byz
+axz byz | aby axz | ayz ayz bxy bxz
+axz byz | aby axz | ayz bxy bxy bxz
+axz byz | aby axz | ayz bxy bxz bxz
+axz byz | aby axz | ayz bxy bxz byz
+axz byz | aby axz axz | aby bxz
+axz byz | aby axz axz | axy ayz bxz
+axz byz | aby axz axz | axy bxz byz
+axz byz | aby axz axz | axz ayz bxy
+axz byz | aby axz axz | ayz bxy bxz
+axz byz | aby axz ayz | aby bxz
+axz byz | aby axz ayz | axy ayz bxz
+axz byz | aby axz ayz | axy bxz byz
+axz byz | aby axz ayz | axz ayz bxy
+axz byz | aby axz ayz | ayz bxy bxz
+axz byz | aby axz bxy | aby bxz
+axz byz | aby axz bxy | abz axy
+axz byz | aby axz bxy | axy axz ayz
+axz byz | aby axz bxy | axy axz byz
+axz byz | aby axz bxy | axy ayz bxz
+axz byz | aby axz bxy | axy bxz byz
+axz byz | aby axz bxy | axz ayz bxy
+axz byz | aby axz bxy | ayz bxy bxz
+axz byz | aby axz bxz | aby bxz
+axz byz | aby axz bxz | abz axy
+axz byz | aby axz bxz | abz bxy
+axz byz | aby axz bxz | axy axz ayz
+axz byz | aby axz bxz | axy axz byz
+axz byz | aby axz bxz | axy ayz bxz
+axz byz | aby axz bxz | axy bxz byz
+axz byz | aby axz bxz | axz ayz bxy
+axz byz | aby axz bxz | axz bxy byz
+axz byz | aby axz bxz | ayz bxy bxz
+axz byz | aby axz bxz | bxy bxz byz
+axz byz | aby axz byz | aby bxz
+axz byz | aby axz byz | axy ayz bxz
+axz byz | aby axz byz | axy bxz byz
+axz byz | aby axz byz | axz ayz bxy
+axz byz | aby axz byz | ayz bxy bxz
+axz byz | aby ayz bxz | aby bxz
+axz byz | aby ayz bxz | abz axy
+axz byz | aby ayz bxz | abz bxy
+axz byz | aby ayz bxz | axy axz ayz
+axz byz | aby ayz bxz | axy axz byz
+axz byz | aby ayz bxz | axy ayz bxz
+axz byz | aby ayz bxz | axy bxz byz
+axz byz | aby ayz bxz | axz ayz bxy
+axz byz | aby ayz bxz | axz bxy byz
+axz byz | aby ayz bxz | ayz bxy bxz
+axz byz | aby ayz bxz | bxy bxz byz
+axz byz | aby bxy bxz | aby bxz
+axz byz | aby bxy bxz | abz axy
+axz byz | aby bxy bxz | abz bxy
+axz byz | aby bxy bxz | axy axz ayz
+axz byz | aby bxy bxz | axy axz byz
+axz byz | aby bxy bxz | axy ayz bxz
+axz byz | aby bxy bxz | axy bxz byz
+axz byz | aby bxy bxz | axz ayz bxy
+axz byz | aby bxy bxz | axz bxy byz
+axz byz | aby bxy bxz | ayz bxy bxz
+axz byz | aby bxy bxz | bxy bxz byz
+axz byz | aby bxz | aby bxz bxz
+axz byz | aby bxz | aby bxz byz
+axz byz | aby bxz | abz axy axy
+axz byz | aby bxz | abz axy axz
+axz byz | aby bxz | abz axy ayz
+axz byz | aby bxz | abz axy bxy
+axz byz | aby bxz | abz axy bxz
+axz byz | aby bxz | abz axy byz
+axz byz | aby bxz | abz axz bxy
+axz byz | aby bxz | abz ayz bxy
+axz byz | aby bxz | abz bxy bxy
+axz byz | aby bxz | abz bxy bxz
+axz byz | aby bxz | abz bxy byz
+axz byz | aby bxz | axy axy axz ayz
+axz byz | aby bxz | axy axy axz byz
+axz byz | aby bxz | axy axy ayz bxz
+axz byz | aby bxz | axy axy bxz byz
+axz byz | aby bxz | axy axz axz ayz
+axz byz | aby bxz | axy axz axz byz
+axz byz | aby bxz | axy axz ayz ayz
+axz byz | aby bxz | axy axz ayz bxy
+axz byz | aby bxz | axy axz ayz bxz
+axz byz | aby bxz | axy axz ayz byz
+axz byz | aby bxz | axy axz bxy byz
+axz byz | aby bxz | axy axz bxz byz
+axz byz | aby bxz | axy axz byz byz
+axz byz | aby bxz | axy ayz ayz bxz
+axz byz | aby bxz | axy ayz bxy bxz
+axz byz | aby bxz | axy ayz bxz bxz
+axz byz | aby bxz | axy ayz bxz byz
+axz byz | aby bxz | axy bxy bxz byz
+axz byz | aby bxz | axy bxz bxz byz
+axz byz | aby bxz | axy bxz byz byz
+axz byz | aby bxz | axz axz ayz bxy
+axz byz | aby bxz | axz axz bxy byz
+axz byz | aby bxz | axz ayz ayz bxy
+axz byz | aby bxz | axz ayz bxy bxy
+axz byz | aby bxz | axz ayz bxy bxz
+axz byz | aby bxz | axz ayz bxy byz
+axz byz | aby bxz | axz bxy bxy byz
+axz byz | aby bxz | axz bxy bxz byz
+axz byz | aby bxz | axz bxy byz byz
+axz byz | aby bxz | ayz ayz bxy bxz
+axz byz | aby bxz | ayz bxy bxy bxz
+axz byz | aby bxz | ayz bxy bxz bxz
+axz byz | aby bxz | ayz bxy bxz byz
+axz byz | aby bxz | bxy bxy bxz byz
+axz byz | aby bxz | bxy bxz bxz byz
+axz byz | aby bxz | bxy bxz byz byz
+axz byz | aby bxz bxz | abz axy
+axz byz | aby bxz bxz | abz bxy
+axz byz | aby bxz bxz | axy axz ayz
+axz byz | aby bxz bxz | axy axz byz
+axz byz | aby bxz bxz | axy ayz bxz
+axz byz | aby bxz bxz | axy bxz byz
+axz byz | aby bxz bxz | axz ayz bxy
+axz byz | aby bxz bxz | axz bxy byz
+axz byz | aby bxz bxz | ayz bxy bxz
+axz byz | aby bxz bxz | bxy bxz byz
+axz byz | aby bxz byz | abz axy
+axz byz | aby bxz byz | abz bxy
+axz byz | aby bxz byz | axy axz ayz
+axz byz | aby bxz byz | axy axz byz
+axz byz | aby bxz byz | axy ayz bxz
+axz byz | aby bxz byz | axy bxz byz
+axz byz | aby bxz byz | axz ayz bxy
+axz byz | aby bxz byz | axz bxy byz
+axz byz | aby bxz byz | ayz bxy bxz
+axz byz | aby bxz byz | bxy bxz byz
+axz byz | abz axy | abz axy bxy
+axz byz | abz axy | abz axy bxz
+axz byz | abz axy | abz ayz bxy
+axz byz | abz axy | axy axy ayz bxz
+axz byz | abz axy | axy axy bxz byz
+axz byz | abz axy | axy axz ayz bxy
+axz byz | abz axy | axy axz ayz bxz
+axz byz | abz axy | axy axz bxy byz
+axz byz | abz axy | axy axz bxz byz
+axz byz | abz axy | axy ayz ayz bxz
+axz byz | abz axy | axy ayz bxy bxz
+axz byz | abz axy | axy ayz bxz bxz
+axz byz | abz axy | axy ayz bxz byz
+axz byz | abz axy | axy bxy bxz byz
+axz byz | abz axy | axy bxz bxz byz
+axz byz | abz axy | axy bxz byz byz
+axz byz | abz axy | axz axz ayz bxy
+axz byz | abz axy | axz ayz ayz bxy
+axz byz | abz axy | axz ayz bxy bxy
+axz byz | abz axy | axz ayz bxy bxz
+axz byz | abz axy | axz ayz bxy byz
+axz byz | abz axy | ayz ayz bxy bxz
+axz byz | abz axy | ayz bxy bxy bxz
+axz byz | abz axy | ayz bxy bxz bxz
+axz byz | abz axy | ayz bxy bxz byz
+axz byz | abz axy axy | axy ayz bxz
+axz byz | abz axy axy | axy bxz byz
+axz byz | abz axy axy | axz ayz bxy
+axz byz | abz axy axy | ayz bxy bxz
+axz byz | abz axy axz | axy ayz bxz
+axz byz | abz axy axz | axy bxz byz
+axz byz | abz axy axz | axz ayz bxy
+axz byz | abz axy axz | ayz bxy bxz
+axz byz | abz axy ayz | axy ayz bxz
+axz byz | abz axy ayz | axy bxz byz
+axz byz | abz axy ayz | axz ayz bxy
+axz byz | abz axy ayz | ayz bxy bxz
+axz byz | abz axy bxy | axy axz ayz
+axz byz | abz axy bxy | axy axz byz
+axz byz | abz axy bxy | axy ayz bxz
+axz byz | abz axy bxy | axy bxz byz
+axz byz | abz axy bxy | axz ayz bxy
+axz byz | abz axy bxy | ayz bxy bxz
+axz byz | abz axy bxz | abz bxy
+axz byz | abz axy bxz | axy axz ayz
+axz byz | abz axy bxz | axy axz byz
+axz byz | abz axy bxz | axy ayz bxz
+axz byz | abz axy bxz | axy bxz byz
+axz byz | abz axy bxz | axz ayz bxy
+axz byz | abz axy bxz | axz bxy byz
+axz byz | abz axy bxz | ayz bxy bxz
+axz byz | abz axy bxz | bxy bxz byz
+axz byz | abz axy byz | axy ayz bxz
+axz byz | abz axy byz | axy bxz byz
+axz byz | abz axy byz | axz ayz bxy
+axz byz | abz axy byz | ayz bxy bxz
+axz byz | abz axz bxy | axy ayz bxz
+axz byz | abz axz bxy | axy bxz byz
+axz byz | abz axz bxy | ayz bxy bxz
+axz byz | abz ayz bxy | axy axz ayz
+axz byz | abz ayz bxy | axy axz byz
+axz byz | abz ayz bxy | axy ayz bxz
+axz byz | abz ayz bxy | axy bxz byz
+axz byz | abz ayz bxy | axz ayz bxy
+axz byz | abz ayz bxy | ayz bxy bxz
+axz byz | abz bxy | axy axy ayz bxz
+axz byz | abz bxy | axy axy bxz byz
+axz byz | abz bxy | axy axz ayz bxz
+axz byz | abz bxy | axy axz bxz byz
+axz byz | abz bxy | axy ayz ayz bxz
+axz byz | abz bxy | axy ayz bxy bxz
+axz byz | abz bxy | axy ayz bxz bxz
+axz byz | abz bxy | axy ayz bxz byz
+axz byz | abz bxy | axy bxy bxz byz
+axz byz | abz bxy | axy bxz bxz byz
+axz byz | abz bxy | axy bxz byz byz
+axz byz | abz bxy | axz ayz bxy bxz
+axz byz | abz bxy | ayz ayz bxy bxz
+axz byz | abz bxy | ayz bxy bxy bxz
+axz byz | abz bxy | ayz bxy bxz bxz
+axz byz | abz bxy | ayz bxy bxz byz
+axz byz | abz bxy bxy | axy ayz bxz
+axz byz | abz bxy bxy | axy bxz byz
+axz byz | abz bxy bxy | ayz bxy bxz
+axz byz | abz bxy bxz | axy ayz bxz
+axz byz | abz bxy bxz | axy bxz byz
+axz byz | abz bxy bxz | ayz bxy bxz
+axz byz | abz bxy byz | axy ayz bxz
+axz byz | abz bxy byz | axy bxz byz
+axz byz | abz bxy byz | ayz bxy bxz
+axz byz byz | abx ayz | abx ayz
+axz byz byz | abx ayz | aby axz
+axz byz byz | abx ayz | aby bxz
+axz byz byz | abx ayz | abz axy
+axz byz byz | abx ayz | axy axz ayz
+axz byz byz | abx ayz | axy axz byz
+axz byz byz | abx ayz | axy ayz bxz
+axz byz byz | abx ayz | axy bxz byz
+axz byz byz | abx ayz | axz ayz bxy
+axz byz byz | abx ayz | ayz bxy bxz
+axz byz byz | abx byz | aby bxz
+axz byz byz | abx byz | axy ayz bxz
+axz byz byz | abx byz | axy bxz byz
+axz byz byz | abx byz | ayz bxy bxz
+axz byz byz | aby axz | aby bxz
+axz byz byz | aby axz | axy ayz bxz
+axz byz byz | aby axz | axy bxz byz
+axz byz byz | aby axz | axz ayz bxy
+axz byz byz | aby axz | ayz bxy bxz
+axz byz byz | aby bxz | aby bxz
+axz byz byz | aby bxz | abz axy
+axz byz byz | aby bxz | abz bxy
+axz byz byz | aby bxz | axy axz ayz
+axz byz byz | aby bxz | axy axz byz
+axz byz byz | aby bxz | axy ayz bxz
+axz byz byz | aby bxz | axy bxz byz
+axz byz byz | aby bxz | axz ayz bxy
+axz byz byz | aby bxz | axz bxy byz
+axz byz byz | aby bxz | ayz bxy bxz
+axz byz byz | aby bxz | bxy bxz byz
+axz byz byz | abz axy | axy ayz bxz
+axz byz byz | abz axy | axy bxz byz
+axz byz byz | abz axy | axz ayz bxy
+axz byz byz | abz axy | ayz bxy bxz
+axz byz byz | abz bxy | axy ayz bxz
+axz byz byz | abz bxy | axy bxz byz
+axz byz byz | abz bxy | ayz bxy bxz
+3 2460 0 0 0

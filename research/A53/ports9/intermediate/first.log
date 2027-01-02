@@ -1,0 +1,4 @@
+n=18 matrices=1 orders=64 trials=128 cross=128 checked=128 extra=128 sec=0.000
+n=20 matrices=4 orders=1120 trials=7936 cross=2656 checked=2656 extra=2656 sec=0.009
+n=22 matrices=21 orders=33952 trials=1161728 cross=118576 checked=118576 extra=118576 sec=0.586
+n=24 matrices=95 orders=980184 trials=124588032 cross=5345678 checked=5345678 extra=5345678 sec=25.536

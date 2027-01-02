@@ -1,0 +1,38 @@
+Python 3.11.1
+short witnesses 166
+short words verified 166
+states 386 transitions 97272 u>=2 8
+overlap  u  covered at cost 0,1,2,3 (first in supplied bank)
+0 0 [0, 1, 27, 0]
+0 1 [0, 1, 9, 0]
+1 0 [0, 21, 75, 0]
+1 1 [0, 6, 24, 0]
+2 0 [0, 60, 45, 12]
+2 1 [0, 15, 12, 6]
+3 0 [29, 0, 0, 21]
+3 1 [8, 0, 0, 6]
+same-table FBF witness [5, 4, 7] two-change diagonal checks 80
+probe multigraphs checked with list and ordinary palettes 664
+s 1 edges 36 (J*,blocks,beta) (18, 12, 7) -> (16, 10, 7)
+s 2 edges 54 (J*,blocks,beta) (30, 18, 13) -> (28, 16, 13)
+s 10 edges 198 (J*,blocks,beta) (126, 66, 61) -> (124, 64, 61)
+s 100 edges 1818 (J*,blocks,beta) (1206, 606, 601) -> (1204, 604, 601)
+window examples with all support pairs meeting: k=3,...,20
+six-region windows, five names, first table fixed 53145
+C_4 all solutions lifted from C_2 45
+C_6 all solutions lifted from C_4 619
+equal rung tables, local tests 25000
+unequal rung example: (0,1) blocked, (1,0) allowed
+twist False m 2 old (40, 60, 4, 18, 15) new (12, 18, 3, 6, 4) solutions 248 direct triples 27
+twist False m 3 old (54, 81, 4, 24, 21) new (12, 18, 3, 6, 4) solutions 248 direct triples 27
+twist False m 5 old (82, 123, 4, 36, 33) new (12, 18, 3, 6, 4) solutions 248 direct triples 27
+twist False m 30 old (432, 648, 4, 186, 183) new (12, 18, 3, 6, 4) solutions 248 direct triples 27
+twist True m 2 old (40, 60, 4, 18, 15) new (12, 18, 3, 6, 4) solutions 248 direct triples 27
+twist True m 3 old (54, 81, 4, 24, 21) new (12, 18, 3, 6, 4) solutions 248 direct triples 27
+twist True m 5 old (82, 123, 4, 36, 33) new (12, 18, 3, 6, 4) solutions 248 direct triples 27
+twist True m 30 old (432, 648, 4, 186, 183) new (12, 18, 3, 6, 4) solutions 248 direct triples 27
+Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'LECC.Ring.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Ring.liftSlots' depends on axioms: [Classical.choice]
+'LECC.Layers.commonRoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.Layers.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]

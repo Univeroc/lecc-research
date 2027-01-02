@@ -1,0 +1,50 @@
+match structure.py
+match small.py
+match all_signs.cpp
+match range.cpp
+match structure.log
+match small.log
+match all_signs.log
+match direct.log
+match minimal.log
+words 31 orbit 60 subsets 511
+small 4 4 6
+small 5 10 37
+cut (0, 1, 2) 147 [55, 1, 1, 1]
+cut (0, 1, 3) 145 [94, 13, 13, 13]
+cut (0, 1, 4) 145 [94, 13, 13, 13]
+cut (0, 1, 5) 145 [31, 1, 1, 1]
+cut (0, 2, 3) 145 [94, 13, 13, 13]
+cut (0, 2, 4) 145 [31, 1, 1, 1]
+cut (0, 2, 5) 145 [94, 13, 13, 13]
+cut (0, 3, 4) 145 [94, 13, 13, 13]
+cut (0, 3, 5) 145 [94, 13, 13, 13]
+cut (0, 4, 5) 145 [31, 1, 1, 1]
+cases 40 nodes 958
+
+PASSED structure.log
+18: 4096/4096 have an extra word
+
+PASSED small.log
+n=18 matrices=1 orders=64 trials=4096 cross=128 checked=2 extra=2 sec=0.000
+n=20 matrices=4 orders=1120 trials=143360 cross=2656 checked=30 extra=30 sec=0.001
+n=22 matrices=21 orders=33952 trials=8691712 cross=118576 checked=1022 extra=1022 sec=0.023
+n=24 matrices=95 orders=980184 trials=501854208 cross=5345678 checked=34076 extra=34076 sec=0.957
+n=26 matrices=392 orders=29194968 trials=29895647232 cross=271177186 checked=1326622 extra=1326622 sec=46.235
+
+PASSED all_signs.log
+n=18 matrices=1 orders=32 trials=2048 cross=64 checked=1 extra=1 sec=0.000
+n=20 matrices=4 orders=432 trials=38912 cross=368 checked=0 extra=0 sec=0.000
+n=22 matrices=21 orders=10848 trials=1392640 cross=11384 checked=24 extra=24 sec=0.003
+n=24 matrices=95 orders=240872 trials=50384896 cross=311658 checked=289 extra=289 sec=0.062
+n=26 matrices=392 orders=5523840 trials=1933615104 cross=10530608 checked=7403 extra=7403 sec=1.888
+n=28 matrices=1445 orders=134190912 trials=82229018624 cross=414109204 checked=287366 extra=287366 sec=71.998
+
+PASSED minimal.log
+n=18 matrices=1 orders=64 trials=4096 cross=128 checked=128 extra=128 sec=0.000
+n=20 matrices=4 orders=1120 trials=143360 cross=2656 checked=2656 extra=2656 sec=0.010
+n=22 matrices=21 orders=33952 trials=8691712 cross=118576 checked=118576 extra=118576 sec=0.680
+n=24 matrices=95 orders=980184 trials=501854208 cross=5345678 checked=5345678 extra=5345678 sec=40.209
+
+PASSED direct.log
+All embedded sources and output checked.

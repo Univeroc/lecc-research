@@ -1,12 +1,25 @@
 # Structural reductions and local obstructions in list edge-colouring
 
-**陈冯鹏宇 (Univeroc)** · Research notes dated 25 December 2026 to 1 January 2027 · First posted 31 December 2026
+**陈冯鹏宇 (Univeroc)** · Research notes dated December 2026 to 2 January 2027 · First posted 31 December 2026
 
-[中文导读](README.zh-CN.md) · [Two 1-factorizations](papers/two-factorizations/) · [Cubic special cases](special-cases/README.md#en) · [Four reductions](reductions/README.md) · [Three candidates](candidates/README.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
+[中文导读](README.zh-CN.md) · [Research archive](research/README.md) · [Two 1-factorizations](papers/two-factorizations/) · [Cubic special cases](special-cases/README.md#en) · [Four reductions](reductions/README.md) · [Three candidates](candidates/README.md) · [Proof coverage](VERIFICATION.md) · [Lean sources](lean/) · [Build log](verification/build.txt)
 
 The list edge-colouring conjecture asks whether every finite loopless multigraph with an ordinary proper $k$-edge-colouring can be properly edge-coloured from arbitrary fixed lists of at least $k$ colours per edge. Parallel edges retain their identities.
 
 **The general conjecture and its unrestricted cubic case remain open in this work.**
+
+<a id="nested-triangles"></a>
+## Iterated triangle expansions
+
+[Manuscript in Chinese](research/audit/LECC_NESTED_TRIANGLES.md) · [Finite checker](research/audit/verify_nested_triangles.py) · [Set-based cross-check](research/audit/check_nested_sets.py) · [Verification limits](VERIFICATION.md#nested-triangles)
+
+**The v0.6.0 manuscript removes the one-round restriction.** Start with a finite loopless bipartite multigraph of maximum degree three. Replace a degree-three vertex by a triangle, attaching the three old edges to distinct vertices. Repeat any finite number of times, including at newly created vertices. The manuscript gives a computer-assisted proof that the resulting graph is edge-colourable from arbitrary fixed lists of at least three colours per edge.
+
+The proof keeps joint choices at the three attachment points until the final bipartite matching step. Both Python checks pass. They share the same templates and verify finite claims used in the induction. The full argument awaits independent review.
+
+### Research archive
+
+The [topic guide](research/README.md), [catalogue](research/INDEX.md), [evidence files](research/evidence/README.md) and [corrections](research/CORRECTIONS.md) collect the project’s manuscripts, examples, Lean sources and computational records. The archive includes provisional claims and limitations. Its historical source files are separate from the versioned Lean projects below.
 
 ## Regular multigraphs with exactly two 1-factorizations
 

@@ -1,0 +1,11 @@
+row profiles 1 16 remaining before section 6 0
+row profiles 2 136 remaining before section 6 0
+row profiles 3 816 remaining before section 6 0
+row profiles 4 3876 remaining before section 6 0
+row profiles 5 15504 remaining before section 6 1
+remaining profile ((0, 2, 2), (1, 1, 1), (1, 1, 1), (2, 0, 2), (2, 2, 0))
+real fixtures 37 row checks 111
+shared-candidate fixture 1 row checks 3
+abstract resource tests 10015
+abstract large-constraint tests 4004
+row pattern tests 7290

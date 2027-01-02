@@ -1,0 +1,15 @@
+all K4 with 01 fixed and L01=124 [(0, 1012), (1, 12)]
+returning triangles pinned=1, free=0
+triangle variants (gap, Hall success) [((0, False), 300), ((0, True), 252), ((1, False), 24)]
+random pinned / both conventions [(0, 370), (1, 213), (2, 106), (3, 26), (4, 4), (6, 1)]
+gaps with witnesses [2, 1, 0]
+family 120 matching numbers [53, 50, 48, 59] gap at maxF 2 successful size 57 exits 6
+gaps with witnesses [4, 3, 2, 1, 0]
+family 240 matching numbers [106, 100, 96, 118] gap at maxF 4 successful size 114 exits 12
+gaps with witnesses [6, 5, 4, 3, 2, 1, 0]
+family 360 matching numbers [159, 150, 144, 177] gap at maxF 6 successful size 171 exits 18
+row cube sparse choices 0
+row cube successful with branching 4
+random paired exits [(0, 120), (1, 1)]
+maximal matching tests [(0, 378), (1, 12)]
+OK

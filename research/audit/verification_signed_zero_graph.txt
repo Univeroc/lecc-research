@@ -1,0 +1,7 @@
+vertices=10 edges=25 degree=5 simple=yes
+signed_factorizations= 144 C= 0
+rank(N)= 12 rank(all centered rows)= 15 rank(active centered rows)= 15 graph dimension bound= 3
+nonzero links= 142 mod2 active= 0 mod4 active= 32
+M= (0, 9, 16, 20, 24) w_M= 2 rooted link tree= [(0, 9, 4), (0, 16, -8), (0, 20, -8), (0, 24, 8)]
+new theorem shared-color conclusion= 2 common colors on every component when a bad list exists
+residual signed sum -2

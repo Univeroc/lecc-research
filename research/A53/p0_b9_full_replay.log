@@ -1,0 +1,20 @@
+Checking the row data, the independent three-external-colour encoding, and saved search records.
+Burnside agrees for 17 shapes, 1412 rows, 229543867 labelled-row topologies.
+Counts in execution order: (229543867, 1412) (10155084, 1272) (5491712, 1229) (4311073, 1199) (2440, 6) (620, 4) (8848, 4) (252, 1) (0, 0)
+Brute force vs C++ propagation and parity compression: 13200 matches.
+cases 504 covered 504 remaining 0
+pair mask, #terminals, #all pairings per case -> #cases [((3, 6, 15), 8), ((3, 8, 105), 82), ((3, 10, 945), 30), ((5, 8, 105), 16), ((5, 10, 945), 8), ((6, 4, 3), 146), ((6, 6, 15), 214)]
+terminal pairings certified 49968
+failed CASE numbers (1-based) []
+input 2440
+row 0 remaining 620
+row 1 remaining 48
+row 2 remaining 0
+surviving row types Counter()
+Rebuilding p0_b9_all
+p0_b9_all output and counters exactly matched
+Rebuilding p0_b9_pairall
+p0_b9_pairall output and counters exactly matched
+Rebuilding p0_b9_marked
+p0_b9_marked output and counters exactly matched
+PASS full rebuild

@@ -1,0 +1,1412 @@
+abz | abx aby | aby axz 374 0 0 0 0 0 0 0 0 0
+abz | abx aby | axy axz byz 1668 0 0 0 0 0 0 0 0 0
+abz | abx aby | axy bxz byz 1668 0 0 0 0 0 0 0 0 0
+abz | abx ayz | aby axy axz 1668 0 0 0 0 0 0 0 0 0
+abz | abx ayz | aby axz axz 1668 0 0 0 0 0 0 0 0 0
+abz | abx ayz | aby axz ayz 1668 0 0 0 0 0 0 0 0 0
+abz | abx ayz | aby axz bxy 1668 0 0 0 0 0 0 0 0 0
+abz | abx ayz | aby axz bxz 1668 0 0 0 0 0 0 0 0 0
+abz | abx ayz | aby axz byz 1668 0 0 0 0 0 0 0 0 0
+abz | aby abz | axy bxz byz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axz | aby axz bxz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axz | aby ayz bxz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axz | aby bxz bxz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axz | aby bxz byz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axz | abz axy bxy 1668 0 0 0 0 0 0 0 0 0
+abz | aby axz | abz axy bxz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axz | abz ayz bxy 1668 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axy axy axz byz 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axy axz axz byz 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axy axz ayz bxy 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axy axz ayz byz 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axy axz bxy byz 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axy axz bxz byz 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axy axz byz byz 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axz axz ayz bxy 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axz ayz ayz bxy 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axz ayz bxy bxy 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axz ayz bxy bxz 5538 0 0 0 0 0 0 0 0 0
+abz | abx ayz | axz ayz bxy byz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy axy ayz bxz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy axy bxz byz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy axz ayz bxy 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy axz ayz bxz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy axz bxy byz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy axz bxz byz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy ayz ayz bxz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy ayz bxy bxz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy ayz bxz bxz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy ayz bxz byz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy bxy bxz byz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy bxz bxz byz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axy bxz byz byz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axz axz ayz bxy 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axz ayz ayz bxy 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axz ayz bxy bxy 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axz ayz bxy bxz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | axz ayz bxy byz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | ayz ayz bxy bxz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | ayz bxy bxy bxz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | ayz bxy bxz bxz 5538 0 0 0 0 0 0 0 0 0
+abz | aby axz | ayz bxy bxz byz 5538 0 0 0 0 0 0 0 0 0
+abz | abz axy | axy axz ayz bxy 5538 0 0 0 0 0 0 0 0 0
+abz | abz axy | axy axz bxy byz 5538 0 0 0 0 0 0 0 0 0
+abz | abz axy | axy axz bxz byz 5538 0 0 0 0 0 0 0 0 0
+abz | abz axy | axz axz ayz bxy 5538 0 0 0 0 0 0 0 0 0
+abz | abz axy | axz ayz ayz bxy 5538 0 0 0 0 0 0 0 0 0
+abz | abz axy | axz ayz bxy bxy 5538 0 0 0 0 0 0 0 0 0
+abz | abz axy | axz ayz bxy bxz 5538 0 0 0 0 0 0 0 0 0
+abz | abz axy | axz ayz bxy byz 5538 0 0 0 0 0 0 0 0 0
+abz | abx axy ayz | aby axz 1668 0 0 0 0 0 0 0 0 0
+abz | abx axy byz | aby axz 1668 0 0 0 0 0 0 0 0 0
+abz | abx axy byz | aby bxz 1668 0 0 0 0 0 0 0 0 0
+abz | abx axz ayz | aby axz 1668 0 0 0 0 0 0 0 0 0
+abz | abx axz byz | aby bxz 1668 0 0 0 0 0 0 0 0 0
+abz | abx ayz ayz | aby axz 1668 0 0 0 0 0 0 0 0 0
+abz | abx ayz byz | aby axz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axy axz | aby bxz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axy bxz | aby axz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axy bxz | aby bxz 1668 0 0 0 0 0 0 0 0 0
+abz | aby axy bxz | abz bxy 1668 0 0 0 0 0 0 0 0 0
+abz | aby axz bxz | abz axy 1668 0 0 0 0 0 0 0 0 0
+abz | abx axy ayz | axy axz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abx axy ayz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | abx axy byz | axy axz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abx axy byz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abx axy byz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | abx axy byz | ayz bxy bxz 12889 0 0 0 0 0 0 0 0 0
+abz | abx axz ayz | axy axz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abx axz ayz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | abx axz byz | axy ayz bxz 12889 0 0 0 0 0 0 0 0 0
+abz | abx axz byz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abx axz byz | ayz bxy bxz 12889 0 0 0 0 0 0 0 0 0
+abz | abx ayz ayz | axy axz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abx ayz ayz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | abx ayz byz | axy axz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abx ayz byz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy axz | axy ayz bxz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy axz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy axz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy axz | ayz bxy bxz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy bxz | axy axz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy bxz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy bxz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy bxz | axz bxy byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy bxz | ayz bxy bxz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axy bxz | bxy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz axz | axy ayz bxz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz axz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz axz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz axz | ayz bxy bxz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz ayz | axy ayz bxz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz ayz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz ayz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz ayz | ayz bxy bxz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz bxz | axy axz ayz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz bxz | axy axz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz bxz | axy ayz bxz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz bxz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz byz | axy ayz bxz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz byz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz byz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | aby axz byz | ayz bxy bxz 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy axy | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy axz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy ayz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy bxy | axy axz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy bxy | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy bxz | axy axz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy bxz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy bxz | axz bxy byz 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy byz | axy bxz byz 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy byz | axz ayz bxy 12889 0 0 0 0 0 0 0 0 0
+abz | abz axy byz | ayz bxy bxz 12889 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz | axy axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz | axy axz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz | axy axz bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz | axz axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz | axz ayz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz | axz ayz bxy bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz | axz ayz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz | axy ayz ayz bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz | axy ayz bxz bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz | axy ayz bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz | axy bxz bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz | axy bxz byz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz | axz axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz | axz ayz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz | axz ayz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz | ayz ayz bxy bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy ayz bxz | axz axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy ayz bxz | axz axz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy ayz bxz | axz ayz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy ayz bxz | axz ayz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy bxz byz | axy bxz byz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy bxz byz | axz ayz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy axz ayz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy axz byz | axy ayz bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy axz byz | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy axz byz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy axz byz | ayz bxy bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy ayz bxz | axy axz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy ayz bxz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy ayz bxz | axz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy bxz byz | axy axz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy bxz byz | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy bxz byz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy bxz byz | axz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy bxz byz | ayz bxy bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axy bxz byz | bxy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz axz ayz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz axz byz | axy ayz bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz axz byz | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz axz byz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz axz byz | ayz bxy bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz ayz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz bxy | axy axz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz bxy | axy ayz bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz bxy | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz bxy | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz bxy | ayz bxy bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz bxz | axy axz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz bxz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz bxz | axz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz byz | axy ayz bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz byz | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz byz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz ayz byz | ayz bxy bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxy byz | axy axz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxy byz | axy ayz bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxy byz | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxy byz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxy byz | ayz bxy bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxz byz | axy axz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxz byz | axy ayz bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxz byz | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxz byz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxz byz | axz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz bxz byz | ayz bxy bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz byz | axy ayz bxz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz byz | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy axz byz byz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy ayz ayz bxz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy ayz ayz bxz | axz bxy byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy ayz bxz bxz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy ayz bxz byz | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy ayz bxz byz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abz | axy bxz bxz byz | axy bxz byz 69570 0 0 0 0 0 0 0 0 0
+abz | axy bxz bxz byz | axz ayz bxy 69570 0 0 0 0 0 0 0 0 0
+abx ayz | abx byz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+abx ayz | aby axz | abz axy 3766 0 0 0 0 0 0 0 0 0
+aby axz | abx ayz | abz axy 3766 0 0 0 0 0 0 0 0 0
+aby axz | abx byz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+aby axz | abx byz | abz axy 3766 0 0 0 0 0 0 0 0 0
+aby axz | aby bxz | abz axy 3766 0 0 0 0 0 0 0 0 0
+aby axz | abz axy | abz bxy 3766 0 0 0 0 0 0 0 0 0
+abz axy | abx ayz | aby axz 3766 0 0 0 0 0 0 0 0 0
+abz axy | abx byz | aby axz 3766 0 0 0 0 0 0 0 0 0
+abz axy | abx byz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+abz axy | aby axz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+abz axy | aby axz | abz bxy 3766 0 0 0 0 0 0 0 0 0
+abz axz | abx ayz | aby axz 3766 0 0 0 0 0 0 0 0 0
+abz axz | abx byz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+abz axz | aby axz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+abz ayz | abx ayz | aby axz 3766 0 0 0 0 0 0 0 0 0
+abz ayz | abx byz | aby axz 3766 0 0 0 0 0 0 0 0 0
+abz ayz | abx byz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+abz ayz | aby axz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+abz ayz | aby axz | abz bxy 3766 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | aby abz 3766 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | abx ayz 3766 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | aby axz 3766 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | aby bxz 3766 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | abz axy 3766 0 0 0 0 0 0 0 0 0
+axz byz | abx abz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby abz 3766 0 0 0 0 0 0 0 0 0
+axz byz | aby abz | aby bxz 3766 0 0 0 0 0 0 0 0 0
+abx ayz | abx ayz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | abx byz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | abx byz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | abx byz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | aby axz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | aby axz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | aby axz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | aby bxz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | aby bxz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | aby bxz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | abz axy | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | abz axy | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abx ayz | abz axy | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | abz bxy | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abx ayz | abz bxy | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abx ayz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abx ayz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abx ayz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abx byz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abx byz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abx byz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abx byz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+aby axz | aby axz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+aby axz | aby axz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | aby bxz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | aby bxz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+aby axz | aby bxz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | aby bxz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abz axy | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abz axy | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abz axy | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+aby axz | abz axy | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abz axy | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abz axy | bxy bxz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abz bxy | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abz bxy | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+aby axz | abz bxy | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | abx ayz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | abx ayz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axy | abx ayz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | abx byz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | abx byz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | abx byz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axy | abx byz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby axz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby axz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby axz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby axz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby axz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby axz | bxy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby bxz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby bxz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby bxz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axy | aby bxz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | abz axy | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axy | abz axy | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | abz bxy | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | abz bxy | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz axy | abz bxy | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axz | abx ayz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz axz | abx ayz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axz | abx byz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz axz | abx byz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+abz axz | aby axz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+abz axz | aby axz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz axz | aby axz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axz | aby axz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+abz axz | aby bxz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz axz | aby bxz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz axz | aby bxz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axz | aby bxz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abz axz | abz axy | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz axz | abz bxy | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abx ayz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abx ayz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abx ayz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abx byz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abx byz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abx byz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abx byz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby axz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby axz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby axz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby axz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby axz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby axz | bxy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby bxz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby bxz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby bxz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz ayz | aby bxz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abz axy | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abz axy | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abz bxy | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abz bxy | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+abz ayz | abz bxy | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx aby | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx aby | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx abz | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | aby axy bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | aby axz bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | aby axz byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | aby ayz bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | aby bxy bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | aby bxz bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | aby bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | abz axy bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | abz axy byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | abz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby abz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby abz | axz bxy byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | abz axy bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | abz axy bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | abz axy bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | abz axy byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | abz axz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | abz axz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | axy axz ayz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | axy axz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx aby | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx abz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx abz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx abz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abx ayz ayz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abx ayz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abx ayz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abx ayz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby axy axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby axy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby axz axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby axz ayz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby axz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby axz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby axz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby ayz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby bxy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby bxz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | aby bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abz axy axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abz axy axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abz axy ayz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abz axy bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abz axy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abz axy byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | abz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | aby axy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | aby axz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | aby ayz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | aby bxy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | aby bxz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | aby bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | abz axy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby abz | axy ayz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby abz | axy bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby abz | axz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby abz | ayz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | aby axz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | aby axz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | aby ayz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | aby bxy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | aby bxz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | aby bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | abz axy bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | abz axy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | abz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | aby bxz bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | aby bxz byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz axy axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz axy axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz axy ayz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz axy bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz axy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz axy byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz axz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz bxy bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz bxy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | abz bxy byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | abz axy bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | abz axy bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | abz ayz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz | axy axy axz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz | axy axz axz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz | axy axz ayz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz | axy axz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy axy axz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy axz axz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy axz ayz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy axz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | axz ayz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | ayz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | ayz bxy bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | ayz bxy bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz | ayz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy axy ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy axz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy ayz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy ayz bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy axy axz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy axz axz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy axz ayz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy axz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axz axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axz ayz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axz bxy bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz | axz bxy byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axy axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axz axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axz axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axz ayz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axz ayz bxy bxy 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axz ayz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axz bxy bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy | axz bxy byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy axy axz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy axz axz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy axz ayz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy axz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy | axz ayz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axy axz ayz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axy axz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axy ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axz axz ayz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axz axz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axz ayz ayz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axz ayz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy axz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy ayz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy ayz bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axz axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axz ayz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axz ayz bxy bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | axz ayz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | ayz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | ayz bxy bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | ayz bxy bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz | ayz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy axy ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy axz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy ayz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy ayz bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | ayz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | ayz bxy bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | ayz bxy bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abx byz | ayz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy axy ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy axz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy ayz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy ayz bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axz axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axz ayz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axz ayz bxy bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | axz ayz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | ayz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | ayz bxy bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | ayz bxy bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby axz | ayz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axy axz ayz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axy axz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axy ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axz axz ayz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axz axz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axz ayz ayz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axz ayz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy axz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy ayz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy ayz bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axz axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axz axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axz ayz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axz ayz bxy bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axz ayz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axz bxy bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | axz bxy byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | ayz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | ayz bxy bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | ayz bxy bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | ayz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | bxy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | bxy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz | bxy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy axy ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy axz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy axz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy ayz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy ayz bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axz axz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axz ayz ayz bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axz ayz bxy bxy 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | axz ayz bxy byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | ayz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | ayz bxy bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | ayz bxy bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz axy | ayz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy axy ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy axy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy axz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy axz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy ayz ayz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy ayz bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy ayz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy bxz bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axy bxz byz byz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | axz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | ayz ayz bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | ayz bxy bxy bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | ayz bxy bxz bxz 123644 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy | ayz bxy bxz byz 123644 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | abx byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx axz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx axz byz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz byz | abx byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz byz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx bxy byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx bxz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy bxz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxy | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz byz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxy | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy byz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | abx ayz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | abx ayz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | abx ayz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx axz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz ayz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz ayz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxy | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxy | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxy | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | abx byz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz byz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz byz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx bxy byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx bxz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | abx byz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axy axz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz axz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz ayz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxy | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxy | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby axz byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+abx ayz | axy axz ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy axz byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy axz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy axz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy axz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy axz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy axz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy axz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy ayz bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy ayz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy bxz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy bxz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy bxz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy bxz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axy bxz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abx ayz | axz bxy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy axz ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy axz ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy axz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy axz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy axz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy axz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy axz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy axz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy ayz bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy ayz bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy ayz bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy ayz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy ayz bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy ayz bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy bxz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy bxz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy bxz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy bxz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axy bxz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+aby axz | axz bxy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy axz ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy axz ayz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy axz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy axz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy axz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy axz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy axz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy axz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy ayz bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy ayz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy bxz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy bxz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy bxz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy bxz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axy bxz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axz ayz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axy | axz ayz bxy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axz ayz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axz ayz bxy | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz axy | axz bxy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy axz ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy axz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy axz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy axz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy axz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy ayz bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy ayz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy bxz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy bxz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy bxz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy bxz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axy bxz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axz ayz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz axz | axz ayz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz axz | axz bxy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy axz ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy axz ayz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy axz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy axz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy axz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy axz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy axz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy axz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy ayz bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy ayz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy bxz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy bxz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy bxz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy bxz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axy bxz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axz ayz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axz ayz bxy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axz ayz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axz ayz bxy | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+abz ayz | axz bxy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axy byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axz ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axz byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx axz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx ayz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx bxy byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx bxy byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx bxy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx bxz byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx bxz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx bxz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abx byz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axy bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby axz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby ayz bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby ayz bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby ayz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxy bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxy bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxy bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | aby bxz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy axy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy axz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy ayz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxy | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axy byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz axz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz ayz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz ayz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz ayz bxy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | abz bxy byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axz ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx axz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz ayz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxy | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz byz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx ayz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx bxy byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx bxy byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx bxy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx bxz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx bxz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx bxz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx byz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx byz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abx byz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axy bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxy | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby axz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby ayz bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxy bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | aby bxz byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy axy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy axy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy axy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxy | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz axz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz ayz bxy | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz ayz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz ayz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz ayz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz ayz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz ayz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz | abz bxy byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz | axy axz ayz | axy axz ayz ayz 1999005 0 0 0 0 0 0 0 0 0
+axz ayz | axy axy axz ayz | axy axz ayz 1999005 0 0 0 0 0 0 0 0 0
+axz ayz | axy axz axz ayz | axy axz ayz 1999005 0 0 0 0 0 0 0 0 0
+axy axz ayz | abx byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | abx ayz 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | abx byz 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abx byz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abx byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abx byz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | aby axz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | aby axz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy axz byz | abz axy | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | abx byz 25604 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx ayz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx byz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy bxz byz | aby axz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy bxz byz | aby bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz axy | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz bxy | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz axz ayz | abx byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | abx ayz 25604 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz axz byz | abx byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz axz byz | aby axz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz ayz | abx byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | abx byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | abx ayz 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | abx byz 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx byz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx byz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby axz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby axz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz axy | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | abx ayz 25604 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | aby axz 25604 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz byz | abx byz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz byz | aby axz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | aby bxz 25604 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | abz axy 25604 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | abz bxy 25604 0 0 0 0 0 0 0 0 0
+axy axz ayz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | abx byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | abx byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | aby axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | aby bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | aby bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | abz axy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | abz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx ayz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx byz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby axz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby axz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | aby bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz axy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz axy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz axy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz axy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz axy | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz bxy | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy axz byz | abz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx ayz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abx byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby axz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abz axy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abz axy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy ayz bxz | abz bxy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx ayz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | aby axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | aby axz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | aby axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | aby bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | aby bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz axy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz axy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz bxy | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz bxy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy bxz byz | abz bxy | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | abx byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | abx byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | aby axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | aby bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | aby bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | abz axy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | abz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz ayz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abx ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abx byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abx byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | aby bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abz axy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abz axy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abz axy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz axz byz | abz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | abx byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | abx byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | aby axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | aby bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | aby bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | abz axy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | abz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz ayz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx ayz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abx byz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby axz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abz axy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abz axy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz bxz | abz bxy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx ayz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx byz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx byz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx byz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby axz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby axz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | aby bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz axy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz axy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz axy | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz axy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz axy | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz bxy | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz bxy | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz bxy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz ayz byz | abz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abx ayz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abx byz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abx byz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abx byz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby axz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby axz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby axz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby axz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | axy axz ayz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | axy axz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | axz bxy byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | aby bxz | bxy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abz axy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abz axy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abz axy | axz ayz bxy 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abz axy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abz bxy | axy ayz bxz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abz bxy | axy bxz byz 271651 0 0 0 0 0 0 0 0 0
+axz byz byz | abz bxy | ayz bxy bxz 271651 0 0 0 0 0 0 0 0 0
+axy axz ayz | axy axz ayz | axy axz ayz 4035637 0 0 0 0 0 0 0 0 0
+axz axz ayz | axy axz ayz | axy axz ayz 4035637 0 0 0 0 0 0 0 0 0
+axz ayz ayz | axy axz ayz | axy axz ayz 4035637 0 0 0 0 0 0 0 0 0

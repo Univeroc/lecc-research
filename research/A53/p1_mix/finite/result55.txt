@@ -1,0 +1,10 @@
+{"i": 0, "E": [[0, 2], [0, 3], [1, 2], [1, 4], [3, 4], [3, 4]], "stats": {"trials": 9, "loose_212": 216, "kempe": 28}, "solution": null}
+{"i": 1, "E": [[0, 1], [0, 3], [1, 2], [2, 4], [3, 4], [3, 4]], "stats": {}, "solution": null}
+{"i": 2, "E": [[0, 3], [0, 3], [1, 2], [1, 4], [2, 4], [3, 4]], "stats": {"trials": 5, "loose_212": 150, "kempe": 13}, "solution": null}
+{"i": 3, "E": [[0, 3], [0, 4], [1, 2], [1, 3], [2, 4], [3, 4]], "stats": {"trials": 5, "loose_212": 85, "kempe": 9}, "solution": null}
+{"i": 4, "E": [[0, 2], [0, 3], [1, 3], [1, 4], [2, 4], [3, 4]], "stats": {"trials": 5, "loose_212": 115, "kempe": 12}, "solution": null}
+{"i": 5, "E": [[0, 2], [0, 4], [1, 3], [1, 3], [2, 4], [3, 4]], "stats": {}, "solution": null}
+{"i": 6, "E": [[0, 3], [0, 3], [1, 3], [1, 4], [2, 4], [2, 4]], "stats": {}, "solution": null}
+{"i": 7, "E": [[0, 3], [0, 4], [1, 3], [1, 3], [2, 4], [2, 4]], "stats": {}, "solution": null}
+{"i": 8, "E": [[0, 3], [0, 4], [1, 3], [1, 4], [2, 3], [2, 4]], "stats": {}, "solution": null}
+{"n": 5, "q": 5, "limit": null, "graphs": 9, "initial_unsat": 5, "stats": {"trials": 24, "loose_212": 566, "kempe": 62}, "survivor": false, "seconds": 0.019}

@@ -1,0 +1,8 @@
+bundle (outside degree, proper tuples, extendible tuples) [(1, 729, 441), (2, 338724, 274980)]
+triangles (row-set pairs, completed maps, checks) 196 4704 75264
+m = 2   (V,E,b,J*,beta) (40, 60, 4, 18, 15) -> (36, 54, 3, 6, 4)   24 lift runs, twisted example OK
+m = 3   (V,E,b,J*,beta) (54, 81, 4, 24, 21) -> (48, 72, 3, 6, 4)   24 lift runs, twisted example OK
+m = 5   (V,E,b,J*,beta) (82, 123, 4, 36, 33) -> (72, 108, 3, 6, 4)   24 lift runs, twisted example OK
+m = 12   (V,E,b,J*,beta) (180, 270, 4, 78, 75) -> (156, 234, 3, 6, 4)   24 lift runs, twisted example OK
+m = 30   (V,E,b,J*,beta) (432, 648, 4, 186, 183) -> (372, 558, 3, 6, 4)   24 lift runs, twisted example OK
+PASS

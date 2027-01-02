@@ -1,0 +1,162 @@
+// C++17. Exact six-pole search via a fixed all-zero extension.
+#include <algorithm>
+#include <array>
+#include <cassert>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <ctime>
+#include <vector>
+using namespace std;
+constexpr int K=12,N=6+2*K;
+using Links=array<int,N>;
+struct Family { Links next; array<int,3> mask; };
+int a[K], b[K], m, n;
+long long patterns, orders, trials, passes, checked, rejected;
+const int core[6]={1,2,4,6,8,9};
+void link(Links& g,int u,int v) {g[u]=v;g[v]=u;}
+int base(int i) {return 6+2*i;}
+// Paths from L to R. Group 3 is a disjoint union of alternating cycles,
+// with its permutation describing successors, including fixed points.
+void generate(int t,int x[],bool first,Family f,vector<Family>& F) {
+    if(t==4){F.push_back(f);return;}
+    vector<int> z;
+    for(int i=0;i<m;i++) if(x[i]==t) z.push_back(i);
+    auto order=z;
+    do {
+        if(t<3) {
+            if(first) {
+                // Identical (row,column) labels can be named by order in A.
+                int last[4]={-1,-1,-1,-1};bool ok=true;
+                for(int i:order){int& u=last[b[i]];if(u>i)ok=false;u=i;}
+                if(!ok)continue;
+            }
+            int v=t; f.mask[t]=0;
+            for(int i:order){link(f.next,v,base(i)); v=base(i)+1;f.mask[t]|=1<<i;}
+            link(f.next,v,t+3);
+        } else {
+            for(int j=0;j<(int)z.size();j++)
+                link(f.next,base(z[j])+1,base(order[j]));
+        }
+        generate(t+1,x,first,f,F);
+    }while(next_permutation(order.begin(),order.end()));
+}
+inline int flip(int v,int s){return v<6?v:v^((s>>((v-6)/2))&1);}
+// Flip one zero/one path i. Follow color two, then the NEW zero.
+// The two remaining L's must reach the opposite R's. The s bits
+// exchange the endpoint names of matching edges in the second family.
+bool cross(const Family& A,const Family& B,int i,int s) {
+    for(int h=1;h<=2;h++) {
+        int v=(i+h)%3;
+        for(;;) {
+            v=flip(B.next[flip(v,s)],s);
+            if(v<6 && v%3!=i)break;
+            if(v<6 || ((A.mask[i]>>((v-6)/2))&1))v=A.next[v];
+            else v^=1;
+        }
+        if(v!=(i+3-h)%3+3)return false;
+    }
+    return true;
+}
+struct Edge{int x,y;};
+Edge E[N*2];int used[N],l;
+bool good(){
+    int x[3],y[3];
+    for(int i=0;i<3;i++) {x[i]=7^used[i];y[i]=7^used[i+3];}
+    if(x[0]==x[1]||x[1]==x[2]||x[2]==x[0])
+        return equal(x,x+3,y);
+    return (y[0]|y[1]|y[2])==7&&!equal(x,x+3,y);
+}
+// True as soon as any extra word extends.
+bool extra(int k){
+    if(k==l) return !good();
+    int p=-1,d=0,best=4;
+    for(int j=k;j<l;j++){
+        int mask=7&~(used[E[j].x]|used[E[j].y]);
+        if(!mask)return false;
+        int v=__builtin_popcount((unsigned)mask);
+        if(v<best){best=v;p=j;d=mask;if(v==1)break;}
+    }
+    swap(E[p],E[k]); auto [u,v]=E[k];bool r=false;
+    for(;d && !r;d&=d-1){
+        int c=d&-d;used[u]|=c;used[v]|=c;
+        r=extra(k+1);
+        used[u]^=c;used[v]^=c;
+    }
+    swap(E[p],E[k]);return r;
+}
+bool disprove(const Family& A,const Family& B,int s){
+    l=0;
+    for(int i=0;i<m;i++)E[l++]={base(i),base(i)+1};
+    for(int v=0;v<n;v++){
+        int u=A.next[v],w=flip(B.next[flip(v,s)],s);
+        if(v<u)E[l++]={v,u};
+        if(v<w)E[l++]={v,w};
+    }
+    assert(2*l==3*n-6);
+    // Color permutations fix the first two edges at terminal L0.
+    assert(E[m].x==0 && E[m+1].x==0);
+    swap(E[0],E[m]);swap(E[1],E[m+1]);
+    used[0]=3;used[E[0].y]|=1;used[E[1].y]|=2;
+    bool r=extra(2);
+    used[0]=used[E[0].y]=used[E[1].y]=0;
+    return r;
+}
+void inspect(){
+    // Simultaneous S3 on L_i,R_i, and color interchange 1 <-> 2.
+    int w[16]={};
+    for(int i=0;i<m;i++)w[4*a[i]+b[i]]++;
+    int p[]={0,1,2,3};
+    do{
+        int u[16]={},v[16]={};
+        for(int i=0;i<4;i++)for(int j=0;j<4;j++){
+            u[4*i+j]=w[4*p[i]+p[j]];
+            v[4*i+j]=w[4*p[j]+p[i]];
+        }
+        if(lexicographical_compare(u,u+16,w,w+16)||lexicographical_compare(v,v+16,w,w+16))return;
+    }while(next_permutation(p,p+3));
+    patterns++;
+    vector<Family> X,Y;
+    generate(0,a,true,Family{},X);generate(0,b,false,Family{},Y);
+    // When a path consists of exactly its two mandatory meetings,
+    // the orientation bits must agree (also checked by cross).
+    int req[6],nr=0;
+    for(auto& F:{X.front(),Y.front()})for(int d:F.mask)if(__builtin_popcount((unsigned)d)==2)req[nr++]=d;
+    vector<int> signs;
+    for(int s=0;s<(1<<m);s++){
+        bool ok=true;for(int j=0;j<nr;j++)if(__builtin_parity((unsigned)(s&req[j])))ok=false;
+        if(ok)signs.push_back(s);
+    }
+    orders+=(long long)X.size()*Y.size();
+    trials+=(long long)X.size()*Y.size()*signs.size();
+    for(auto& A:X) for(auto& B:Y) for(int s:signs){
+        bool ok=true;
+        for(int i=0;i<3;i++){
+            if(!cross(A,B,i,s)||!cross(B,A,i,s)){ok=false;break;}
+        }
+        if(!ok)continue;
+        passes++;
+        checked++;
+        if(disprove(A,B,s)){rejected++;continue;}
+        printf("CANDIDATE n=%d\n",n);
+        for(int i=0;i<l;i++)printf("%d %d\n",E[i].x,E[i].y);
+        exit(0);
+    }
+}
+void rec(int i,int low) {
+    if(i==m){inspect();return;}
+    for(int z=low;z<16;z++){
+        a[i]=z/4;b[i]=z%4; rec(i+1,z);
+    }
+}
+int main(int argc,char** argv){
+    int limit=argc==2?atoi(argv[1]):8;
+    if(limit> K||limit<6)return 1;
+    for(int i=0;i<6;i++){a[i]=core[i]/4;b[i]=core[i]%4;}
+    for(m=6;m<=limit;m++){
+        patterns=orders=trials=passes=checked=rejected=0;n=6+2*m;
+        auto t=clock();rec(6,0);
+        printf("n=%d matrices=%lld orders=%lld trials=%lld cross=%lld checked=%lld extra=%lld sec=%.3f\n",
+                n,patterns,orders,trials,passes,checked,rejected,double(clock()-t)/CLOCKS_PER_SEC);fflush(stdout);
+    }
+}

@@ -1,0 +1,34 @@
+LECC_STAR_SCREEN.lean
+SHA256  D57BD8151C198A897EBF5DDA866F45FC393A33FBEE2507E23F8B80E886E8359F
+'LECC.StarScreen.reserve_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.simultaneous_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.screen_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.forcedFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.oneHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.almostFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.prevent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.jointDemand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.tightSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.localFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreen.strongHall' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_STAR_SCREEN_LIMIT.lean
+SHA256  320D665E5014CF8F0B3A82390C8669209203285324A6F88AFF203FFDD408E173
+'LECC.StarScreenLimit.firstPanel' depends on axioms: [propext, Quot.sound]
+'LECC.StarScreenLimit.regularPanel' depends on axioms: [propext, Quot.sound]
+'LECC.StarScreenLimit.changedPanel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreenLimit.oddDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreenLimit.remotePort' does not depend on any axioms
+'LECC.StarScreenLimit.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarScreenLimit.panel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LECC_STAR_SCREEN_PANEL.lean
+SHA256  4722796FEFE2E1C61804AE9AE1BBDA905CBFC7D32CB588FFE8878BE8A1AD1FAE
+'LECC.StarPanel.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.splitRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.profile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LECC.StarPanel.readBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+

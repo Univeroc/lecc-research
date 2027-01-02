@@ -4,6 +4,22 @@ The Lean checks in the root package cover the local formalizations accompanying 
 
 [Raw axiom reports and source hashes](verification/build.txt) · [Rebuild script](scripts/check.py) · [Main page](README.md)
 
+<a id="nested-triangles"></a>
+## Iterated triangle expansions · 任意层三角形展开
+
+The [manuscript](research/audit/LECC_NESTED_TRIANGLES.md) concerns subcubic bipartite base multigraphs. To reproduce its finite lemmas from the repository root with Python 3.11 and assertions enabled, run
+
+~~~sh
+cd research
+python -I -B audit/verify_nested_triangles.py
+python -I -B audit/check_nested_sets.py
+python -I -B verify_archive.py
+~~~
+
+The [recorded output](research/audit/verification_nested_triangles.txt) distinguishes 417 three-line inputs, 103 symmetry classes and 24 exceptional labelled transitions in the marked case. The set implementation enumerates 2,971 list-equality patterns and rechecks the template transitions. Both scripts use the same template data. The second does not repeat the initial 417-input classification. Neither checks the full graph induction or the proof using stable matchings. The last command checks the archive files only.
+
+[两份程序的分工](research/AUDIT_LOG.md#nested-triangles-jan02)及[档案清单](research/MANIFEST.tsv)分别记录计算的数学含义和文件内容。整证尚未独立审稿，未作 Lean 形式化。此次发布没有为历史源码重新编译全部 Lean 工程。
+
 <a id="two-factorizations"></a>
 ## Two 1-factorizations · 两份完美匹配分解
 

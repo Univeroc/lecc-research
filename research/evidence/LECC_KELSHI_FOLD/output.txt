@@ -1,0 +1,5 @@
+full projections: {'identity': 1200, 'open': 12986, 'flip': 96}
+modes (0, 0, 0, 0) turn [('1', '2'), ('2', '1')] total regret 2
+modes (1, 0, 0, 0) turn [('1', '1'), ('1', '2'), ('2', '1'), ('2', '2')] total regret 0
+witness 13423212 13423212 12432424411 41341212244 42342121144 42342121144
+15 of 16 choices extend; OK

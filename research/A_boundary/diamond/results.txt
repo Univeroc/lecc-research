@@ -1,0 +1,7 @@
+6 diamond types verified
+k 1 vertices 28 |R_U| 27 witness cost 1
+k 2 vertices 52 |R_U| 27 witness cost 2
+k 3 vertices 76 |R_U| 27 witness cost 3
+k 4 vertices 100 |R_U| 27 witness cost 4
+k 10 vertices 244 |R_U| 27 witness cost 10
+k 31 vertices 748 |R_U| 27 witness cost 31

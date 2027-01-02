@@ -1,0 +1,5 @@
+G8 decompositions 2 triples 660 values [(-3, 144), (0, 372), (3, 144)]
+N10 decompositions 2 triples 1365 values [(-3, 288), (0, 789), (3, 288)]
+G16 decompositions 8 triples 6072 values [(-12, 48), (-9, 222), (-6, 765), (-3, 1206), (0, 1701), (3, 1050), (6, 783), (9, 210), (12, 87)]
+14:188 decompositions 4 triples 3990 values [(-6, 180), (-3, 912), (0, 1806), (3, 912), (6, 180)]
+OK

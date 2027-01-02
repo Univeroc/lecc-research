@@ -1,0 +1,21 @@
+Python 3.11.1
+
+python -I -B audit/verify_nested_triangles.py
+downset 45370 templates 13 + B; all six orders OK
+three stars {'labelled': 417, 'orbits': 103, 'simple': 94, 'A': 1, 'three arms': 7, 'B': 1}
+ordinary star 39 raw relations; 42 oriented representatives
+one ordinary template 996 paths {0: 44558, 1: 15014, 2: 5142, 3: 1766, 4: 896, 5: 296, 6: 56}
+one marked template {'covered': 5268, 'must shrink 7': 12, 'must shrink 6': 12}
+multiple orientations 73 414 2286
+multiple limit 2 {0: 1859817, 1: 30630, 2: 2361}
+multiple limit 1 {0: 69087258, 1: 234}
+All finite assertions passed.
+exit 0
+
+python -I -B audit/check_nested_sets.py
+real palettes 2971 ordered star tables after sorting 594
+real-name forced paths {6: 12, 7: 12}
+multiple 2 {0: 1859817, 1: 30630, 2: 2361}
+multiple 1 {0: 69087258, 1: 234}
+Set checks passed.
+exit 0
